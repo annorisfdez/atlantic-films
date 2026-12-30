@@ -1,0 +1,3424 @@
+<!DOCTYPE html>
+
+<!-- This site was created in Webflow. https://webflow.com --><!-- Last Published: Thu Nov 12 2026 23:47:56 GMT+0000 (Coordinated Universal Time) --><html data-wf-domain="productionportugal.com" data-wf-page="69f205b2a0439779a1d74754" data-wf-site="69f205b0a0439779a1d746f7" lang="en"><head><meta charset="utf-8"/><link crossorigin="anonymous" href="https://cdn.prod.website-files.com" rel="preconnect"/><title>Atlantic Films — Production across Portugal &amp; Spain</title><meta content="Dive into cinematic excellence with expert location scouting. Explore possibilities with Atlantic Films - Your Trusted film production company in the Iberian Peninsula." name="description"/><meta content="Atlantic Films: Your trusted film production company in Portugal and Spain" property="og:title"/><meta content="Dive into cinematic excellence with expert location scouting. Explore possibilities with Atlantic Films - Your Trusted film production company in the Iberian Peninsula." property="og:description"/><meta content="/assets/44766f48c9181661.jpg" property="og:image"/><meta content="Atlantic Films: Your trusted film production company in Portugal and Spain" name="twitter:title"/><meta content="Dive into cinematic excellence with expert location scouting. Explore possibilities with Atlantic Films - Your Trusted film production company in the Iberian Peninsula." name="twitter:description"/><meta content="website" property="og:type"/><meta content="summary_large_image" name="twitter:card"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="Webflow" name="generator"/><link crossorigin="anonymous" href="/assets/f64bcf8f43050a1e.css" rel="stylesheet" type="text/css"/><script type="text/javascript">!function(o,c){var n=c.documentElement,t=" w-mod-";n.className+=t+"js",("ontouchstart"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+"touch")}(window,document);</script><!-- LENIS -->
+<link href="/assets/a50b775dd9a14cdd.css" rel="stylesheet"/>
+<script src="/assets/b8c397916f25279e.js"></script>
+<!-- Google tag (gtag.js) -->
+<!-- <script>
+  history.scrollRestoration = 'manual';
+  window.addEventListener('load', () => window.scrollTo(0, 0), { once: true });
+</script> --><style>
+  :root {
+    --psp-stage-height: var(--psp-viewport-height, 100dvh) !important;
+    --psp-stage-bottom-inset: 0px !important;
+    --psp-intro-height: 100vh;
+  }
+
+  @supports (height: 100lvh) {
+    :root {
+      --psp-intro-height: 100lvh;
+    }
+  }
+
+  body.home-intro-lock {
+    height: var(--psp-viewport-height, 100dvh) !important;
+  }
+
+  .home__loader,
+  .home-intro__cut-screen {
+    height: var(--psp-intro-height) !important;
+    min-height: var(--psp-intro-height) !important;
+  }
+
+  .master-pin-wrap {
+    overflow: hidden;
+  }
+
+  .home__hero,
+  .home__about,
+  .home__brands,
+  .footer {
+    height: var(--psp-viewport-height, 100dvh) !important;
+    min-height: var(--psp-viewport-height, 100dvh) !important;
+  }
+
+  .footer {
+    padding-bottom: 0 !important;
+  }
+
+  .footer > .w-embed:has(.footer__video) {
+    height: 100% !important;
+    margin-bottom: 0 !important;
+    flex-shrink: 0;
+  }
+
+  @media (hover: none), (pointer: coarse) {
+    .home__hero {
+      padding-bottom: max(5px, env(safe-area-inset-bottom, 0px)) !important;
+    }
+
+    .home__about__bottom-part,
+    .home__brands .link-4,
+    .home__brands .link-5,
+    .footer__links {
+      bottom: max(10px, env(safe-area-inset-bottom, 0px)) !important;
+    }
+
+    .home__brands__list {
+      bottom: calc(76px + env(safe-area-inset-bottom, 0px)) !important;
+    }
+  }
+
+  @media (max-width: 991px) {
+    .footer > .w-embed:has(.footer__video) {
+      height: 50% !important;
+      flex-shrink: 1;
+    }
+
+    .footer__info {
+      height: auto !important;
+      flex: 0 0 50%;
+    }
+  }
+</style>
+<script id="home-startup">
+  (() => {
+    window.HomeContentReady = (callback) => {
+      let called = false;
+      const run = () => {
+        if (called) return;
+        called = true;
+        callback();
+      };
+      if (window.homeContentReady || document.readyState !== 'loading') run();
+      else {
+        document.addEventListener('home-content-ready', run, { once: true });
+        document.addEventListener('DOMContentLoaded', run, { once: true });
+      }
+    };
+
+    const deferVideo = (video) => {
+      if (!video.closest('.home__hero, .home__about, .home__brands, .footer')) return;
+      if (video.autoplay) video.dataset.homeAutoplay = 'true';
+      video.autoplay = false;
+      video.preload = 'none';
+      [video, ...video.querySelectorAll('source')].forEach((element) => {
+        const source = element.getAttribute('src');
+        if (source) element.dataset.homeSrc = source;
+        element.removeAttribute('src');
+      });
+    };
+    const observer = new MutationObserver((entries) => {
+      entries.forEach(({ addedNodes }) =>
+        addedNodes.forEach((node) => {
+          if (node.nodeType !== Node.ELEMENT_NODE) return;
+          if (node.matches('video')) deferVideo(node);
+          else if (node.matches('source') && node.closest('video')) deferVideo(node.closest('video'));
+          node.querySelectorAll('video').forEach(deferVideo);
+        }),
+      );
+    });
+    observer.observe(document.documentElement, { childList: true, subtree: true });
+    window.finishHomeContent = () => {
+      observer.disconnect();
+      document.querySelectorAll('.home__hero video, .home__about video, .home__brands video, .footer video').forEach(deferVideo);
+      window.HomeMediaActivityInit?.();
+      window.homeContentReady = true;
+      document.dispatchEvent(new Event('home-content-ready'));
+    };
+  })();
+</script>
+<style>
+  html.home-intro-pending,
+  html.home-intro-pending body {
+    overflow: hidden;
+    height: 100%;
+    background: #ff0063;
+  }
+
+  html.home-intro-pending .home__loader {
+    display: block;
+    opacity: 1;
+    visibility: visible;
+  }
+
+  html.home-intro-pending .home__loader-commercial .collection-list,
+  html.home-intro-pending .home__loader-long-format .collection-list,
+  html.home-intro-pending .home__loader-heading,
+  html.home-intro-pending .home__loader .blob,
+  html.home-intro-pending .home__loader .d-container {
+    opacity: 0 !important;
+    visibility: hidden !important;
+  }
+
+  html.home-intro-pending .home__loader .blobs {
+    opacity: 1;
+    visibility: visible;
+  }
+</style>
+<script>window.homeIntroSkip=true;document.documentElement.classList.add('home-intro-skip');</script>
+<style>
+  html.home-intro-skip .home__loader {
+    display: none !important;
+  }
+</style><link href="/custom.css" rel="stylesheet"/><script defer="" src="/custom.js"></script><link href="/favicon.svg" rel="icon" type="image/svg+xml"/></head><body class="typography-body-bold"><div class="transition"><div class="transition__line"></div><div class="transition__line"></div><div class="transition__line"></div><div class="transition__line"></div><div class="transition__line"></div><div class="d-none w-embed w-script"><style>
+  .transition {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100svw;
+    height: 100svh;
+    display: flex;
+    flex-direction: column;
+    z-index: 100;
+    pointer-events: none;
+    overflow: hidden;
+  }
+
+  /* Enter from the right (Leave Page) */
+  @keyframes slideInFromRight {
+    0% {
+      transform: translateX(100%);
+    }
+
+    100% {
+      transform: translateX(0%);
+    }
+  }
+
+  /* Exit to the left (Enter Page) */
+  @keyframes slideOutToLeft {
+    0% {
+      transform: translateX(0%);
+    }
+
+    100% {
+      transform: translateX(-100%);
+    }
+  }
+
+  /* -----------------------------------------
+   LEAVE PAGE (Covering the screen)
+----------------------------------------- */
+  .transition.is-leaving {
+    pointer-events: all;
+  }
+
+  .transition.is-leaving .transition__line {
+    /* Changed 'forwards' to 'both' to prevent delay flickering */
+    animation: slideInFromRight 0.6s cubic-bezier(0.4, 0, 0.2, 1) both;
+  }
+
+  .transition.is-leaving .transition__line:nth-child(5) {
+    animation-delay: 0s;
+  }
+
+  .transition.is-leaving .transition__line:nth-child(4) {
+    animation-delay: 0.06s;
+  }
+
+  .transition.is-leaving .transition__line:nth-child(3) {
+    animation-delay: 0.12s;
+  }
+
+  .transition.is-leaving .transition__line:nth-child(2) {
+    animation-delay: 0.18s;
+  }
+
+  .transition.is-leaving .transition__line:nth-child(1) {
+    animation-delay: 0.24s;
+  }
+
+  /* -----------------------------------------
+   ENTER PAGE (Revealing the screen)
+----------------------------------------- */
+  .transition.is-entering .transition__line {
+    /* Changed 'forwards' to 'both' */
+    animation: slideOutToLeft 0.6s cubic-bezier(0.4, 0, 0.2, 1) both;
+  }
+
+  .transition.is-entering .transition__line:nth-child(5) {
+    animation-delay: 0s;
+  }
+
+  .transition.is-entering .transition__line:nth-child(4) {
+    animation-delay: 0.06s;
+  }
+
+  .transition.is-entering .transition__line:nth-child(3) {
+    animation-delay: 0.12s;
+  }
+
+  .transition.is-entering .transition__line:nth-child(2) {
+    animation-delay: 0.18s;
+  }
+
+  .transition.is-entering .transition__line:nth-child(1) {
+    animation-delay: 0.24s;
+  }
+</style>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const transitionEl = document.querySelector('.transition');
+    if (!transitionEl) return;
+
+    const animationDuration = 850;
+
+    // Check if the user is on the root path
+    const isHomePage = window.location.pathname === '/' || window.location.pathname === '';
+
+    // -----------------------------------------
+    // 1. ENTER PAGE ANIMATION
+    // -----------------------------------------
+    // On home, the intro is skipped for returning visitors (see window.homeIntroSkip),
+    // so the same reveal replaces it.
+    if (!isHomePage || window.homeIntroSkip) {
+      transitionEl.style.display = 'flex';
+      transitionEl.classList.add('is-entering');
+
+      setTimeout(() => {
+        // Remove class AND hide the wrapper so it doesn't snap back into view
+        transitionEl.classList.remove('is-entering');
+        transitionEl.style.display = 'none';
+      }, animationDuration);
+    } else {
+      // Ensure it is hidden immediately on the home page
+      transitionEl.style.display = 'none';
+    }
+
+    // -----------------------------------------
+    // 2. LEAVE PAGE ANIMATION
+    // -----------------------------------------
+    const links = document.querySelectorAll('a');
+
+    links.forEach((link) => {
+      link.addEventListener('click', (e) => {
+        const targetUrl = link.href;
+        const currentUrl = window.location.href;
+
+        if (link.target === '_blank' || targetUrl.includes('#') || targetUrl === currentUrl || targetUrl.startsWith('mailto:') || targetUrl.startsWith('tel:') || e.ctrlKey || e.metaKey) {
+          return;
+        }
+
+        e.preventDefault();
+
+        // Make the transition wrapper visible again
+        transitionEl.style.display = 'flex';
+
+        // Force DOM reflow so the display change registers before animation starts
+        void transitionEl.offsetWidth;
+
+        transitionEl.classList.add('is-leaving');
+
+        setTimeout(() => {
+          window.location.href = targetUrl;
+        }, animationDuration);
+      });
+    });
+  });
+
+  // -----------------------------------------
+  // 3. BROWSER BACK BUTTON FIX (BFCache)
+  // -----------------------------------------
+  window.addEventListener('pageshow', (event) => {
+    if (event.persisted) {
+      const transitionEl = document.querySelector('.transition');
+      const isHomePage = window.location.pathname === '/' || window.location.pathname === '';
+
+      if (transitionEl && !isHomePage) {
+        transitionEl.style.display = 'flex';
+        transitionEl.classList.remove('is-leaving');
+        transitionEl.classList.add('is-entering');
+
+        setTimeout(() => {
+          transitionEl.classList.remove('is-entering');
+          transitionEl.style.display = 'none';
+        }, 850);
+      } else if (transitionEl && isHomePage) {
+        // Ensure the transition screen doesn't get stuck if navigating back to home
+        transitionEl.style.display = 'none';
+        transitionEl.classList.remove('is-leaving', 'is-entering');
+      }
+    }
+  });
+</script></div></div><div class="w-embed w-script"><style>
+  #custom-cursor {
+    position: fixed;
+    width: 28px;
+    height: 28px;
+    pointer-events: none;
+    z-index: 99;
+    transform: translate(-50%, -50%);
+    mix-blend-mode: difference;
+  }
+
+  body #custom-cursor {
+    transition: opacity 240ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  body #custom-cursor.is-hold-morphing {
+    transition: none;
+  }
+
+  .cursor-frame {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 100%;
+    height: 100%;
+    transform-origin: center;
+    transform: translate(-50%, -50%);
+    will-change: width, height, transform, opacity;
+    transition:
+      width 720ms cubic-bezier(0.16, 1, 0.3, 1),
+      height 720ms cubic-bezier(0.16, 1, 0.3, 1),
+      transform 720ms cubic-bezier(0.16, 1, 0.3, 1),
+      opacity 280ms ease;
+  }
+
+  #custom-cursor.is-interactive .cursor-frame {
+    width: 52px;
+    height: 32px;
+    transform: translate(-50%, -50%);
+  }
+
+  #custom-cursor.is-hold-morphing .cursor-frame {
+    width: 100%;
+    height: 100%;
+  }
+
+  #custom-cursor.is-hold-morphing .cursor-frame,
+  #custom-cursor.is-hold-morphing .corner,
+  #custom-cursor.is-hold-morphing .line,
+  #hold-frame-cursor .cursor-frame,
+  #hold-frame-cursor .corner,
+  #hold-frame-cursor .line {
+    transition: none;
+  }
+
+  #custom-cursor.is-pressed .cursor-frame {
+    width: 44px;
+    height: 28px;
+    transition-duration: 180ms;
+  }
+
+  #custom-cursor.is-suppressed .cursor-frame {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.35);
+  }
+
+  .cursor-hover-text {
+    position: absolute;
+    right: 22px;
+    top: -12px;
+    white-space: pre;
+    pointer-events: none;
+    color: #fff;
+    font-size: 12px;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    will-change: transform;
+  }
+
+  .cursor-char {
+    display: inline-block;
+    overflow: hidden;
+    vertical-align: top;
+  }
+
+  .cursor-char > span {
+    display: block;
+    transform: translateY(110%);
+    transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .cursor-char:nth-child(odd) > span {
+    transform: translateY(-110%);
+  }
+
+  .cursor-hover-text.is-revealed .cursor-char > span {
+    transform: translateY(0);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    #custom-cursor,
+    .cursor-frame,
+    .cursor-frame > .corner,
+    .cursor-frame > .line,
+    .cursor-char > span {
+      transition: none !important;
+    }
+  }
+
+  .cursor-hover-timing {
+    position: absolute;
+    right: 22px;
+    top: -12px;
+    /* Base position matches the text */
+    white-space: nowrap;
+    pointer-events: none;
+    color: #fff;
+    font-size: 12px;
+    line-height: 1;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    opacity: 0;
+    visibility: hidden;
+    transition:
+      top 0.2s ease-out,
+      opacity 0.2s ease-out,
+      visibility 0.2s ease-out;
+  }
+
+  .cursor-hover-timing::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    background-color: var(--_colours---brand);
+    display: inline-block;
+    margin: 0 4px 1.5px 0;
+  }
+
+  /* --- State Management --- */
+  #custom-cursor.is-video-timing-visible .cursor-hover-timing {
+    opacity: 1;
+    visibility: visible;
+    top: -28px;
+  }
+
+  /* Keep the text exactly where it is */
+  #custom-cursor.is-video-timing-visible .cursor-hover-text {
+    top: -12px;
+  }
+
+  /* --- Cursor Aesthetics --- */
+  .corner {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    border: 1px solid #ff004d;
+    transition:
+      width 520ms cubic-bezier(0.16, 1, 0.3, 1),
+      height 520ms cubic-bezier(0.16, 1, 0.3, 1),
+      border-color 360ms ease,
+      background-color 360ms ease,
+      transform 620ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .corner.top-left {
+    top: 0;
+    left: 0;
+  }
+
+  .corner.top-right {
+    top: 0;
+    right: 0;
+  }
+
+  .corner.bottom-left {
+    bottom: 0;
+    left: 0;
+  }
+
+  .corner.bottom-right {
+    bottom: 0;
+    right: 0;
+  }
+
+  .line {
+    position: absolute;
+    background-color: white;
+    transition:
+      opacity 220ms ease,
+      transform 520ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  #custom-cursor.is-interactive .corner {
+    width: 8px;
+    height: 8px;
+    border-color: #ff004d;
+    background-color: transparent;
+  }
+
+  #custom-cursor.is-interactive .line {
+    opacity: 0;
+  }
+
+  #custom-cursor.is-interactive .corner.top-left {
+    border-right-color: transparent;
+    border-bottom-color: transparent;
+  }
+
+  #custom-cursor.is-interactive .corner.top-right {
+    border-left-color: transparent;
+    border-bottom-color: transparent;
+  }
+
+  #custom-cursor.is-interactive .corner.bottom-left {
+    border-top-color: transparent;
+    border-right-color: transparent;
+  }
+
+  #custom-cursor.is-interactive .corner.bottom-right {
+    border-top-color: transparent;
+    border-left-color: transparent;
+  }
+
+  .line.vertical {
+    width: 1px;
+    height: 6px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .line.horizontal {
+    height: 1px;
+    width: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .line.top {
+    top: 5px;
+  }
+
+  .line.bottom {
+    bottom: 5px;
+  }
+
+  .line.left {
+    left: 5px;
+  }
+
+  .line.right {
+    right: 5px;
+  }
+
+  @media (hover: none), (pointer: coarse) {
+    #custom-cursor {
+      display: none !important;
+    }
+  }
+</style>
+<div aria-hidden="true" id="custom-cursor">
+<div class="cursor-frame">
+<div class="corner top-left"></div>
+<div class="corner top-right"></div>
+<div class="corner bottom-left"></div>
+<div class="corner bottom-right"></div>
+<div class="line vertical top"></div>
+<div class="line vertical bottom"></div>
+<div class="line horizontal left"></div>
+<div class="line horizontal right"></div>
+</div>
+<span aria-hidden="true" class="cursor-hover-text" id="cursor-hover-text"></span>
+<span aria-hidden="true" class="cursor-hover-timing" id="cursor-hover-timing"></span>
+</div>
+<script>
+  const cursor = document.getElementById('custom-cursor');
+  const cursorHoverText = document.getElementById('cursor-hover-text');
+  let activeHoverTarget = null;
+  let isCursorHoldActive = false;
+
+  const cursorMotionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const cursorFinePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
+
+  // Performance: touch/coarse-pointer devices never use the custom cursor, so
+  // avoid installing its document/window listeners or creating its rAF state.
+  if (!cursorFinePointer.matches) {
+    cursor?.remove();
+  } else {
+    const cursorPosition = { x: 0, y: 0, textX: 0, textY: 0, initialized: false };
+    let cursorFrame = 0;
+    let cursorLastTime = 0;
+    let textRevealFrame = 0;
+    const interactiveSelector = 'a, button, [role="button"], [hide-custom-cursor-on-hover], .directors__list__item, .w-nav-button, .menu-toggle, .menu__close, [custom-cursor-hover-state]';
+
+    const hideHoverText = () => {
+      cancelAnimationFrame(textRevealFrame);
+      textRevealFrame = 0;
+      cursorHoverText.classList.remove('is-revealed');
+    };
+
+    const showHoverText = (text) => {
+      const value = String(text || '').trim();
+      if (!value || isCursorHoldActive || cursor.classList.contains('is-suppressed')) {
+        hideHoverText();
+        return;
+      }
+      if (cursorHoverText.textContent === value && (cursorHoverText.classList.contains('is-revealed') || textRevealFrame)) return;
+      hideHoverText();
+      cursorHoverText.replaceChildren(
+        ...Array.from(value, (character) => {
+          const wrapper = document.createElement('span');
+          const inner = document.createElement('span');
+          wrapper.className = 'cursor-char';
+          inner.textContent = character;
+          wrapper.appendChild(inner);
+          return wrapper;
+        }),
+      );
+      textRevealFrame = requestAnimationFrame(() => {
+        textRevealFrame = requestAnimationFrame(() => {
+          textRevealFrame = 0;
+          cursorHoverText.classList.add('is-revealed');
+        });
+      });
+    };
+
+    const updateCursorTarget = (target) => {
+      const element = target instanceof Element ? target : null;
+      cursor.classList.toggle('is-interactive', !!element?.closest(interactiveSelector));
+      cursor.classList.toggle('is-suppressed', !!element?.closest('[hide-cursor], input, textarea, select, [contenteditable="true"]'));
+      const mobileBrands = element?.closest('.home__brands') && window.matchMedia('(max-width: 991px), (hover: none), (pointer: coarse)').matches;
+      const nextTarget = mobileBrands || element?.closest('.home__hero__projects-lists, .home__hero__projects-current, .home__brands__list') ? null : element?.closest('[data-hover-text]') || null;
+      activeHoverTarget = nextTarget;
+      if (nextTarget) showHoverText(nextTarget.getAttribute('data-hover-text'));
+      else hideHoverText();
+    };
+
+    const positionCursor = (x, y) => {
+      cursor.style.left = '0px';
+      cursor.style.top = '0px';
+      cursor.style.transform = `translate3d(${x}px, ${y}px, 0) translate(-50%, -50%)`;
+    };
+
+    const renderCursor = (time) => {
+      cursorFrame = 0;
+      const elapsed = cursorLastTime ? Math.min(time - cursorLastTime, 64) : 1000 / 60;
+      cursorLastTime = time;
+      const follow = cursorMotionPreference.matches ? 1 : 1 - Math.pow(0.9, elapsed / (1000 / 60));
+      cursorPosition.textX += (cursorPosition.x - cursorPosition.textX) * follow;
+      cursorPosition.textY += (cursorPosition.y - cursorPosition.textY) * follow;
+      if (!cursor.classList.contains('is-hold-morphing')) {
+        positionCursor(cursorPosition.x, cursorPosition.y);
+      }
+      cursorHoverText.style.transform = `translate3d(${cursorPosition.textX - cursorPosition.x}px, ${cursorPosition.textY - cursorPosition.y}px, 0)`;
+      if (Math.abs(cursorPosition.x - cursorPosition.textX) + Math.abs(cursorPosition.y - cursorPosition.textY) > 0.05) {
+        cursorFrame = requestAnimationFrame(renderCursor);
+      } else cursorLastTime = 0;
+    };
+
+    const setCursorHoldActive = (isActive) => {
+      isCursorHoldActive = isActive;
+
+      if (isActive) {
+        hideHoverText();
+        return;
+      }
+
+      positionCursor(cursorPosition.x, cursorPosition.y);
+      cursorPosition.textX = cursorPosition.x;
+      cursorPosition.textY = cursorPosition.y;
+      cursorHoverText.style.transform = 'translate3d(0, 0, 0)';
+      updateCursorTarget(document.elementFromPoint(cursorPosition.x, cursorPosition.y));
+    };
+
+    window.pspCursor = {
+      position: positionCursor,
+      setHoldActive: setCursorHoldActive,
+      isInteractive: (target) => !!target.closest(interactiveSelector),
+    };
+
+    window.addEventListener(
+      'pointermove',
+      (event) => {
+        if (!cursorFinePointer.matches || event.pointerType === 'touch') return;
+        cursorPosition.x = event.clientX;
+        cursorPosition.y = event.clientY;
+        if (!cursorPosition.initialized) {
+          cursorPosition.textX = event.clientX;
+          cursorPosition.textY = event.clientY;
+          cursorPosition.initialized = true;
+        }
+        cursor.classList.add('is-visible');
+        updateCursorTarget(event.target);
+        if (!cursorFrame) cursorFrame = requestAnimationFrame(renderCursor);
+      },
+      { passive: true },
+    );
+
+    document.addEventListener('pointerover', (event) => updateCursorTarget(event.target));
+    window.addEventListener('pointerdown', (event) => {
+      if (event.pointerType !== 'touch' && cursor.classList.contains('is-interactive')) {
+        cursor.classList.add('is-pressed');
+      }
+    });
+    window.addEventListener('pointerup', () => cursor.classList.remove('is-pressed'));
+    window.addEventListener('pointercancel', () => cursor.classList.remove('is-pressed'));
+    window.addEventListener(
+      'scroll',
+      () => {
+        if (cursorPosition.initialized) updateCursorTarget(document.elementFromPoint(cursorPosition.x, cursorPosition.y));
+      },
+      { passive: true },
+    );
+
+    const hideCursor = () => {
+      cursor.classList.remove('is-visible', 'is-interactive', 'is-pressed');
+      activeHoverTarget = null;
+      cursorPosition.initialized = false;
+      cancelAnimationFrame(cursorFrame);
+      cursorFrame = 0;
+      cursorLastTime = 0;
+      hideHoverText();
+    };
+    document.documentElement.addEventListener('pointerleave', hideCursor);
+    window.addEventListener('blur', hideCursor);
+    cursorFinePointer.addEventListener('change', hideCursor);
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) hideCursor();
+    });
+  }
+</script></div><div class="w-embed"><style>
+  section:has(.video-background) {
+	overflow: hidden;    
+  }
+
+  .video-background video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    &.black-n-white {
+      filter: grayscale(1) brightness(0.5);
+    }
+  }
+
+  .particles::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background-image: radial-gradient(circle, #000 25%, transparent 26%);
+    background-image: conic-gradient(from 0deg, #000 90deg, transparent 90deg);
+    background-size: 5px 5px;
+    mix-blend-mode: multiply;
+    opacity: 0.55;
+  }
+</style></div><div class="w-embed"><!-- Reset -->
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  a {
+    all: unset;
+    cursor: pointer;
+  }
+
+  body {
+    color: black;
+  }
+
+  html,
+  body,
+  div,
+  span,
+  applet,
+  object,
+  iframe,
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p,
+  blockquote,
+  pre,
+  a,
+  abbr,
+  acronym,
+  address,
+  big,
+  cite,
+  code,
+  del,
+  dfn,
+  em,
+  img,
+  ins,
+  kbd,
+  q,
+  s,
+  samp,
+  small,
+  strike,
+  strong,
+  sub,
+  sup,
+  tt,
+  var,
+  b,
+  u,
+  i,
+  center,
+  dl,
+  dt,
+  dd,
+  ol,
+  ul,
+  li,
+  fieldset,
+  form,
+  label,
+  legend,
+  table,
+  caption,
+  tbody,
+  tfoot,
+  thead,
+  tr,
+  th,
+  td,
+  article,
+  aside,
+  canvas,
+  details,
+  embed,
+  figure,
+  figcaption,
+  footer,
+  header,
+  hgroup,
+  menu,
+  nav,
+  output,
+  ruby,
+  section,
+  summary,
+  time,
+  mark,
+  audio,
+  video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+  }
+  /* HTML5 display-role reset for older browsers */
+  article,
+  aside,
+  details,
+  figcaption,
+  figure,
+  footer,
+  header,
+  hgroup,
+  menu,
+  nav,
+  section {
+    display: block;
+  }
+  body {
+    line-height: 1;
+  }
+  ol,
+  ul {
+    list-style: none;
+  }
+  blockquote,
+  q {
+    quotes: none;
+  }
+  blockquote:before,
+  blockquote:after,
+  q:before,
+  q:after {
+    content: '';
+    content: none;
+  }
+  table {
+    border-collapse: collapse;
+    border-spacing: 0;
+  }
+</style>
+<!-- safari ios remove video controls -->
+<style>
+  video::-webkit-media-controls {
+    display: none !important;
+  }
+
+  video::-webkit-media-controls-panel {
+    display: none !important;
+  }
+</style>
+<!-- Responsive -->
+<style>
+  @media screen and (min-width: 991px) and (max-width: 1275px) {
+    .header__navigation {
+      width: 650px;
+    }
+
+    .typography-heading-bold,
+    .typography-heading-light {
+      font-size: 64px;
+    }
+  }
+
+  /* Wide screens */
+  @media screen and (min-width: 1921px) {
+    .typography-heading-bold,
+    .typography-heading-light {
+      font-size: 6vw;
+    }
+
+    .typography-sub-heading-uppercase,
+    .typography-sub-heading {
+      font-size: 2.75rem;
+    }
+
+    .typography-body-bold,
+    .typography-body-light {
+      font-size: 18px;
+      line-height: 100%;
+    }
+
+    .home__about__paragraph,
+    .text-block-16 {
+      font-size: 1.5vw;
+    }
+
+    header > a {
+      scale: 1.5;
+      padding-left: 30px;
+      padding-top: 5px;
+    }
+
+    .header__navigation {
+      width: 45vw;
+    }
+
+    .footer__come-say-hi {
+      width: 22vw;
+      height: 110px;
+    }
+
+    .about-us__info__block_2__text {
+      width: 60%;
+    }
+
+    .about-us__info__block_2__bottom {
+      width: 50%;
+    }
+  }
+</style>
+<style>
+  ::selection {
+    background: #ce0758;
+    color: #72f9c8;
+    text-shadow: none;
+  }
+
+  ::-moz-selection {
+    background: #ce0758;
+    color: #72f9c8;
+    text-shadow: none;
+  }
+</style></div><div class="d-none w-embed w-script"><style>
+  body {
+    overflow-x: hidden;
+  }
+
+  :root {
+    --psp-viewport-height: 100vh;
+    --psp-stage-height: var(--psp-viewport-height);
+    --psp-stage-bottom-inset: 0px;
+  }
+
+  @supports (height: 100dvh) {
+    :root {
+      --psp-viewport-height: 100dvh;
+    }
+  }
+
+  html,
+  body {
+    min-height: 100%;
+    background-color: #000;
+  }
+
+  .master-pin-wrap,
+  .home__hero,
+  .home__about,
+  .home__brands,
+  .footer {
+    min-height: var(--psp-stage-height);
+  }
+
+  .home__hero,
+  .home__about,
+  .home__brands,
+  .footer {
+    height: var(--psp-stage-height);
+  }
+
+  @media (hover: none), (pointer: coarse) {
+    html:has(body.home-intro-lock),
+    body.home-intro-lock {
+      background-color: #ff0063;
+    }
+
+    .home__loader-heading {
+      top: calc(var(--psp-viewport-height) / 2);
+    }
+
+    .header {
+      padding-top: calc(10px + env(safe-area-inset-top, 0px));
+    }
+
+    .header,
+    .home__hero,
+    .home__about,
+    .home__brands,
+    .footer__info {
+      padding-left: max(10px, env(safe-area-inset-left, 0px));
+      padding-right: max(10px, env(safe-area-inset-right, 0px));
+    }
+
+    .home__hero,
+    .footer {
+      padding-bottom: var(--psp-stage-bottom-inset);
+    }
+
+    .home__about {
+      padding-top: calc(57px + env(safe-area-inset-top, 0px));
+    }
+
+    .home__brands {
+      padding-top: calc(87px + env(safe-area-inset-top, 0px));
+    }
+
+    .home__about__bottom-part,
+    .home__brands .link-4,
+    .home__brands .link-5,
+    .footer__links {
+      bottom: calc(10px + var(--psp-stage-bottom-inset));
+    }
+
+    .home__brands__list {
+      bottom: calc(76px + var(--psp-stage-bottom-inset));
+    }
+
+    .transition {
+      height: var(--psp-stage-height);
+    }
+
+    .menu {
+      padding-bottom: calc(10px + var(--psp-stage-bottom-inset));
+    }
+  }
+
+  @media (max-width: 991px) and (hover: none), (max-width: 991px) and (pointer: coarse) {
+    .home__hero {
+      padding-top: calc(50px + env(safe-area-inset-top, 0px));
+    }
+  }
+
+  .home-hero-intro__line {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .home-hero-intro__content {
+    opacity: 0;
+    visibility: hidden;
+  }
+
+  .home__hero__projects-list-item .home-hero-intro__content {
+    grid-column-gap: inherit;
+    grid-row-gap: inherit;
+    display: flex;
+  }
+
+  .home__hero .home__hero__projects-list-title,
+  .home__hero .home__hero__projects-list-item {
+    opacity: 0;
+    visibility: hidden;
+  }
+
+  .home__hero__projects-list-title .home-hero-intro__mask {
+    mix-blend-mode: normal;
+  }
+
+  .home__hero__projects-list-title {
+    background-color: transparent !important;
+  }
+
+  .home__hero__projects-list-title.is-revealed {
+    background-color: #fff !important;
+  }
+
+  .home-hero-stage,
+  .home-hero-aperture,
+  .home-hero-scene {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    transform-origin: center;
+    backface-visibility: hidden;
+  }
+
+  .home-hero-aperture {
+    overflow: hidden;
+    visibility: hidden;
+    pointer-events: none;
+    isolation: isolate;
+  }
+
+  .home-hero-intro__mask {
+    position: absolute;
+    z-index: 2;
+    inset: 0;
+    pointer-events: none;
+    background-color: var(--home-hero-intro-mask, #fff);
+    transform: scaleX(0);
+    transform-origin: left center;
+    mix-blend-mode: difference;
+  }
+
+  .home__hero__projects-list-item {
+    position: relative;
+    overflow: hidden;
+    --home-hero-project-progress: 0%;
+  }
+
+  /* GPU-Accelerated Progress Bar */
+  .home__hero__projects-list-item::before {
+    content: '';
+    position: absolute;
+    z-index: 2;
+    inset: 0;
+    width: 100%;
+    transform-origin: right center;
+    transform: scaleX(calc(100% - var(--home-hero-project-progress, 0%)));
+    pointer-events: none;
+    background-color: #fff;
+    opacity: 0;
+    mix-blend-mode: difference;
+    will-change: transform;
+  }
+
+  body.hero-intro-complete .home__hero__projects-list-item.selected::before {
+    opacity: 1;
+    transition: opacity 0.2s ease;
+  }
+
+  .home__hero__projects-current {
+    visibility: hidden;
+    will-change: transform, opacity;
+  }
+
+  .home__brands__list-item {
+    position: relative;
+    overflow: visible;
+    --home-brands-project-progress: 0%;
+  }
+
+  .home__brands__list-item::before {
+    content: '';
+    position: absolute;
+    z-index: 2;
+    inset: 0;
+    width: 100%;
+    transform-origin: right center;
+    transform: scaleX(calc(100% - var(--home-brands-project-progress, 0%)));
+    pointer-events: none;
+    background-color: #fff;
+    opacity: 0;
+    mix-blend-mode: difference;
+    will-change: transform;
+  }
+
+  .home__brands__list-item.selected::before {
+    opacity: 1;
+    transition: opacity 0.2s ease;
+  }
+</style>
+</div><div class="d-none w-embed w-script"><style>
+  .pin-spacer {
+    z-index: 0 !important;
+  }
+
+  :root {
+    --psp-stage-height: var(--psp-viewport-height, 100vh) !important;
+  }
+
+  .master-pin-wrap {
+    height: var(--psp-stage-height) !important;
+    min-height: var(--psp-stage-height);
+    max-height: var(--psp-stage-height) !important;
+  }
+
+  .home__hero,
+  .home__about,
+  .home__brands,
+  .footer {
+    height: var(--psp-stage-height) !important;
+    min-height: var(--psp-stage-height) !important;
+  }
+
+  html.home-pinned-scroll,
+  html.home-pinned-scroll body {
+    overflow-x: clip;
+  }
+
+  .home-is-scrolling .home__about .blob {
+    animation-play-state: paused;
+  }
+
+  .home-scroll-track {
+    position: relative;
+    z-index: 0;
+    height: calc(var(--psp-stage-height) + var(--psp-scroll-distance));
+    overflow: clip;
+    overflow-anchor: none;
+  }
+
+  .home-scroll-track > .master-pin-wrap {
+    position: sticky !important;
+    top: 0;
+    align-self: start;
+  }
+
+  /* Mobile stage, without dynamic viewport units:
+     - The stage and its panels are 100lvh (toolbars hidden) and fixed to the
+       top, so they always cover the screen and never resize.
+     - Bottom-anchored content is moved into a .home-bottom-dock per panel.
+       A dock is fixed to the bottom edge (bottom: 0, top: auto), and the
+       browser moves bottom-fixed layers together with its toolbar, so this
+       content stays on the visible edge without jumping or leaving a gap. */
+  @media (hover: none), (pointer: coarse) {
+    :root {
+      --psp-stage-height: 100vh !important;
+    }
+
+    @supports (height: 100lvh) {
+      :root {
+        --psp-stage-height: 100lvh !important;
+      }
+    }
+
+    .home-scroll-track > .master-pin-wrap {
+      position: fixed !important;
+      top: 0;
+      left: 0;
+      width: 100%;
+      overflow: hidden !important;
+    }
+
+    .home-bottom-dock {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      height: var(--psp-stage-height);
+      pointer-events: none;
+    }
+
+    .home-bottom-dock > * {
+      pointer-events: auto;
+    }
+
+    .home-bottom-dock > .home__projects-nav {
+      position: absolute;
+      right: 10px;
+      bottom: max(5px, env(safe-area-inset-bottom, 0px));
+      left: 10px;
+    }
+
+    .home-bottom-dock > .home__about__bottom-part,
+    .home-bottom-dock > .link-4,
+    .home-bottom-dock > .link-5,
+    .home-bottom-dock > .footer__links {
+      bottom: max(10px, env(safe-area-inset-bottom, 0px)) !important;
+    }
+
+    .home-bottom-dock > .home__brands__list {
+      bottom: calc(76px + env(safe-area-inset-bottom, 0px)) !important;
+    }
+  }
+
+  .home__hero {
+    z-index: 1;
+  }
+
+  .home__about {
+    position: relative;
+    z-index: 10;
+    background-color: #cf005d;
+    overflow: hidden;
+    isolation: isolate;
+  }
+
+  .home__about > .lava-lamp {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+  }
+
+  .home__about__paragraph,
+  .home__about__links {
+    will-change: transform;
+  }
+
+  .home__about__links {
+    overflow: hidden;
+  }
+
+  .home__about__links {
+    isolation: isolate;
+  }
+
+  .home__brands {
+    isolation: isolate;
+    overflow: hidden;
+    background-color: #000;
+  }
+
+  .footer {
+    overflow: hidden;
+  }
+
+  .home__about__links > a {
+    position: relative;
+    z-index: 2;
+  }
+
+  .home-about-wipe-line,
+  .home-brands-wipe-line,
+  .home-about-paragraph-block {
+    position: relative;
+    display: block;
+    overflow: hidden;
+  }
+
+  .footer__info {
+    min-width: 0;
+    overflow: visible;
+  }
+
+  .footer__video {
+    overflow: hidden;
+    isolation: isolate;
+  }
+
+  .footer-heading-line {
+    position: relative;
+    display: block;
+    overflow: visible;
+    padding-bottom: 0.08em;
+    margin-bottom: -0.08em;
+  }
+
+  .home-about-paragraph-block {
+    will-change: margin, transform;
+  }
+
+  .home-about-paragraph-content,
+  .home-about-wipe-content,
+  .home-brands-wipe-content,
+  .footer-heading-line-content {
+    display: inline-block;
+    vertical-align: top;
+    will-change: transform, opacity;
+  }
+
+  .home-about-wipe-mask,
+  .home-brands-wipe-mask,
+  .home-about-links-fill {
+    position: absolute;
+    z-index: 2;
+    inset: 0;
+    pointer-events: none;
+    will-change: transform;
+  }
+
+  .home-about-wipe-mask {
+    background-color: white;
+  }
+
+  .home-brands-wipe-mask {
+    background-color: currentColor;
+  }
+
+  @media screen and (max-width: 767px) {
+    .home-about-paragraph-block,
+    .home__about__links,
+    .footer-heading-line {
+      overflow: hidden !important;
+    }
+
+    .home__about__links > a {
+      display: inline-block;
+      will-change: transform;
+    }
+  }
+
+  .home-about-links-fill {
+    z-index: 1;
+    background-color: #c0fbe3;
+    will-change: transform;
+  }
+</style>
+<script>
+  (() => {
+    let cachedViewportHeight = window.innerHeight;
+    let cachedViewportWidth = window.innerWidth;
+    let updateScrollTrackSize;
+
+    const isCoarsePointer = window.matchMedia('(hover: none), (pointer: coarse)').matches;
+    let touchActive = false;
+    let lastScrollTime = -Infinity;
+    let stableSectionProgress;
+    let refreshingViewport = false;
+
+    const isScrollSettling = () => performance.now() - lastScrollTime < 250;
+
+    const stableViewportProbe = isCoarsePointer ? document.createElement('div') : null;
+    if (stableViewportProbe) {
+      stableViewportProbe.className = 'home-viewport-measure';
+      stableViewportProbe.setAttribute('aria-hidden', 'true');
+      stableViewportProbe.style.cssText = `position:fixed;top:0;left:0;visibility:hidden;pointer-events:none;width:0;height:${CSS.supports('height', '100lvh') ? '100lvh' : '100vh'};`;
+      document.documentElement.appendChild(stableViewportProbe);
+    }
+
+    const layoutViewportProbe = stableViewportProbe?.cloneNode();
+    if (layoutViewportProbe) {
+      layoutViewportProbe.className = 'home-layout-viewport-measure';
+      layoutViewportProbe.style.height = CSS.supports('height', '100svh') ? '100svh' : '100vh';
+      document.documentElement.appendChild(layoutViewportProbe);
+    }
+    const measureLayoutHeight = () => Math.round(layoutViewportProbe?.getBoundingClientRect().height ?? window.innerHeight);
+    let cachedLayoutHeight = measureLayoutHeight();
+
+    const rememberSectionProgress = (trigger) => {
+      if (refreshingViewport) return;
+      const widthChanged = Math.abs(cachedViewportWidth - window.innerWidth) > 1;
+      const layoutHeightChanged = isCoarsePointer && Math.abs(cachedLayoutHeight - measureLayoutHeight()) > 1;
+      if ((widthChanged || layoutHeightChanged) && stableSectionProgress !== undefined) return;
+      stableSectionProgress = trigger.progress;
+    };
+
+    const measureStageHeight = () => Math.round(stableViewportProbe?.getBoundingClientRect().height ?? window.innerHeight);
+
+    const setViewportHeight = () => {
+      cachedViewportHeight = measureStageHeight();
+      cachedLayoutHeight = measureLayoutHeight();
+      cachedViewportWidth = window.innerWidth;
+      document.documentElement.style.setProperty('--psp-viewport-height', `${cachedViewportHeight}px`);
+      document.dispatchEvent(new Event('home-viewport-resize'));
+    };
+
+    const scheduleViewportRefresh = (() => {
+      let refreshTimer = 0;
+
+      return () => {
+        clearTimeout(refreshTimer);
+        if (window.visualViewport && Math.abs(window.visualViewport.scale - 1) > 0.01) return;
+        const widthChanged = Math.abs(cachedViewportWidth - window.innerWidth) > 1;
+        const heightChanged = isCoarsePointer ? Math.abs(cachedLayoutHeight - measureLayoutHeight()) > 1 : Math.abs(cachedViewportHeight - measureStageHeight()) > 1;
+        if (!widthChanged && !heightChanged) return;
+        refreshTimer = setTimeout(
+          () => {
+            const trigger = window.ScrollTrigger?.getById('home-sections');
+            const progress = stableSectionProgress ?? trigger?.progress;
+            refreshingViewport = true;
+            setViewportHeight();
+            updateScrollTrackSize?.();
+            window.ScrollTrigger?.refresh();
+            if (isCoarsePointer && (widthChanged || heightChanged) && trigger && progress !== undefined) {
+              window.scrollTo(0, trigger.start + (trigger.end - trigger.start) * progress);
+              ScrollTrigger.update();
+            }
+            refreshingViewport = false;
+            if (trigger) rememberSectionProgress(trigger);
+          },
+          isCoarsePointer ? 250 : 150,
+        );
+      };
+    })();
+
+    setViewportHeight();
+    window.addEventListener('resize', scheduleViewportRefresh, { passive: true });
+    window.visualViewport?.addEventListener('resize', scheduleViewportRefresh, { passive: true });
+    if (isCoarsePointer) {
+      let scrollIdleTimer = 0;
+      const setScrollActive = (active) => document.documentElement.classList.toggle('home-is-scrolling', active);
+      const scheduleScrollIdle = () => {
+        clearTimeout(scrollIdleTimer);
+        scrollIdleTimer = setTimeout(() => {
+          if (touchActive) return;
+          if (isScrollSettling()) scheduleScrollIdle();
+          else setScrollActive(false);
+        }, 250);
+      };
+      window.addEventListener(
+        'scroll',
+        () => {
+          lastScrollTime = performance.now();
+          setScrollActive(true);
+          scheduleScrollIdle();
+        },
+        { passive: true },
+      );
+      window.addEventListener(
+        'touchstart',
+        () => {
+          touchActive = true;
+          clearTimeout(scrollIdleTimer);
+          setScrollActive(true);
+        },
+        { passive: true, capture: true },
+      );
+      const finishTouch = (event) => {
+        touchActive = event.touches.length > 0;
+        if (!touchActive) {
+          scheduleScrollIdle();
+        }
+      };
+      window.addEventListener('touchend', finishTouch, { passive: true, capture: true });
+      window.addEventListener('touchcancel', finishTouch, { passive: true, capture: true });
+      document.addEventListener('visibilitychange', () => {
+        if (document.hidden) {
+          touchActive = false;
+          clearTimeout(scrollIdleTimer);
+          setScrollActive(false);
+        } else scheduleViewportRefresh();
+      });
+    }
+
+    const ready = (callback) => {
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', callback, { once: true });
+        return;
+      }
+      callback();
+    };
+
+    const canAnimate = () => !window.matchMedia('(prefers-reduced-motion: reduce)').matches && window.gsap && window.ScrollTrigger && window.SplitText;
+    const clamp01 = (value) => Math.min(Math.max(value, 0), 1);
+    const createSpan = (className) => {
+      const span = document.createElement('span');
+      span.className = className;
+      return span;
+    };
+
+    const wrapLineContent = (line, contentClass) => {
+      const content = createSpan(contentClass);
+      while (line.firstChild) content.appendChild(line.firstChild);
+      line.appendChild(content);
+      return content;
+    };
+
+    const splitParagraphBlocks = (paragraph) => {
+      const blockHtml = paragraph.innerHTML
+        .split(/(?:<br\s*\/?>\s*)+/i)
+        .map((block) => block.trim())
+        .filter(Boolean);
+      paragraph.innerHTML = '';
+      return blockHtml.map((html) => {
+        const block = createSpan('home-about-paragraph-block');
+        const content = createSpan('home-about-paragraph-content');
+        content.innerHTML = html;
+        block.appendChild(content);
+        paragraph.appendChild(block);
+        return { block, content };
+      });
+    };
+
+    const wrapWipeLines = (lines, options = {}) =>
+      lines.map((line) => {
+        const contentClass = options.contentClass || 'home-about-wipe-content';
+        const maskClass = options.maskClass || 'home-about-wipe-mask';
+        const maskOrigin = options.maskOrigin || 'right center';
+        const forceAlignRight = options.forceAlignRight || false;
+
+        const parentStyle = getComputedStyle(line.parentElement);
+        const alignRight = forceAlignRight || parentStyle.textAlign === 'right' || parentStyle.alignItems === 'flex-end' || parentStyle.justifyContent === 'flex-end';
+
+        line.style.width = 'fit-content';
+        line.style.maxWidth = '100%';
+        line.style.marginLeft = alignRight ? 'auto' : '';
+
+        const content = wrapLineContent(line, contentClass);
+        const mask = createSpan(maskClass);
+        line.appendChild(mask);
+
+        gsap.set(content, { autoAlpha: 0 });
+        gsap.set(mask, { scaleX: 0, transformOrigin: maskOrigin });
+
+        return { content, mask };
+      });
+
+    const createLinksFill = (links) => {
+      let fill = links.querySelector(':scope > .home-about-links-fill');
+      if (!fill) {
+        fill = createSpan('home-about-links-fill');
+        links.prepend(fill);
+      }
+      return fill;
+    };
+
+    const initHomeAboutTransition = () => {
+      if (!canAnimate()) return;
+      gsap.registerPlugin(ScrollTrigger, SplitText);
+      // const isMobileLayout = window.matchMedia('(max-width: 767px)').matches;
+      const isMobileLayout = isCoarsePointer;
+
+      // 1. SELECTORS
+      const hero = document.querySelector('.home__hero');
+      const about = document.querySelector('.home__about');
+      const brands = document.querySelector('.home__brands');
+      const footer = document.querySelector('.footer');
+
+      const paragraph = document.querySelector('.home__about__paragraph');
+      const links = document.querySelector('.home__about__links');
+      const heading = document.querySelector('.home__about__heading');
+      const aboutEnd = document.querySelector('.home__about-end');
+      const brandsHeading = brands?.querySelector('.typography-heading-bold');
+      const logoLink = document.querySelector('.header > a.w-inline-block');
+      const brandsBottomChildren = brands ? gsap.utils.toArray('.home__brands__bottom-part > *') : [];
+      // const brandsExtraOpacityElements = brands ? gsap.utils.toArray('.text-block-13, .link-4') : [];
+      const brandsExtraOpacityElements = brands ? gsap.utils.toArray('.text-block-13, .link-4, .link-5, .home__brands__list.mobile') : [];
+
+      if (!hero || !about || !brands || !footer) return;
+      document.documentElement.classList.add('home-pinned-scroll');
+      about.dataset.horizontalProgress = '0';
+
+      // ========================================================================
+      // 2. TEXT SPLITTING
+      // ========================================================================
+      let wipeItems = [];
+      let headingLines = [];
+      if (heading) {
+        const headingSplit = new SplitText(heading, { type: 'lines', linesClass: 'home-about-wipe-line' });
+        wipeItems = wrapWipeLines(headingSplit.lines);
+        headingLines = headingSplit.lines;
+      }
+
+      const brandWipeItems = [];
+      if (brandsHeading) {
+        const targets = gsap.utils.toArray(':scope > *', brandsHeading).length ? gsap.utils.toArray(':scope > *', brandsHeading) : [brandsHeading];
+        targets.forEach((target) => {
+          const split = new SplitText(target, { type: 'lines', linesClass: 'home-brands-wipe-line' });
+          brandWipeItems.push(...wrapWipeLines(split.lines, { contentClass: 'home-brands-wipe-content', maskClass: 'home-brands-wipe-mask', maskOrigin: 'right center', forceAlignRight: true }));
+        });
+      }
+
+      const footerInfo = footer.querySelector('.footer__info');
+      const footerHeading = footerInfo?.querySelector(':scope > .footer__heading');
+      const footerComeSayHi = footer.querySelector('.footer__come-say-hi');
+      const footerLocations = footerInfo?.querySelector('.locations-block-start');
+      const footerAddressItems = gsap.utils.toArray('.footer__addresses > *', footerInfo);
+      const footerLinkItems = gsap.utils.toArray('.footer__links > *', footerInfo);
+      const footerNavItems = gsap.utils.toArray('.footer__nav > *', footerInfo);
+      let footerHeadingLineContents = [];
+
+      if (footerHeading) {
+        const splitFooterHeading = new SplitText(footerHeading, { type: 'lines', linesClass: 'footer-heading-line' });
+        footerHeadingLineContents = splitFooterHeading.lines.map((line) => wrapLineContent(line, 'footer-heading-line-content'));
+      }
+
+      const paragraphBlocks = splitParagraphBlocks(paragraph);
+      const paragraphBlockElements = paragraphBlocks.map((i) => i.block);
+      const paragraphContents = paragraphBlocks.map((i) => i.content);
+      const linksFill = createLinksFill(links);
+
+      // ========================================================================
+      // 3. LAYOUT PREPARATION
+      // ========================================================================
+      const pinWrap = document.createElement('div');
+      pinWrap.className = 'master-pin-wrap';
+      hero.parentNode.insertBefore(pinWrap, hero);
+      pinWrap.appendChild(hero);
+      pinWrap.appendChild(about);
+      pinWrap.appendChild(brands);
+      pinWrap.appendChild(footer);
+
+      let scrollTrack;
+      if (isMobileLayout) {
+        scrollTrack = document.createElement('div');
+        scrollTrack.className = 'home-scroll-track';
+        pinWrap.parentNode.insertBefore(scrollTrack, pinWrap);
+        scrollTrack.appendChild(pinWrap);
+      }
+
+      gsap.set(pinWrap, { display: 'grid', position: 'relative', height: 'var(--psp-viewport-height)', overflow: 'hidden', zIndex: 10 });
+      gsap.set([hero, about, brands, footer], { gridArea: '1 / 1', width: '100%', height: 'var(--psp-viewport-height)', overflow: 'hidden' });
+
+      gsap.set(hero, { zIndex: 1 });
+      gsap.set(about, { yPercent: 100, y: 2, xPercent: 0, zIndex: 2 });
+      gsap.set(brands, { xPercent: 100, yPercent: 0, zIndex: 3 });
+      const FOOTER_START_Y_PERCENT = 120;
+      gsap.set(footer, { yPercent: FOOTER_START_Y_PERCENT, xPercent: 0, zIndex: 4, autoAlpha: 0 });
+
+      if (brandsBottomChildren.length) gsap.set(brandsBottomChildren, { x: cachedViewportWidth });
+      if (brandsExtraOpacityElements.length) gsap.set(brandsExtraOpacityElements, { opacity: 0 });
+
+      const wipeEaseFill = window.CustomEase ? CustomEase.create('fill', '0.85, 0.0, 0.15, 1.0') : 'power2.inOut';
+      const wipeEaseReveal = window.CustomEase ? CustomEase.create('reveal', '0.19, 1.0, 0.22, 1.0') : 'power2.inOut';
+
+      if (isMobileLayout) {
+        // On mobile the reveal is time-based, so keep the actual layout
+        // boxes stationary and animate only their clipped contents. This
+        // prevents paragraph text and social links from travelling through
+        // each other while the section is pinned.
+        gsap.set(paragraphBlockElements, { marginBottom: 12, overflow: 'hidden' });
+        gsap.set(paragraphContents, { y: 0, yPercent: 112, opacity: 1, visibility: 'visible' });
+        gsap.set(links, {
+          opacity: 1,
+          y: 0,
+          visibility: 'visible',
+          clipPath: 'inset(0 100% 0 0)',
+          willChange: 'clip-path',
+        });
+      } else {
+        // Desktop remains exactly as the original implementation.
+        gsap.set(paragraphContents, { y: '50vh', opacity: 1, visibility: 'visible' });
+        gsap.set(paragraphBlockElements, { marginBottom: 12, overflow: 'visible' });
+        gsap.set(links, { opacity: 1, y: '50vh', visibility: 'visible' });
+      }
+
+      gsap.set(aboutEnd, { autoAlpha: 0, y: 30 });
+      gsap.set(linksFill, { scaleX: 0, transformOrigin: 'left center' });
+
+      const footerMetaItems = [footerLocations, ...footerAddressItems, ...footerLinkItems, ...footerNavItems].filter(Boolean);
+      if (logoLink) gsap.set(logoLink, { clearProps: 'opacity,visibility' });
+
+      // ========================================================================
+      // 4. TIMELINE MODULARIZATION
+      // ========================================================================
+      const getAboutRevealTimeline = () => {
+        const tl = gsap.timeline();
+        tl.to(about, { yPercent: 0, y: 0, duration: 1, ease: 'none' }).to(paragraphContents, { y: 0, duration: 0.7, stagger: 0.09, ease: 'power3.out' }, 0.5).to(links, { y: 0, duration: 0.62, ease: 'power3.out' }, '-=0.65');
+        return tl;
+      };
+
+      const getHeadingWipeTimeline = () => {
+        const tl = gsap.timeline();
+        if (heading && wipeItems.length) {
+          tl.to(
+            wipeItems.map((i) => i.mask),
+            { scaleX: 1, transformOrigin: 'right center', duration: 0.8, stagger: 0.1, ease: wipeEaseFill },
+          )
+            .set(
+              wipeItems.map((i) => i.content),
+              { autoAlpha: 1 },
+              '+=0.1',
+            )
+            .to(
+              wipeItems.map((i) => i.mask),
+              { scaleX: 0, transformOrigin: 'left center', duration: 0.8, stagger: 0.1, ease: wipeEaseReveal },
+              '<',
+            );
+        }
+        if (aboutEnd) tl.to(aboutEnd, { autoAlpha: 1, y: 0, duration: 0.6, ease: 'power1.out' }, '-=0.8');
+        return tl;
+      };
+
+      const getHorizontalTimeline = () => {
+        const tl = gsap.timeline();
+        gsap.set(linksFill, { zIndex: 10, transformOrigin: 'right center' });
+
+        tl.to(linksFill, { scaleX: 1, duration: 2.8, ease: 'power2.inOut' }, 0);
+        if (headingLines.length) tl.to(headingLines, { x: '-200vw', duration: 4.0, stagger: { amount: 0.4 }, ease: 'power1.inOut' }, 0);
+
+        tl.to(paragraphBlockElements, { x: '-150vw', duration: 1.8, stagger: { amount: 0.2 }, ease: 'power2.in' }, 0)
+          .to(links, { x: '-150vw', duration: 1.6, ease: 'power2.in' }, 0)
+          .to(aboutEnd, { x: '-150vw', duration: 1.7, ease: 'power2.in' }, 0)
+          .to(brands, { xPercent: 0, duration: 3.08, ease: 'none' }, 1.5);
+        return tl;
+      };
+
+      const getBrandsRevealTimeline = () => {
+        const tl = gsap.timeline();
+        if (brandWipeItems.length) {
+          tl.to(
+            brandWipeItems.map((i) => i.mask),
+            { scaleX: 1, transformOrigin: 'right center', duration: 0.55, stagger: 0.05, ease: wipeEaseFill },
+          )
+            .set(
+              brandWipeItems.map((i) => i.content),
+              { autoAlpha: 1 },
+              '>',
+            )
+            .to(
+              brandWipeItems.map((i) => i.mask),
+              { scaleX: 0, transformOrigin: 'left center', duration: 0.45, stagger: 0.05, ease: wipeEaseReveal },
+              '>',
+            );
+        }
+        if (brandsBottomChildren.length) tl.to(brandsBottomChildren, { x: 0, duration: 2.2, stagger: 0.15, ease: 'power2.out' }, 0);
+        if (brandsExtraOpacityElements.length) tl.to(brandsExtraOpacityElements, { opacity: 1, duration: 1.5, stagger: 0.15, ease: 'power2.inOut' }, 0);
+        return tl;
+      };
+
+      const footerVideo = footer.querySelector('.footer__video > video');
+      const footerContactContent = footerComeSayHi?.querySelector('.div-block-11');
+      const footerReveals = [];
+
+      const addFooterReveal = (target, anchor, from, to, index = 0) => {
+        if (!target || !anchor) return;
+        footerReveals.push({
+          target,
+          anchor,
+          index,
+          from,
+          to,
+          startOffset: 0,
+          motion: gsap.fromTo(target, from, { ...to, duration: 1, ease: 'power1.inOut', paused: true }),
+        });
+      };
+
+      addFooterReveal(footerVideo, footerVideo?.parentElement, { scale: 2, yPercent: -68, transformOrigin: '50% 50%' }, { scale: 1, yPercent: 0, ease: 'none' });
+      footerHeadingLineContents.forEach((line, index) => {
+        addFooterReveal(line, line.parentElement, { yPercent: 105, autoAlpha: 0 }, { yPercent: 0, autoAlpha: 1 }, index);
+      });
+      addFooterReveal(footerComeSayHi, footerComeSayHi, { clipPath: 'inset(0 100% 0 0)' }, { clipPath: 'inset(0 0% 0 0)' });
+      addFooterReveal(footerContactContent, footerContactContent, { x: 24, autoAlpha: 0 }, { x: 0, autoAlpha: 1 }, 1);
+      footerMetaItems.forEach((item, index) => {
+        addFooterReveal(item, item, { y: 0, x: 24, autoAlpha: 0 }, { x: 0, autoAlpha: 1 }, index % 3);
+      });
+
+      const measureFooterReveals = () => {
+        const footerBounds = footer.getBoundingClientRect();
+        const viewportHeight = document.documentElement.clientHeight;
+        footerReveals.forEach((reveal) => {
+          const bounds = reveal.anchor.getBoundingClientRect();
+          const localTop = bounds.top - footerBounds.top;
+          const visibleInset = Math.min(bounds.height * 0.2, 16);
+          const availableTravel = viewportHeight - localTop - visibleInset;
+          reveal.startOffset = Math.max(0.25, Math.min(95, (availableTravel / footerBounds.height) * 100) * (1 - reveal.index * 0.045));
+        });
+
+        // Waterfall overlap: the next reveal starts while the previous one
+        // is roughly 72% complete (0.36s into a 0.5s reveal).
+        for (let index = 1; index < footerReveals.length; index += 1) {
+          const previous = footerReveals[index - 1];
+          const current = footerReveals[index];
+          const overlapDistance = Math.max(2, previous.startOffset * 0.28);
+          current.startOffset = Math.min(current.startOffset, Math.max(0.25, previous.startOffset - overlapDistance));
+        }
+      };
+
+      const syncFooterReveal = () => {
+        const footerOffset = Number(gsap.getProperty(footer, 'yPercent'));
+        footerReveals.forEach(({ motion, startOffset }) => {
+          motion.progress(clamp01(1 - footerOffset / startOffset));
+        });
+      };
+      measureFooterReveals();
+
+      const getFooterTimeline = () => {
+        const tl = gsap.timeline();
+        tl.set(footer, { autoAlpha: 1 }).to(footer, { yPercent: 0, duration: 3.2, ease: 'power2.out' });
+        if (logoLink) tl.to(logoLink, { autoAlpha: 0, duration: 0.15, ease: 'power2.out' }, 0.7);
+        return tl;
+      };
+
+      // ========================================================================
+      // 5. MASTER TRANSITIONS + MOBILE AUTOPLAY REVEALS
+      // ========================================================================
+      const setSectionMediaActive = (section, active) => {
+        const value = String(active);
+        if (section.dataset.mediaActive !== value) section.dataset.mediaActive = value;
+      };
+
+      let readSectionOffsets = () => ({
+        aboutY: Number(gsap.getProperty(about, 'yPercent')),
+        brandsX: Number(gsap.getProperty(brands, 'xPercent')),
+        footerY: Number(gsap.getProperty(footer, 'yPercent')),
+      });
+
+      const updateTransitionProgressData = () => {
+        const { aboutY, brandsX, footerY } = readSectionOffsets();
+        setSectionMediaActive(hero, aboutY > 0.5 && brandsX > 0.5 && footerY > 0.5);
+        setSectionMediaActive(about, aboutY < 100 && brandsX > 0.5 && footerY > 0.5);
+        setSectionMediaActive(brands, brandsX < 100 && footerY > 0.5);
+        setSectionMediaActive(footer, footerY < 100);
+        if (isCoarsePointer) return;
+        let horizontalProgress = 0;
+        const linksTargetX = cachedViewportWidth * -1.5;
+        const linksCurrentX = Number(gsap.getProperty(links, 'x'));
+        if (Number.isFinite(linksCurrentX) && Math.abs(linksTargetX) > 0.0001) {
+          horizontalProgress = clamp01(Math.abs(linksCurrentX) / Math.abs(linksTargetX));
+        }
+        about.dataset.horizontalProgress = String(horizontalProgress);
+
+        const brandsXPercent = Number(gsap.getProperty(brands, 'xPercent'));
+        if (Number.isFinite(brandsXPercent)) {
+          about.dataset.brandProgress = String(clamp01(1 - brandsXPercent / 100));
+        }
+      };
+
+      if (isMobileLayout) {
+        const MOBILE_VIEW_ENTRY_LINE = 0.9; // item top is 10% inside the visible viewport
+
+        // Bottom-anchored content moves into a fixed bottom dock per panel
+        // (see .home-bottom-dock). Each dock gets the same motion as its panel.
+        // Copy the panel's inherited text styles and side padding (static positions).
+        const DOCK_PANEL_STYLES = ['color', 'fontFamily', 'fontSize', 'fontStyle', 'fontWeight', 'letterSpacing', 'lineHeight', 'textAlign', 'textTransform', 'paddingLeft', 'paddingRight'];
+        const bottomDocks = new Map();
+        const createBottomDock = (panel, selectors) => {
+          const items = selectors.map((selector) => panel.querySelector(selector)).filter(Boolean);
+          if (!items.length) return;
+          const dock = document.createElement('div');
+          dock.className = 'home-bottom-dock';
+          const panelStyle = getComputedStyle(panel);
+          DOCK_PANEL_STYLES.forEach((property) => {
+            dock.style[property] = panelStyle[property];
+          });
+          items.forEach((item) => dock.appendChild(item));
+          panel.after(dock);
+          bottomDocks.set(panel, dock);
+        };
+        createBottomDock(hero, ['.home__projects-nav.mobile']);
+        createBottomDock(about, ['.home__about__bottom-part']);
+        createBottomDock(brands, ['.link-4', '.link-5', '.home__brands__list.mobile']);
+        createBottomDock(footer, ['.footer__links']);
+        const withDock = (panel) => [panel, bottomDocks.get(panel)].filter(Boolean);
+
+        // Interleave stacking: each dock sits above its panel, below the next one.
+        [hero, about, brands, footer].forEach((panel, index) => {
+          gsap.set(panel, { zIndex: index * 2 + 1 });
+          if (bottomDocks.has(panel)) gsap.set(bottomDocks.get(panel), { zIndex: index * 2 + 2 });
+        });
+        if (bottomDocks.has(about)) gsap.set(bottomDocks.get(about), { yPercent: 100, y: 2 });
+        if (bottomDocks.has(brands)) gsap.set(bottomDocks.get(brands), { xPercent: 100 });
+        if (bottomDocks.has(footer)) gsap.set(bottomDocks.get(footer), { yPercent: FOOTER_START_Y_PERCENT, autoAlpha: 0 });
+
+        const REVEAL_EASE = 'power3.out'; // primary ease for all content reveals
+        const REVEAL_EASE_SOFT = 'power2.out'; // same family, gentler tail — heaviest element only
+        const D_FAST = 0.5; // small accents / short copy
+        const D_BASE = 0.7; // default paragraph, link, content reveal
+        const D_SLOW = 0.85; // largest/heaviest element (video)
+        // About + Brands keep their original effects (wipe, slide, clip, fade)
+        // on a soft ease-out scale, and play as a waterfall (see below).
+        const SOFT_EASE = 'power2.out';
+        const SOFT_DURATION = 0.7;
+        const SOFT_STAGGER = 0.06;
+        const WIPE_FILL_DURATION = 0.3; // colour block grows over the line
+        const WIPE_FILL_EASE = 'power2.inOut';
+        const WIPE_REVEAL_DURATION = 0.45; // colour block pulls away from the text
+        const WIPE_REVEAL_EASE = 'power3.out';
+        const WIPE_LINE_STAGGER = 0.05;
+
+        const playRevealOnce = (item) => {
+          if (item.started) return;
+          item.started = true;
+          item.motion.play();
+        };
+
+        // WATERFALL -------------------------------------------------------
+        // Reveals that become due together play one after another instead of
+        // all at once: each starts when the previous one is ~70% through
+        // (visually almost settled), or right away if that one has finished.
+        const WATERFALL_HANDOFF = 0.2;
+        const createWaterfall = () => {
+          let nextStartTime = 0;
+          return (item) => {
+            if (item.started) return;
+            item.started = true;
+            const now = gsap.ticker.time;
+            const startTime = Math.max(now, nextStartTime);
+            nextStartTime = startTime + item.motion.duration() * WATERFALL_HANDOFF;
+            gsap.delayedCall(startTime - now, () => item.motion.play());
+          };
+        };
+        const playAboutReveal = createWaterfall();
+        const playBrandsReveal = createWaterfall();
+
+        const aboutViewReveals = [];
+        const footerViewReveals = [];
+
+        const addViewReveal = (collection, anchor, motion) => {
+          if (!anchor || !motion) return;
+          collection.push({
+            anchor,
+            motion,
+            started: false,
+          });
+        };
+
+        // grouped: every line is covered first, then all are revealed (About).
+        // Otherwise each line runs its own cover/reveal, staggered (Brands).
+        const createLineWipe = (lineItems, grouped = false) => {
+          const wipe = gsap.timeline({ paused: true, defaults: { overwrite: 'auto' } });
+          if (grouped) {
+            const masks = lineItems.map((item) => item.mask);
+            return wipe
+              .to(masks, { scaleX: 1, transformOrigin: 'right center', duration: WIPE_FILL_DURATION, stagger: WIPE_LINE_STAGGER, ease: WIPE_FILL_EASE }, 0)
+              .set(
+                lineItems.map((item) => item.content),
+                { autoAlpha: 1 },
+                '>',
+              )
+              .to(masks, { scaleX: 0, transformOrigin: 'left center', duration: WIPE_REVEAL_DURATION, stagger: WIPE_LINE_STAGGER, ease: WIPE_REVEAL_EASE }, '>');
+          }
+          lineItems.forEach((item, index) => {
+            wipe
+              .to(item.mask, { scaleX: 1, transformOrigin: 'right center', duration: WIPE_FILL_DURATION, ease: WIPE_FILL_EASE }, index * WIPE_LINE_STAGGER)
+              .set(item.content, { autoAlpha: 1 }, '>')
+              .to(item.mask, { scaleX: 0, transformOrigin: 'left center', duration: WIPE_REVEAL_DURATION, ease: WIPE_REVEAL_EASE }, '>');
+          });
+          return wipe;
+        };
+
+        // ABOUT -----------------------------------------------------------
+        // Keep layout boxes fixed. Each item becomes due from its own viewport
+        // anchor (top to bottom) and joins the About waterfall.
+        paragraphBlocks.forEach(({ block, content }) => {
+          addViewReveal(
+            aboutViewReveals,
+            block,
+            gsap.to(content, {
+              yPercent: 0,
+              duration: SOFT_DURATION,
+              ease: SOFT_EASE,
+              paused: true,
+              overwrite: 'auto',
+            }),
+          );
+        });
+
+        if (links) {
+          addViewReveal(
+            aboutViewReveals,
+            links,
+            gsap.to(links, {
+              clipPath: 'inset(0 0% 0 0)',
+              duration: SOFT_DURATION,
+              ease: SOFT_EASE,
+              paused: true,
+              overwrite: 'auto',
+            }),
+          );
+        }
+
+        if (heading && wipeItems.length) addViewReveal(aboutViewReveals, heading, createLineWipe(wipeItems, true));
+
+        if (aboutEnd) {
+          addViewReveal(
+            aboutViewReveals,
+            aboutEnd,
+            gsap.to(aboutEnd, {
+              autoAlpha: 1,
+              y: 0,
+              duration: SOFT_DURATION,
+              ease: SOFT_EASE,
+              paused: true,
+              overwrite: 'auto',
+            }),
+          );
+        }
+
+        // BRANDS ----------------------------------------------------------
+        // Brands keeps the deterministic section-level trigger. Its parts play
+        // as a top-to-bottom waterfall: intro copy, heading wipe, stats row,
+        // brand list, then the links.
+        const brandsReveals = [];
+        const addBrandsReveal = (targets, vars) => {
+          if (!targets.length) return;
+          brandsReveals.push({ motion: gsap.to(targets, { ...vars, paused: true, overwrite: 'auto' }), started: false });
+        };
+        const fadeVars = { opacity: 1, duration: SOFT_DURATION, stagger: SOFT_STAGGER, ease: SOFT_EASE };
+
+        // The stats row, each brand name and the links travel in from the right.
+        const slideInVars = { x: 0, duration: 0.8, stagger: SOFT_STAGGER, ease: WIPE_REVEAL_EASE };
+        const brandsListItems = gsap.utils.toArray('.home__brands__list.mobile .home__brands__list-item');
+        const brandsLinks = brandsExtraOpacityElements.filter((element) => element.matches('.link-5, .link-4'));
+        gsap.set([...brandsExtraOpacityElements.filter((element) => element.matches('.home__brands__list')), ...brandsLinks], { opacity: 1 });
+        gsap.set([...brandsListItems, ...brandsLinks], { x: cachedViewportWidth });
+
+        addBrandsReveal(
+          brandsExtraOpacityElements.filter((element) => element.matches('.text-block-13')),
+          fadeVars,
+        );
+        if (brandWipeItems.length) brandsReveals.push({ motion: createLineWipe(brandWipeItems), started: false });
+        addBrandsReveal(
+          brandsBottomChildren.filter((element) => getComputedStyle(element).display !== 'none'),
+          slideInVars,
+        );
+        addBrandsReveal(brandsListItems, { ...slideInVars, stagger: 0.04 });
+        addBrandsReveal(brandsLinks, slideInVars);
+
+        // FOOTER ----------------------------------------------------------
+        // Replace the desktop progress-scrubbed item motions with independent
+        // autoplay motions. Every item starts only when its own anchor enters
+        // the viewport, so lower footer content cannot animate off-screen.
+        // Timing uses the shared D_BASE/REVEAL_EASE scale;
+        // only the video (heaviest element) and the come-say-hi accent
+        // (smallest/punchiest) deviate, and both stay in the same ease family.
+        footerReveals.forEach(({ motion }) => motion.kill());
+
+        footerReveals.forEach((reveal) => {
+          let duration = D_BASE;
+          let ease = REVEAL_EASE;
+
+          if (reveal.target === footerVideo) {
+            // Largest visual element — a touch more settle time, softer tail.
+            duration = D_SLOW;
+            ease = REVEAL_EASE_SOFT;
+          } else if (reveal.target === footerComeSayHi) {
+            // Small punchy accent — quick in, same ease family as everything else.
+            duration = D_FAST;
+          }
+
+          const motion = gsap.fromTo(
+            reveal.target,
+            { ...reveal.from },
+            {
+              ...reveal.to,
+              duration,
+              ease,
+              paused: true,
+              immediateRender: true,
+              overwrite: 'auto',
+            },
+          );
+
+          addViewReveal(footerViewReveals, reveal.anchor, motion);
+        });
+
+        const FOOTER_SCROLL_GAP = 0.1; // Extra breathing room after Brands before Footer enters.
+        const BRANDS_PHASE_START = 1;
+        const BRANDS_SHOW_TIME = BRANDS_PHASE_START + 0.2; // Brands is 20% visible.
+        const FOOTER_PHASE_START = BRANDS_PHASE_START + 1 + FOOTER_SCROLL_GAP;
+        const FOOTER_TRAVEL_UNITS = 1.2;
+        const MOBILE_MASTER_UNITS = FOOTER_PHASE_START + FOOTER_TRAVEL_UNITS;
+
+        // Each anchor's offset inside its container (its panel, or the panel's
+        // bottom dock). Containers move together, so this holds at any progress.
+        const measureRevealAnchors = (section, items) => {
+          items.forEach((item) => {
+            const container = item.anchor.closest('.home-bottom-dock') || section;
+            item.docked = container !== section;
+            item.localTop = item.anchor.getBoundingClientRect().top - container.getBoundingClientRect().top;
+          });
+        };
+
+        const measureMobileViewRevealThresholds = () => {
+          measureRevealAnchors(about, aboutViewReveals);
+          measureRevealAnchors(footer, footerViewReveals);
+        };
+        measureMobileViewRevealThresholds();
+
+        let mobileMaster;
+
+        // An item is due once its top crosses the entry line of the *visible*
+        // viewport (which is shorter than the stage while the toolbars show),
+        // or once its section has fully arrived (items resting below the line).
+        // Panels are stage-height (100lvh); docks end at the visible bottom.
+        const syncViewRevealCollection = (items, sectionOffsetPercent, play = playRevealOnce) => {
+          const stageHeight = Math.max(1, cachedViewportHeight || window.innerHeight);
+          const visibleHeight = window.innerHeight;
+          const sectionTop = (sectionOffsetPercent / 100) * stageHeight;
+          const sectionArrived = sectionOffsetPercent <= 0.5;
+          items.forEach((item) => {
+            const containerTop = sectionTop + (item.docked ? visibleHeight - stageHeight : 0);
+            if (sectionArrived || containerTop + item.localTop <= visibleHeight * MOBILE_VIEW_ENTRY_LINE) play(item);
+          });
+        };
+
+        const syncMobileReveals = () => {
+          if (!mobileMaster) return;
+          const { aboutY, footerY } = readSectionOffsets();
+
+          syncViewRevealCollection(aboutViewReveals, aboutY, playAboutReveal);
+          syncViewRevealCollection(footerViewReveals, footerY);
+          if (mobileMaster.time() >= BRANDS_SHOW_TIME) brandsReveals.forEach(playBrandsReveal);
+        };
+
+        gsap.set(linksFill, { scaleX: 0, transformOrigin: 'right center' });
+
+        const MOBILE_SCROLL_PER_UNIT = 1.18;
+        const mobileScrollDistance = () => Math.round(cachedViewportHeight * MOBILE_MASTER_UNITS * MOBILE_SCROLL_PER_UNIT);
+        readSectionOffsets = () => {
+          const time = mobileMaster?.time() ?? 0;
+          return {
+            aboutY: (1 - clamp01(time)) * 100,
+            brandsX: (1 - clamp01(time - BRANDS_PHASE_START)) * 100,
+            footerY: (1 - clamp01((time - FOOTER_PHASE_START) / FOOTER_TRAVEL_UNITS)) * FOOTER_START_Y_PERCENT,
+          };
+        };
+        const nativePanelMotions = [];
+        updateScrollTrackSize = () => {
+          const distance = mobileScrollDistance();
+          scrollTrack.style.setProperty('--psp-scroll-distance', `${distance}px`);
+          nativePanelMotions.forEach(({ motion, start, end }) => {
+            motion.rangeStart = `${(distance * start) / MOBILE_MASTER_UNITS}px`;
+            motion.rangeEnd = `${(distance * end) / MOBILE_MASTER_UNITS}px`;
+          });
+        };
+        updateScrollTrackSize();
+
+        // iOS (Safari, Chrome and every other iOS browser run WebKit) reports
+        // ScrollTimeline support but does not move these panels while the page
+        // scrolls, so WebKit uses the GSAP-scrubbed fallback below.
+        const isWebKit = /AppleWebKit/.test(navigator.userAgent) && !/(Chrome|Chromium|Android)\//.test(navigator.userAgent);
+        const useNativePanelMotion = !isWebKit && Boolean(window.ScrollTimeline) && CSS.supports('animation-range', '0px 1px');
+        if (useNativePanelMotion) {
+          const scrollTimeline = new ScrollTimeline({ source: document.scrollingElement, axis: 'block' });
+          const animatePanel = (target, keyframes, start, end) => {
+            const distance = mobileScrollDistance();
+            const motion = target.animate(keyframes, {
+              timeline: scrollTimeline,
+              duration: 'auto',
+              fill: 'both',
+              easing: 'linear',
+              rangeStart: `${(distance * start) / MOBILE_MASTER_UNITS}px`,
+              rangeEnd: `${(distance * end) / MOBILE_MASTER_UNITS}px`,
+            });
+            nativePanelMotions.push({ motion, start, end });
+          };
+          gsap.set(withDock(footer), { autoAlpha: 1 });
+          withDock(about).forEach((target) => animatePanel(target, { transform: ['translate3d(0, 100%, 0)', 'translate3d(0, 0, 0)'] }, 0, 1));
+          withDock(brands).forEach((target) => animatePanel(target, { transform: ['translate3d(100%, 0, 0)', 'translate3d(0, 0, 0)'] }, BRANDS_PHASE_START, BRANDS_PHASE_START + 1));
+          withDock(footer).forEach((target) => animatePanel(target, { transform: [`translate3d(0, ${FOOTER_START_Y_PERCENT}%, 0)`, 'translate3d(0, 0, 0)'] }, FOOTER_PHASE_START, MOBILE_MASTER_UNITS));
+          if (logoLink) animatePanel(logoLink, { opacity: [1, 0], visibility: ['visible', 'hidden'] }, FOOTER_PHASE_START + 0.18, FOOTER_PHASE_START + 0.26);
+        }
+
+        mobileMaster = gsap.timeline({
+          onUpdate: () => {
+            updateTransitionProgressData();
+            syncMobileReveals();
+          },
+          scrollTrigger: {
+            id: 'home-sections',
+            trigger: scrollTrack,
+            start: 'top top',
+            end: () => `+=${mobileScrollDistance()}`,
+            scrub: true,
+            invalidateOnRefresh: true,
+            onUpdate: rememberSectionProgress,
+            onRefresh: () => {
+              measureMobileViewRevealThresholds();
+              if (!mobileMaster) return;
+              syncMobileReveals();
+            },
+          },
+        });
+
+        const sectionClock = { value: 0 };
+        if (useNativePanelMotion) {
+          mobileMaster.to(sectionClock, { value: 1, duration: MOBILE_MASTER_UNITS, ease: 'none' });
+        } else {
+          mobileMaster.to(withDock(about), { yPercent: 0, y: 0, duration: 1, ease: 'none' }, 0).to(withDock(brands), { xPercent: 0, duration: 1, ease: 'none' }).to(sectionClock, { value: 1, duration: FOOTER_SCROLL_GAP, ease: 'none' }).set(withDock(footer), { autoAlpha: 1 }).to(withDock(footer), { yPercent: 0, duration: FOOTER_TRAVEL_UNITS, ease: 'none' });
+          if (logoLink) mobileMaster.to(logoLink, { autoAlpha: 0, duration: 0.08, ease: 'none' }, '<+=0.18');
+        }
+      } else {
+        let masterTl = gsap.timeline({
+          onUpdate: () => {
+            syncFooterReveal();
+            updateTransitionProgressData();
+          },
+          scrollTrigger: {
+            id: 'home-sections',
+            trigger: pinWrap,
+            start: 'top top',
+            end: '+=6900',
+            scrub: 1.2,
+            pin: true,
+            anticipatePin: 1,
+            onRefresh: () => {
+              measureFooterReveals();
+              syncFooterReveal();
+            },
+            invalidateOnRefresh: true,
+            onUpdate: (trigger) => {
+              rememberSectionProgress(trigger);
+              updateTransitionProgressData();
+            },
+          },
+        });
+
+        masterTl.add(getAboutRevealTimeline(), 'slideUp').add(getHeadingWipeTimeline(), 'slideUp+=0.8').add(getHorizontalTimeline(), 'headingWipe+=2.2').add(getBrandsRevealTimeline(), 'slideStart+=0').add(getFooterTimeline(), 'slideStart+=3');
+      }
+
+      const refreshPinnedLayout = () => requestAnimationFrame(() => ScrollTrigger.refresh());
+      refreshPinnedLayout();
+      document.dispatchEvent(new Event('home-sections-ready'));
+    };
+
+    ready(() => {
+      (document.fonts?.ready ?? Promise.resolve()).then(initHomeAboutTransition);
+    });
+  })();
+</script></div><div class="d-none w-embed w-script"><style>
+  .home__hero__projects-list-item,
+  .home__projects-nav-item,
+  .home__brands__list-item {
+    --psp-hover-x: 0px;
+    --psp-hover-y: 0px;
+    -webkit-tap-highlight-color: transparent;
+    cursor: pointer;
+  }
+
+  .home__hero__projects-list-item,
+  .home__brands__list-item {
+    isolation: isolate;
+  }
+
+  .home__hero__projects-list-item::after,
+  .home__brands__list-item::after {
+    content: '';
+    position: absolute;
+    z-index: 0;
+    inset: 0;
+    pointer-events: none;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 0.2), rgba(255, 255, 255, 0.08) 62%, transparent);
+    transform: scaleX(0);
+    transform-origin: var(--psp-hover-origin, left) center;
+    transition: transform 700ms cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: transform;
+  }
+
+  body.hero-intro-complete .home__hero__projects-list-item .home-hero-intro__content,
+  .home__brands__list-item > div {
+    position: relative;
+    z-index: 1;
+  }
+
+  .home__hero__projects-list-item .home-hero-intro__content > div,
+  .home__brands__list-item > div {
+    transition:
+      transform 650ms cubic-bezier(0.16, 1, 0.3, 1),
+      letter-spacing 650ms cubic-bezier(0.16, 1, 0.3, 1),
+      opacity 350ms ease;
+    will-change: transform;
+  }
+
+  .home__hero__projects-list-item .home-hero-intro__content > div:first-child {
+    transform: translate3d(calc(var(--psp-hover-x) * -0.28), calc(var(--psp-hover-y) * -0.16), 0);
+  }
+
+  .home__hero__projects-list-item .home-hero-intro__content > div:last-child {
+    transform: translate3d(calc(var(--psp-hover-x) * 0.62), calc(var(--psp-hover-y) * 0.22), 0);
+  }
+
+  .home__brands__list-item > div {
+    transform: translate3d(calc(var(--psp-hover-x) * 0.5), calc(var(--psp-hover-y) * 0.28), 0);
+  }
+
+  body.psp-hover-enabled .home__hero__projects-list-item:is(:hover, :focus-visible)::after,
+  body.psp-hover-enabled .home__brands__list-item:is(:hover, :focus-visible)::after {
+    transform: scaleX(1);
+  }
+
+  body.psp-hover-enabled .home__hero__projects-list-item:is(:hover, :focus-visible) .home-hero-intro__content > div:last-child,
+  body.psp-hover-enabled .home__brands__list-item:is(:hover, :focus-visible) > div {
+    letter-spacing: 0.025em;
+  }
+
+  body.psp-hover-enabled .home__hero__projects-list-item:focus-visible,
+  body.psp-hover-enabled .home__projects-nav-item:focus-visible,
+  body.psp-hover-enabled .home__brands__list-item:focus-visible {
+    outline: 1px solid currentColor;
+    outline-offset: 3px;
+  }
+
+  .home__projects-nav-item {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45em;
+    overflow: hidden;
+    transform: translate3d(calc(var(--psp-hover-x) * 0.34), calc(var(--psp-hover-y) * 0.34), 0);
+    transition:
+      transform 550ms cubic-bezier(0.16, 1, 0.3, 1),
+      color 250ms ease;
+    will-change: transform;
+  }
+
+  .psp-nav-hover__label {
+    position: relative;
+    z-index: 1;
+    transition: transform 500ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .psp-nav-hover__arrow {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    width: 0;
+    height: 1.35em;
+    place-items: center;
+    overflow: hidden;
+    border: 1px solid transparent;
+    border-radius: 50%;
+    font-size: 0.8em;
+    line-height: 1;
+    transform: scale(0.72) rotate(var(--psp-arrow-rest));
+    opacity: 0;
+    transition:
+      transform 600ms cubic-bezier(0.16, 1, 0.3, 1),
+      width 600ms cubic-bezier(0.16, 1, 0.3, 1),
+      opacity 280ms ease,
+      border-color 280ms ease,
+      background-color 280ms ease,
+      color 280ms ease;
+  }
+
+  .home__projects-nav-item[go='back'] .psp-nav-hover__arrow {
+    --psp-arrow-rest: 180deg;
+    order: -1;
+  }
+
+  .home__projects-nav-item[go='next'] .psp-nav-hover__arrow {
+    --psp-arrow-rest: 0deg;
+  }
+
+  body.psp-hover-enabled .home__projects-nav-item:is(:hover, :focus-visible) .psp-nav-hover__label {
+    transform: translate3d(0, -0.08em, 0);
+  }
+
+  body.psp-hover-enabled .home__projects-nav-item:is(:hover, :focus-visible) .psp-nav-hover__arrow {
+    width: 1.35em;
+    opacity: 1;
+    color: #000;
+    border-color: currentColor;
+    background: #fff;
+    transform: scale(1) rotate(var(--psp-arrow-rest));
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    body.psp-hover-enabled .home__hero__projects-list:has(.home__hero__projects-list-item:hover) .home__hero__projects-list-item:not(:hover, .selected),
+    body.psp-hover-enabled .home__brands__list .w-dyn-items:has(.home__brands__list-item:hover) .home__brands__list-item:not(:hover, .selected) {
+      opacity: 0.52;
+    }
+
+    .home__hero__projects-list-item,
+    .home__brands__list-item {
+      transition: opacity 420ms ease;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce), (hover: none) {
+    .home__hero__projects-list-item,
+    .home__projects-nav-item,
+    .home__brands__list-item,
+    .home__hero__projects-list-item::after,
+    .home__brands__list-item::after,
+    .home__hero__projects-list-item .home-hero-intro__content > div,
+    .home__brands__list-item > div,
+    .psp-nav-hover__label,
+    .psp-nav-hover__arrow {
+      transition-duration: 0.01ms !important;
+    }
+
+    .home__projects-nav-item {
+      transform: none;
+    }
+  }
+</style>
+<script>
+  (() => {
+    const interactiveSelector = '.home__hero__projects-list-item, .home__brands__list, .home__brands__list-item';
+    const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
+    const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+    const enhanceNavigationItem = (item) => {
+      if (item.querySelector('.psp-nav-hover__label')) return;
+
+      const label = document.createElement('span');
+      const arrow = document.createElement('span');
+
+      label.className = 'psp-nav-hover__label';
+      label.textContent = item.textContent.trim();
+      arrow.className = 'psp-nav-hover__arrow';
+      arrow.setAttribute('aria-hidden', 'true');
+      arrow.textContent = '→';
+
+      item.replaceChildren(label, arrow);
+    };
+
+    const setPointerPosition = (item, event) => {
+      const bounds = item.getBoundingClientRect();
+      const xRatio = (event.clientX - bounds.left) / bounds.width;
+      const yRatio = (event.clientY - bounds.top) / bounds.height;
+      const x = (xRatio - 0.5) * Math.min(bounds.width * 0.12, 18);
+      const y = (yRatio - 0.5) * Math.min(bounds.height * 0.35, 9);
+
+      item.style.setProperty('--psp-hover-x', `${x.toFixed(2)}px`);
+      item.style.setProperty('--psp-hover-y', `${y.toFixed(2)}px`);
+    };
+
+    const resetPointerPosition = (item) => {
+      item.style.setProperty('--psp-hover-x', '0px');
+      item.style.setProperty('--psp-hover-y', '0px');
+    };
+
+    const initPremiumHovers = () => {
+      const isTouchDevice = navigator.maxTouchPoints > 0 || 'ontouchstart' in window;
+      if (!finePointer.matches || reducedMotion.matches || isTouchDevice) return;
+
+      document.body.classList.add('psp-hover-enabled');
+      document.querySelectorAll('.home__projects-nav-item').forEach(enhanceNavigationItem);
+
+      document.querySelectorAll(interactiveSelector).forEach((item) => {
+        item.tabIndex = 0;
+        item.setAttribute('role', 'button');
+
+        item.addEventListener('keydown', (event) => {
+          if (event.key !== 'Enter' && event.key !== ' ') return;
+          event.preventDefault();
+          item.click();
+        });
+
+        item.addEventListener('pointerenter', (event) => {
+          const bounds = item.getBoundingClientRect();
+          item.style.setProperty('--psp-hover-origin', event.clientX - bounds.left < bounds.width / 2 ? 'left' : 'right');
+          setPointerPosition(item, event);
+        });
+        item.addEventListener('pointermove', (event) => setPointerPosition(item, event));
+        item.addEventListener('pointerleave', () => resetPointerPosition(item));
+      });
+    };
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initPremiumHovers, { once: true });
+    } else {
+      initPremiumHovers();
+    }
+  })();
+</script></div><div class="d-none w-embed w-script"><style>
+  .home__about[data-media-active='false'] .blob {
+    animation-play-state: paused;
+  }
+</style>
+</div><div data-wf--header-menu--variant="base"><header class="header"><a aria-current="page" aria-label="Atlantic Films — Home" class="w-inline-block w--current" href="/"><span class="af-logo">ATLANTIC
+FILMS®</span></a><div class="header__navigation"><div class="header__dropdown work"><a class="header__dropdown_work-trigger" data-brackets="" href="#">[ WORK ]</a><div class="header__dropdown-menu"><a class="header__dropdown-item" data-brackets="" href="/work">[ Commercials ]</a><a class="header__dropdown-item" data-brackets="" href="/long-format">[ Long Format ]</a></div></div><div class="header__navigaton__flex-wrap"><a data-brackets="" href="/directors">[ DIRECTORS ]</a><a data-brackets="" href="/clients">[ CLIENTS ]</a><a data-brackets="" href="/locations">[ LOCATIONS ]</a><a data-brackets="" href="/about-us">[ ABOUT ]</a></div><div class="header__navigaton__flex-wrap"><div class="header__lang-switcher"><a class="lang-change" data-brackets="" href="#">[ ENG ]</a></div><a data-brackets="" href="/contact-us">[ CONTACT US ]</a></div></div><div class="menu-toggle">[ MENU ]</div><div class="d-none w-embed w-script"><style>
+  header {
+    pointer-events: none;
+
+    * {
+      pointer-events: auto;
+    }
+  }
+
+  [data-brackets] {
+    /* position: relative; */
+    display: inline-flex;
+    align-items: center;
+    gap: 0.22em;
+    color: inherit;
+    white-space: nowrap;
+    transition:
+      color 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+      opacity 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  [data-brackets] .bracket-mark {
+    display: inline-block;
+    color: rgba(255, 255, 255, 0.68);
+    transform: translateX(0);
+    transition:
+      color 0.36s cubic-bezier(0.22, 1, 0.36, 1),
+      opacity 0.36s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.48s cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: transform;
+  }
+
+  [data-brackets] .bracket-label {
+    display: inline-block;
+  }
+
+  /* [data-brackets]:hover,
+  [data-brackets]:focus-visible,
+  .header__navigation [aria-current='page'] {
+    color: #fff;
+  } */
+
+  .header__navigation [aria-current='page'] {
+    opacity: 1 !important;
+  }
+
+  [data-brackets]:hover .bracket-mark:first-child,
+  [data-brackets]:focus-visible .bracket-mark:first-child,
+  .header__navigation [aria-current='page'] .bracket-mark:first-child {
+    color: #ff2c7d;
+    transform: translateX(-0.34em);
+  }
+
+  [data-brackets]:hover .bracket-mark:last-child,
+  [data-brackets]:focus-visible .bracket-mark:last-child,
+  .header__navigation [aria-current='page'] .bracket-mark:last-child {
+    color: #ff2c7d;
+    transform: translateX(0.34em);
+  }
+
+  .header__navigation a:not(.w--current):not(:hover):not(:focus-visible) {
+    opacity: 0.82;
+  }
+
+  .header__dropdown.work {
+    position: relative;
+  }
+
+  .header__dropdown.work .header__dropdown-menu {
+    min-width: max-content;
+    transform: translate3d(0, 10px, 0) scale(0.98);
+    transform-origin: top left;
+    transition:
+      opacity 0.34s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.42s cubic-bezier(0.16, 1, 0.3, 1),
+      visibility 0s linear 0.34s;
+    will-change: opacity, transform;
+  }
+
+  .header__dropdown.work .header__dropdown-item {
+    color: rgba(255, 255, 255, 0.82);
+    line-height: 1.35;
+  }
+
+  .header__dropdown.work:hover .header__dropdown-menu,
+  .header__dropdown.work:focus-within .header__dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translate3d(0, 0, 0) scale(1);
+    transition-delay: 0s;
+  }
+</style>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('[data-brackets]').forEach((element) => {
+      if (element.querySelector('.bracket-mark')) return;
+
+      const label = element.textContent
+        .trim()
+        .replace(/^\[\s*/, '')
+        .replace(/\s*\]$/, '');
+      element.replaceChildren();
+
+      const open = document.createElement('span');
+      open.className = 'bracket-mark';
+      open.textContent = '[';
+
+      const text = document.createElement('span');
+      text.className = 'bracket-label';
+      text.textContent = label;
+
+      const close = document.createElement('span');
+      close.className = 'bracket-mark';
+      close.textContent = ']';
+
+      element.append(open, text, close);
+    });
+  });
+</script></div></header><div class="menu"><div class="header__lang-switcher"><a href="#">[ ENG ]</a></div><div class="menu__close">Close</div><div class="menu__links"><a aria-current="page" class="menu__link w--current" href="/">Home</a><a class="menu__link" href="/work">Work</a><a class="menu__link" href="/long-format">Long Format</a><a class="menu__link" href="/clients">Clients</a><a class="menu__link" href="/about-us">About</a><a class="menu__link" href="/locations">Locations</a><a class="menu__link" href="/directors">Directors</a></div><a class="label label_menu w-inline-block" href="/contact-us"><div class="square white"></div><div>Contact Us</div></a><div class="d-none w-embed w-script"><style>
+  .menu {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 100svh !important;
+    z-index: 9999 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    visibility: hidden;
+    pointer-events: none;
+    overflow: hidden;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    transform: translate3d(0, 0, 0);
+  }
+
+  .menu__link {
+    display: block !important;
+    overflow: hidden;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+  }
+
+  .menu__link-inner {
+    display: block;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+  }
+
+  .menu-toggle,
+  .menu__close {
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+
+  .menu-toggle {
+    position: relative;
+
+    &::after {
+      content: '';
+      position: absolute;
+      /* Adjust these values to make the hit zone larger or smaller */
+      top: -10px;
+      right: -10px;
+      bottom: -10px;
+      left: -10px;
+      z-index: 1;
+      /* Ensures the invisible box catches the click */
+      cursor: pointer;
+    }
+  }
+
+  .menu__close::after {
+    content: '';
+    position: absolute;
+    /* Adjust these values to make the hit zone larger or smaller */
+    top: -10px;
+    right: -10px;
+    bottom: -10px;
+    left: -10px;
+    z-index: 1;
+    /* Ensures the invisible box catches the click */
+    cursor: pointer;
+  }
+
+  @media screen and (max-width: 767px) {
+    html.menu-is-open,
+    body.menu-is-open {
+      overflow: hidden !important;
+      overscroll-behavior: none;
+    }
+
+    body.menu-is-open {
+      touch-action: none;
+    }
+  }
+</style>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const menuToggle = document.querySelector('.menu-toggle');
+    const menuClose = document.querySelector('.menu__close');
+    const menu = document.querySelector('.menu');
+    const menuLinks = Array.from(document.querySelectorAll('.menu__link'));
+
+    if (!menuToggle || !menu || !menuClose || !window.gsap) return;
+
+    const linkContents = menuLinks.map((link) => {
+      const content = document.createElement('span');
+      content.className = 'menu__link-inner';
+      content.append(...link.childNodes);
+      link.appendChild(content);
+      return content;
+    });
+    const controls = [menuClose, menu.querySelector('.header__lang-switcher'), menu.querySelector('.label_menu')].filter(Boolean);
+    const headerControls = [menuClose, menu.querySelector('.header__lang-switcher')].filter(Boolean);
+    const footerControls = [menu.querySelector('.label_menu')].filter(Boolean);
+    const movingElements = [menu, ...linkContents, ...controls];
+    // Softer curves than the reference (Quart/Expo) so the menu reacts at once and settles gently
+    const menuEases = window.CustomEase
+      ? {
+          curtain: CustomEase.create('pspMenuCurtain', '0.45, 0, 0.15, 1'),
+          coast: CustomEase.create('pspMenuCoast', '0.165, 0.84, 0.44, 1'),
+          fade: CustomEase.create('pspMenuFade', '0.215, 0.61, 0.355, 1'),
+          fadeOut: CustomEase.create('pspMenuFadeOut', '0.55, 0.055, 0.675, 0.19'),
+        }
+      : { curtain: 'power4.inOut', coast: 'expo.out', fade: 'power3.out', fadeOut: 'power3.in' };
+
+    gsap.matchMedia().add(
+      {
+        mobile: '(max-width: 767px)',
+        desktop: '(min-width: 768px)',
+        reducedMotion: '(prefers-reduced-motion: reduce)',
+      },
+      ({ conditions }) => {
+        const { reducedMotion } = conditions;
+        let motion;
+        let isOpen = false;
+        let scrollNormalizer;
+        let resumeLenis = false;
+
+        const setLayerHints = (active) => {
+          movingElements.forEach((element) => {
+            element.style.willChange = active ? 'transform, opacity' : '';
+          });
+        };
+        const resetMenu = () => {
+          gsap.set(menu, {
+            visibility: 'hidden',
+            pointerEvents: 'none',
+            clipPath: 'inset(0% 0% 100% 0%)',
+          });
+          gsap.set(linkContents, { yPercent: 110 });
+          gsap.set(controls, { opacity: 0, y: 12 });
+          menu.inert = true;
+          setLayerHints(false);
+        };
+        const restoreScroll = () => {
+          document.documentElement.classList.remove('menu-is-open');
+          document.body.classList.remove('menu-is-open');
+          scrollNormalizer?.enable();
+          scrollNormalizer = null;
+          if (resumeLenis) window.lenis?.start();
+          resumeLenis = false;
+        };
+        const openMenu = (event) => {
+          event.preventDefault();
+          event.stopPropagation();
+          if (isOpen) return;
+          isOpen = true;
+          motion?.kill();
+          menu.inert = false;
+          setLayerHints(true);
+          gsap.set(menu, { visibility: 'visible', pointerEvents: 'auto' });
+          document.documentElement.classList.add('menu-is-open');
+          document.body.classList.add('menu-is-open');
+          if (!scrollNormalizer) {
+            const normalizer = window.ScrollTrigger?.normalizeScroll?.();
+            if (normalizer?.isEnabled) {
+              scrollNormalizer = normalizer;
+              normalizer.disable();
+            }
+          }
+          if (window.lenis && !window.lenis.isStopped) {
+            resumeLenis = true;
+            window.lenis.stop();
+          }
+          // Three overlapping waves: curtain -> links -> footer. Each wave starts while
+          // the previous one is still decelerating; the long expo tail gives the "coasting" finish.
+          const t = (seconds) => (reducedMotion ? 0 : seconds);
+          motion = gsap.timeline({ onComplete: () => setLayerHints(false) });
+          motion
+            .to(
+              menu,
+              {
+                clipPath: 'inset(0% 0% 0% 0%)',
+                duration: t(0.7),
+                ease: menuEases.curtain,
+              },
+              0,
+            )
+            .to(
+              linkContents,
+              {
+                yPercent: 0,
+                duration: t(0.85),
+                stagger: t(0.05),
+                ease: menuEases.coast,
+              },
+              t(0.25),
+            )
+            .to(
+              headerControls,
+              {
+                opacity: 1,
+                y: 0,
+                duration: t(0.6),
+                stagger: t(0.05),
+                ease: menuEases.fade,
+              },
+              t(0.25),
+            )
+            .to(
+              footerControls,
+              {
+                opacity: 1,
+                y: 0,
+                duration: t(0.6),
+                stagger: t(0.05),
+                ease: menuEases.fade,
+              },
+              t(0.55),
+            );
+        };
+        const closeMenu = (event) => {
+          if (event?.currentTarget === menuClose) {
+            event.preventDefault();
+            event.stopPropagation();
+          }
+          if (!isOpen) return;
+          isOpen = false;
+          motion?.kill();
+          menu.inert = true;
+          setLayerHints(true);
+          motion = gsap.timeline({
+            onComplete: () => {
+              resetMenu();
+              restoreScroll();
+            },
+          });
+          // Reverse order of the open: footer fades, links leave upward through their masks,
+          // then the curtain lifts while the links are still finishing.
+          const t = (seconds) => (reducedMotion ? 0 : seconds);
+          motion
+            .to(controls, { opacity: 0, duration: t(0.2), ease: menuEases.fadeOut }, 0)
+            .to(
+              linkContents,
+              {
+                yPercent: -110,
+                duration: t(0.45),
+                stagger: t(0.03),
+                ease: menuEases.curtain,
+              },
+              0,
+            )
+            .to(
+              menu,
+              {
+                clipPath: 'inset(0% 0% 100% 0%)',
+                duration: t(0.6),
+                ease: menuEases.curtain,
+              },
+              t(0.2),
+            );
+        };
+        const onKeyDown = (event) => {
+          if (event.key === 'Escape') closeMenu();
+        };
+
+        resetMenu();
+        menuToggle.addEventListener('click', openMenu);
+        menuClose.addEventListener('click', closeMenu);
+        menuLinks.forEach((link) => link.addEventListener('click', closeMenu));
+        menu.querySelector('.label_menu')?.addEventListener('click', closeMenu);
+        document.addEventListener('keydown', onKeyDown);
+
+        return () => {
+          motion?.kill();
+          restoreScroll();
+          setLayerHints(false);
+          menuToggle.removeEventListener('click', openMenu);
+          menuClose.removeEventListener('click', closeMenu);
+          menuLinks.forEach((link) => link.removeEventListener('click', closeMenu));
+          menu.querySelector('.label_menu')?.removeEventListener('click', closeMenu);
+          document.removeEventListener('keydown', onKeyDown);
+        };
+      },
+    );
+  });
+</script></div></div></div><section class="home__hero" data-hover-text="see more"><div class="video-background w-embed"><style>
+  .home__hero__video {
+    transform-origin: center center;
+    will-change: transform, opacity, filter;
+  }
+</style>
+<img alt="Atlantic Films — Portugal location study" class="video-background home__hero__video 1 af-static-media" loading="lazy" src="/assets/873a51a7ea620dc1.webp"/>
+<img alt="Atlantic Films — Portugal location study" class="video-background home__hero__video 2 af-static-media" loading="lazy" src="/assets/873a51a7ea620dc1.webp"/></div><div class="home__hero__projects"><div class="home__hero__projects-lists"><div class="home__hero__projects-list-wrapper" work-type="commercials"><div class="home__hero__projects-list-title">recent commercials</div><div class="w-dyn-list"><div class="home__hero__projects-list w-dyn-items" role="list"><div class="home__hero__projects-list-item w-dyn-item" data-director="Julian Acosta" data-made-by="TBC" data-photo="/assets/873a51a7ea620dc1.webp" role="listitem"><div>1</div><div>Porsche Macan</div></div><div class="home__hero__projects-list-item w-dyn-item" data-director="RGB6" data-made-by="Aspekt" data-photo="/assets/724d2c8055c13322.webp" role="listitem"><div>2</div><div>Instax Fujifilm Wideevo</div></div><div class="home__hero__projects-list-item w-dyn-item" data-director="Théo Soenen" data-made-by="Band Originale" data-photo="/assets/65b6912c617af25a.webp" role="listitem"><div>3</div><div>Honda Hornet 1000</div></div><div class="home__hero__projects-list-item w-dyn-item" data-director="Paul Bellart &amp; Lyanne Von Bodegom" data-made-by="TBC" data-photo="/assets/70e192a14302e0eb.webp" role="listitem"><div>3</div><div>State Of Art</div></div><div class="home__hero__projects-list-item w-dyn-item" data-director="Sam Hibbard" data-made-by="Somesuch" data-photo="/assets/5b9780c93243d143.webp" role="listitem"><div>4</div><div>Altos Snake Hips</div></div><div class="home__hero__projects-list-item w-dyn-item" data-director="Gabe Ibáñez" data-made-by="Apartamento" data-photo="/assets/fdd22e82dc446ba9.webp" role="listitem"><div>5</div><div>El Corte Ingles - Mi Padre Es Un Elfo</div></div><div class="home__hero__projects-list-item w-dyn-item" data-director="Yoo Dae Eoi" data-made-by="DuoFilms" data-photo="/assets/a4492b31460fe15d.webp" role="listitem"><div>6</div><div>Samsung Qled</div></div></div></div></div><div class="home__hero__projects-list-wrapper"><div class="home__hero__projects-list-title">recent long format</div><div class="w-dyn-list"><div class="home__hero__projects-list w-dyn-items" role="list"><div class="home__hero__projects-list-item w-dyn-item" data-director="Hello Sunshine" data-made-by="Hello Sunshine" data-photo="/assets/3766ece492efdf80.jpg" role="listitem"><div>1</div><div>Surf Girls</div></div><div class="home__hero__projects-list-item w-dyn-item" data-director="Avi Youabian" data-made-by="CBS" data-photo="/assets/e3f505d8e020ad12.jpg" role="listitem"><div>2</div><div>FBI: Internacional</div></div><div class="home__hero__projects-list-item w-dyn-item" data-director="AMC +" data-made-by="AMC" data-photo="/assets/8bff4debbf72c41a.jpeg" role="listitem"><div>3</div><div>Ride with Norman Reedus</div></div><div class="home__hero__projects-list-item w-dyn-item" data-director="Erica Dunton" data-made-by="NBC Universal Television" data-photo="/assets/5a73709a006f1577.jpg" role="listitem"><div>4</div><div>Vampire Academy</div></div><div class="home__hero__projects-list-item w-dyn-item" data-director="Jesús Colmenar" data-made-by="Vancouver Media for Netflix" data-photo="/assets/49cfd1b1aa6e9f98.jpg" role="listitem"><div>5</div><div>Money Heist : Season 5</div></div><div class="home__hero__projects-list-item w-dyn-item" data-director="Theu Boermans" data-made-by="KAAP HOLLAND FILM" data-photo="/assets/31501f0fef05051f.jpg" role="listitem"><div>6</div><div>Sea Of Time</div></div><div class="home__hero__projects-list-item w-dyn-item" data-director="Bartosz Łabęcki" data-made-by="Golden Media Polska for TVN" data-photo="/assets/7001598bf3b5f60c.jpg" role="listitem"><div>8</div><div>You Can Dance Poland</div></div></div></div></div></div><div class="home__hero__projects-current"><div class="home__hero__projects-current-left"><div class="home__hero__projects-current-info"><div><div class="current-project-text-grey">[ Made by ]</div><div class="current-project-text-white home__hero__projects-current__made-by">Value</div></div><div><div class="current-project-text-grey">[ Director ]</div><div class="current-project-text-white home__hero__projects-current__director">Value</div></div></div><div class="home__projects-nav"><div class="home__projects-nav-item" go="back">Back</div><div class="home__projects-nav-item" go="next">Next</div><div class="w-embed"><style>
+  .psp-nav-hover__label {
+    padding-top: 4px;
+  }
+</style></div></div></div><div class="home__hero__projects-current-right"><h4 class="typography-sub-heading-uppercase clipped">Project title that can be very long</h4><div class="home__hero__next-video-preview-frame w-embed w-script" data-hover-text="play next"><style>
+  .home__hero__next-video-preview-frame {
+    position: relative;
+    width: 75%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    flex: 0 0 auto;
+    background: #ff0063;
+  }
+
+  .home__hero__video.is-active {
+    transition: filter 1s cubic-bezier(0.16, 1, 0.3, 1);
+    filter: grayscale(0);
+  }
+
+  body:has(.home__hero__next-video-preview-frame:hover) .home__hero__video.is-active:not([data-hero-transitioning]) {
+    filter: grayscale(1);
+  }
+
+  .home__hero__next-video-preview-frame > .home__hero__next-video-preview {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: opacity 0.45s ease;
+  }
+
+  .home__hero__next-video-preview-halftone {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 2;
+    opacity: 0;
+    filter: grayscale(1) contrast(1.6);
+    mix-blend-mode: multiply;
+    image-rendering: pixelated;
+    transition: opacity 0.45s ease;
+  }
+
+  .home__hero__next-video-preview-halftone-grid {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 3;
+    opacity: 0;
+    background-image: conic-gradient(from 0deg, #000 90deg, transparent 90deg);
+    background-size: 5px 5px;
+    transition: opacity 0.45s ease;
+  }
+
+  .home__hero__next-video-preview-frame.is-halftone-active > .home__hero__next-video-preview {
+    opacity: 0;
+  }
+
+  .home__hero__next-video-preview-frame.is-halftone-active > .home__hero__next-video-preview-halftone {
+    opacity: 1;
+  }
+
+  .home__hero__next-video-preview-frame.is-halftone-active > .home__hero__next-video-preview-halftone-grid {
+    opacity: 0.55;
+  }
+</style>
+<img alt="Atlantic Films — Portugal location study" class="home__hero__next-video-preview af-static-media" loading="lazy" src="/assets/4d71481100ebd6af.webp"/>
+</div></div></div><div class="home__projects-nav mobile"><div class="home__projects-nav-item" go="back">Back</div><div class="home__projects-nav-item" go="next">Next</div></div></div></section><section class="home__about"><div class="lava-lamp w-embed" data-wf--lava-lamp-background--variant="base"><style>
+  :root {
+    --base-bg: #ff0080;
+    --blob-1: #ff126f;
+    --blob-2: #a3003f;
+    --vignette: #590224d9;
+    --sec-bg: #00000005;
+  }
+
+  section:has(.lava-lamp) {
+    overflow: hidden;
+  }
+
+  section:has(.lava-lamp[data-wf--lava-lamp-background--variant='base']) {
+    background: #ff0080;
+  }
+
+  section:has(.lava-lamp[data-wf--lava-lamp-background--variant='grey']) {
+    background: #5c5c5c;
+  }
+
+  .lava-lamp[data-wf--lava-lamp-background--variant='grey'] {
+    --base-bg: #2e2e2e;
+    --blob-1: #8b8b8b;
+    --blob-2: #333;
+    --vignette: #363636d9;
+    --sec-bg: #00000005;
+  }
+
+  .lava-bg {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    perspective: 1000px;
+    inset: 0;
+  }
+
+  /* vignette */
+  .lava-bg::after {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background: radial-gradient(circle at center, transparent 30%, var(--vignette) 130%);
+    pointer-events: none;
+    z-index: 2;
+  }
+
+  .blob {
+    position: absolute;
+    border-radius: 43% 57% 65% 35% / 55% 45% 61% 39%;
+    opacity: 0.85;
+    will-change: transform;
+    backface-visibility: hidden;
+    animation: sweep infinite alternate ease-in-out;
+  }
+
+  .blob:nth-child(1) {
+    width: 90vw;
+    height: 90vh;
+    background: var(--blob-1);
+    top: -10vh;
+    left: -10vw;
+    filter: blur(80px);
+    animation-duration: 25s;
+  }
+
+  .blob:nth-child(2) {
+    width: 45vw;
+    height: 45vw;
+    background: var(--blob-2);
+    top: 10vh;
+    left: 10vw;
+    filter: blur(50px);
+    animation-duration: 15s;
+  }
+
+  .blob:nth-child(3) {
+    width: 25vw;
+    height: 30vw;
+    background: var(--blob-1);
+    bottom: 0;
+    right: 10vw;
+    filter: blur(40px);
+    animation-duration: 8s;
+    animation-direction: alternate-reverse;
+  }
+
+  .blob:nth-child(4) {
+    width: 60vw;
+    height: 50vh;
+    background: var(--blob-2);
+    top: 40vh;
+    right: -10vw;
+    filter: blur(60px);
+    border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+    animation: fig8 20s infinite linear;
+  }
+
+  .blob:nth-child(5) {
+    width: 35vw;
+    height: 35vw;
+    background: var(--blob-1);
+    top: 50vh;
+    left: 50vw;
+    filter: blur(45px);
+    animation-duration: 11s;
+  }
+
+  @media (hover: none), (pointer: coarse) {
+    .home__about .lava-bg {
+      perspective: none;
+    }
+
+    .home__about .lava-bg::after,
+    .home__about .d-container {
+      position: absolute;
+    }
+
+    .home__about .blob {
+      --mobile-blob-color: var(--blob-1);
+      background: radial-gradient(ellipse at center, var(--mobile-blob-color) 0%, transparent 70%);
+      border-radius: 0;
+      filter: none;
+    }
+
+    .home__about .blob:nth-child(2),
+    .home__about .blob:nth-child(4) {
+      --mobile-blob-color: var(--blob-2);
+    }
+  }
+
+  .d-container {
+    position: fixed;
+    inset: 0;
+    z-index: 10;
+    display: flex;
+    flex-direction: column;
+    pointer-events: none;
+  }
+
+  .sec {
+    flex: 1;
+    background-color: var(--sec-bg);
+  }
+
+  .sec:last-child {
+    border-bottom: none;
+  }
+
+  @keyframes sweep {
+    0% {
+      transform: translate3d(0, 0, 0) scale(0.8) rotate(0deg);
+    }
+
+    50% {
+      transform: translate3d(30vw, 20vh, 0) scale(1.5) rotate(90deg);
+    }
+
+    100% {
+      transform: translate3d(-20vw, 40vh, 0) scale(0.9) rotate(180deg);
+    }
+  }
+
+  @keyframes fig8 {
+    0%,
+    100% {
+      transform: translate3d(0, 0, 0) scale(1);
+    }
+
+    25% {
+      transform: translate3d(-40vw, -30vh, 0) scale(1.2);
+    }
+
+    50% {
+      transform: translate3d(-80vw, 0, 0) scale(0.9);
+    }
+
+    75% {
+      transform: translate3d(-40vw, 30vh, 0) scale(1.3);
+    }
+  }
+</style>
+<div class="lava-bg">
+<div class="blob"></div>
+<div class="blob"></div>
+<div class="blob"></div>
+<div class="blob"></div>
+<div class="blob"></div>
+<div class="d-container">
+<div class="sec"></div>
+<div class="sec"></div>
+<div class="sec"></div>
+</div>
+</div></div><div class="w-embed w-script"><style>
+  .home__about__cursor-video {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 300px;
+    height: 175px;
+    opacity: 0;
+    visibility: hidden;
+    overflow: hidden;
+    pointer-events: none;
+    transform: translate(-50%, -50%) scale(0.94);
+    transform-origin: 50% 50%;
+    will-change: transform, opacity;
+    box-shadow: 0 32px 96px rgba(0, 0, 0, 0.38);
+  }
+
+  .home__about__cursor-video video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.04);
+    filter: saturate(1.08) contrast(1.04);
+  }
+</style>
+<div aria-hidden="true" class="home__about__cursor-video">
+<img alt="Atlantic Films — Portugal location study" class="af-static-media" loading="lazy" src="/assets/1f8d870444eac072.webp"/>
+</div>
+</div><p class="home__about__paragraph">At Atlantic Films, every project is guided by senior executive producers with decades of international experience.<br/><br/>We partner with agencies, brands, and filmmakers to deliver seamless, high-end productions across Portugal and Spain, combining strategic oversight with hands-on execution. From locations and casting to logistics and on-set coordination<br/><br/><span class="typography-body-bold">From locations and casting to logistics and on-set coordination</span></p><div class="home__about__links"><a data-brackets="" href="https://x.com/ProdPortugal">[ X/Twitter ]</a><a data-brackets="" href="https://www.facebook.com/ProductionPortugalSpain/">[ Facebook ]</a><a data-brackets="" href="https://www.instagram.com/productionportugal/">[ Instagram ]</a></div><div class="home__about__bottom-part"><h2 class="home__about__heading typography-heading-bold"><strong>®</strong>we’re a leading<br/>Premium full-scale <br/>production service <br/><span class="typography-heading-light">partner  </span>in Portugal <br/>and Spain</h2><div class="home__about-end"><a data-brackets="" href="/contact-us">[ CONTACT US]</a><p class="home__about-end__paragraph"><span class="text-span-4">— </span>Because when filmmakers feel truly looked after, not just in production terms, but as people, they come back. <span class="typography-body-light">Again and again</span>.</p></div></div></section><section class="home__brands" data-hover-text="see more"><div class="video-background w-embed"><div class="video-background particles">
+<img alt="Atlantic Films — Portugal location study" class="black-n-white af-static-media" loading="lazy" src="/assets/65b6912c617af25a.webp"/>
+</div></div><div class="home__brands__top-part"><div class="text-block-13">Film · TV · Commercials · Photography<br/>Senior-led. Fast. Seamless</div><div class="typography-heading-bold blend-colour-dodge"><div class="text-block-2"><span class="typography-heading-light">We Bring</span> even the</div><div class="text-block-3">Most Challenging<br/><span class="text-span-5">Briefs to life<br/></span><span class="text-span-6">— without stress</span></div></div></div><div class="home__brands__bottom-part"><div class="text-block-4">115+ BRANDS</div><div class="text-block-5">ALL AROUND THE WORLD</div><div class="home__brands__list w-dyn-list"><div class="collection-list-3 w-dyn-items" role="list"><div class="home__brands__list-item w-dyn-item" role="listitem"><div>TM</div></div><div class="home__brands__list-item w-dyn-item" role="listitem"><div>Another</div></div><div class="home__brands__list-item w-dyn-item" role="listitem"><div>Apartamento</div></div><div class="home__brands__list-item w-dyn-item" role="listitem"><div>Pulse Films</div></div><div class="home__brands__list-item w-dyn-item" role="listitem"><div>Harbor</div></div><div class="home__brands__list-item w-dyn-item" role="listitem"><div>blmfilm</div></div><div class="home__brands__list-item w-dyn-item" role="listitem"><div>Biscuit</div></div></div></div></div><a class="link-4" data-brackets="" href="/contact-us">[ CONTACT US ]</a><a class="link-5" href="/clients">SEE MORE</a><div class="home__brands__list mobile w-dyn-list"><div class="w-dyn-items" role="list"><div class="home__brands__list-item w-dyn-item" role="listitem"><div>TM</div></div><div class="home__brands__list-item w-dyn-item" role="listitem"><div>Another</div></div><div class="home__brands__list-item w-dyn-item" role="listitem"><div>Apartamento</div></div><div class="home__brands__list-item w-dyn-item" role="listitem"><div>Pulse Films</div></div><div class="home__brands__list-item w-dyn-item" role="listitem"><div>Harbor</div></div><div class="home__brands__list-item w-dyn-item" role="listitem"><div>blmfilm</div></div><div class="home__brands__list-item w-dyn-item" role="listitem"><div>Biscuit</div></div></div></div><div class="d-none w-embed w-script"><script>
+  (() => {
+    const ready = (callback) => {
+      if (document.readyState === 'loading') {
+        document.addEventListener('DOMContentLoaded', callback, { once: true });
+        return;
+      }
+      callback();
+    };
+
+    const interactiveSelector = 'a, button, input, textarea, select, label, [role="button"]';
+
+    const markListItemsAsHoverExcluded = (brandsSection) => {
+      const items = brandsSection.querySelectorAll('.home__brands__list-item');
+      items.forEach((item) => item.setAttribute('data-hover-text', ''));
+    };
+
+    const initHomeBrandsInteractions = () => {
+      const brandsSection = document.querySelector('.home__brands');
+      if (!brandsSection) return;
+
+      markListItemsAsHoverExcluded(brandsSection);
+
+      brandsSection.addEventListener('click', (event) => {
+        if (event.target.closest('.home__brands__list')) return;
+        if (window.matchMedia('(max-width: 767px), (pointer: coarse)').matches) return;
+
+        const interactiveTarget = event.target.closest(interactiveSelector);
+        if (interactiveTarget && brandsSection.contains(interactiveTarget)) return;
+
+        window.location.href = '/clients';
+      });
+    };
+
+    ready(initHomeBrandsInteractions);
+  })();
+</script></div></section><footer class="footer"><div class="w-embed"><style>
+  .w-embed:has(.footer__video) {
+    width: 45%;
+    height: 100%;
+  }
+
+  @media screen and (max-width: 991px) {
+    .w-embed:has(.footer__video) {
+      width: 100%;
+      height: 50%;
+    }
+  }
+
+  .footer__video {
+    position: relative;
+    width: 100%;
+    height:100%;
+    overflow: hidden;
+  }
+
+  .footer__video video {
+    object-fit: cover;
+    z-index: -100;
+    background-position: 50%;
+    background-size: cover;
+    width: 100%;
+    height: 100%;
+    margin: auto;
+    position: absolute;
+    inset: -100%;
+    z-index: unset !important;
+  }
+</style>
+<div class="footer__video">
+<img alt="Atlantic Films — Portugal location study" class="af-static-media" loading="lazy" src="/assets/53977fa4a9d98a8b.webp"/>
+</div></div><div class="footer__info"><h3 class="typography-heading-bold footer__heading">Skip the <br/>Hesitation.<br/>Come <span class="typography-heading-light footer__heading">Say Hi</span></h3><div><div class="locations-block-start"><div>Our Location</div><div>Portugal</div></div><div class="footer__addresses"><div>ATLANTIC FILMS · LISBON / BARCELONA</div><div>hello@atlanticfilms.example</div><div>Independent production. A local visual concept.</div></div><div class="footer__links"><a href="/terms-and-conditions">Terms &amp; Conditions</a><a href="/privacy-policy">Privacy policy</a><div>All rights reserved</div></div></div><div class="footer__nav"><a href="/work">[ WORK ]</a><a href="/clients">[ CLIENTS ]</a><a href="/about-us">[ ABOUT ]</a><a href="/locations">[ LOCATIONS ]</a></div></div><div class="footer__come-say-hi"><div class="footer__come-say-hi__video w-background-video w-background-video-atom" data-autoplay="true" data-loop="true" data-poster-url="/assets/363ce1df91016bba.jpg" data-wf-ignore="true"><img alt="Atlantic Films — Portugal location study" class="af-static-media" id="50710f2d-7336-3dbe-bad4-f2aa41a5290a-video" loading="lazy" src="/assets/aaeeed53e5532193.webp" style='background-image:url("/assets/363ce1df91016bba.jpg")'/></div><div class="div-block-11"><h4 class="typography-sub-heading footer__h4">Come say hi!</h4><div class="div-block-10"><a href="mailto:hello@atlanticfilms.example">hello@atlanticfilms.example</a><a href="mailto:hello@atlanticfilms.example">hello@atlanticfilms.example</a></div></div></div></footer><div class="w-embed w-script"><script>window.finishHomeContent();</script></div><script crossorigin="anonymous" src="/assets/b94b45ec801d3b85.js" type="text/javascript"></script><script crossorigin="anonymous" src="/assets/79da0eba18f9f072.js" type="text/javascript"></script><script src="/assets/636c504402489167.js" type="text/javascript"></script><script src="/assets/2e36e6df544525f0.js" type="text/javascript"></script><script src="/assets/b3fa4a4328ab3a80.js" type="text/javascript"></script><script src="/assets/3b39aad942dc1327.js" type="text/javascript"></script><script type="text/javascript">gsap.registerPlugin(SplitText,ScrollTrigger,CustomEase);</script><script>
+  (() => {
+    const coarsePointer = window.matchMedia('(hover: none), (pointer: coarse)').matches;
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const useLenis = !coarsePointer && !reduceMotion;
+    const isWorkPage = Boolean(document.querySelector('.work__gallery-wrapper'));
+    const isHomePage = Boolean(document.querySelector('.home__hero'));
+
+    // Keep ScrollTrigger stable while mobile browser chrome changes the visual
+    // viewport height. Width changes (rotation / breakpoint changes) are still
+    // refreshed by the page's existing viewport handler.
+    ScrollTrigger.config({ ignoreMobileResize: true });
+    if (isHomePage) ScrollTrigger.config({ autoRefreshEvents: 'visibilitychange,DOMContentLoaded,load' });
+
+    // Use GSAP's normal lag smoothing. The previous lagSmoothing(0) made a missed
+    // frame turn into a visibly larger jump instead of letting GSAP absorb stalls.
+    gsap.ticker.lagSmoothing(500, 33);
+
+    window.longFormatScrollGallery?.resetToIntro?.();
+
+    if (!useLenis) {
+      window.lenis = null;
+      if (isHomePage || isWorkPage) {
+        ScrollTrigger.normalizeScroll?.(false);
+      } else if (ScrollTrigger.normalizeScroll && !ScrollTrigger.normalizeScroll()) {
+        ScrollTrigger.normalizeScroll({
+          allowNestedScroll: true,
+          lockAxis: false,
+          type: 'touch,wheel',
+        });
+      }
+      return;
+    }
+
+    // Fine-pointer devices: retain the intended smooth-scroll presentation.
+    // Ensure a mobile normalizer from a previous responsive state cannot remain.
+    ScrollTrigger.normalizeScroll?.(false);
+    // A slightly softer lerp keeps the movement polished without making scroll
+    // response feel detached from the wheel/trackpad.
+    const lenis = new Lenis({
+      lerp: 0.085,
+      smoothWheel: true,
+      syncTouch: false,
+    });
+
+    window.lenis = lenis;
+    lenis.on('scroll', ScrollTrigger.update);
+
+    gsap.ticker.add((time) => {
+      lenis.raf(time * 1000);
+    });
+  })();
+</script></body></html>

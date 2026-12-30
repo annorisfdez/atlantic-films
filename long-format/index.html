@@ -1,0 +1,2677 @@
+<!DOCTYPE html>
+
+<!-- This site was created in Webflow. https://webflow.com --><!-- Last Published: Thu Nov 12 2026 23:47:56 GMT+0000 (Coordinated Universal Time) --><html data-wf-domain="productionportugal.com" data-wf-page="69fa19f70bb81051e2c722f3" data-wf-site="69f205b0a0439779a1d746f7" lang="en"><head><meta charset="utf-8"/><link crossorigin="anonymous" href="https://cdn.prod.website-files.com" rel="preconnect"/><title>Atlantic Films — Long Format</title><meta content="Explore Atlantic Films's long format portfolio. As a leading partner among film and tv production companies, we provide full-scale support for shows and films in Portugal and Spain." name="description"/><meta content="Long Format Portfolio | Leading Film and TV Production Companies" property="og:title"/><meta content="Explore Atlantic Films's long format portfolio. As a leading partner among film and tv production companies, we provide full-scale support for shows and films in Portugal and Spain." property="og:description"/><meta content="/assets/44766f48c9181661.jpg" property="og:image"/><meta content="Long Format Portfolio | Leading Film and TV Production Companies" name="twitter:title"/><meta content="Explore Atlantic Films's long format portfolio. As a leading partner among film and tv production companies, we provide full-scale support for shows and films in Portugal and Spain." name="twitter:description"/><meta content="website" property="og:type"/><meta content="summary_large_image" name="twitter:card"/><meta content="width=device-width, initial-scale=1" name="viewport"/><meta content="Webflow" name="generator"/><link crossorigin="anonymous" href="/assets/f64bcf8f43050a1e.css" rel="stylesheet" type="text/css"/><script type="text/javascript">!function(o,c){var n=c.documentElement,t=" w-mod-";n.className+=t+"js",("ontouchstart"in o||o.DocumentTouch&&c instanceof DocumentTouch)&&(n.className+=t+"touch")}(window,document);</script><!-- LENIS -->
+<link href="/assets/a50b775dd9a14cdd.css" rel="stylesheet"/>
+<script src="/assets/b8c397916f25279e.js"></script>
+<!-- Google tag (gtag.js) -->
+<!-- <script>
+  history.scrollRestoration = 'manual';
+  window.addEventListener('load', () => window.scrollTo(0, 0), { once: true });
+</script> --><link href="/custom.css" rel="stylesheet"/><script defer="" src="/custom.js"></script><link href="/favicon.svg" rel="icon" type="image/svg+xml"/></head><body class="typography-body-bold"><div class="transition"><div class="transition__line"></div><div class="transition__line"></div><div class="transition__line"></div><div class="transition__line"></div><div class="transition__line"></div><div class="d-none w-embed w-script"><style>
+  .transition {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100svw;
+    height: 100svh;
+    display: flex;
+    flex-direction: column;
+    z-index: 100;
+    pointer-events: none;
+    overflow: hidden;
+  }
+
+  /* Enter from the right (Leave Page) */
+  @keyframes slideInFromRight {
+    0% {
+      transform: translateX(100%);
+    }
+
+    100% {
+      transform: translateX(0%);
+    }
+  }
+
+  /* Exit to the left (Enter Page) */
+  @keyframes slideOutToLeft {
+    0% {
+      transform: translateX(0%);
+    }
+
+    100% {
+      transform: translateX(-100%);
+    }
+  }
+
+  /* -----------------------------------------
+   LEAVE PAGE (Covering the screen)
+----------------------------------------- */
+  .transition.is-leaving {
+    pointer-events: all;
+  }
+
+  .transition.is-leaving .transition__line {
+    /* Changed 'forwards' to 'both' to prevent delay flickering */
+    animation: slideInFromRight 0.6s cubic-bezier(0.4, 0, 0.2, 1) both;
+  }
+
+  .transition.is-leaving .transition__line:nth-child(5) {
+    animation-delay: 0s;
+  }
+
+  .transition.is-leaving .transition__line:nth-child(4) {
+    animation-delay: 0.06s;
+  }
+
+  .transition.is-leaving .transition__line:nth-child(3) {
+    animation-delay: 0.12s;
+  }
+
+  .transition.is-leaving .transition__line:nth-child(2) {
+    animation-delay: 0.18s;
+  }
+
+  .transition.is-leaving .transition__line:nth-child(1) {
+    animation-delay: 0.24s;
+  }
+
+  /* -----------------------------------------
+   ENTER PAGE (Revealing the screen)
+----------------------------------------- */
+  .transition.is-entering .transition__line {
+    /* Changed 'forwards' to 'both' */
+    animation: slideOutToLeft 0.6s cubic-bezier(0.4, 0, 0.2, 1) both;
+  }
+
+  .transition.is-entering .transition__line:nth-child(5) {
+    animation-delay: 0s;
+  }
+
+  .transition.is-entering .transition__line:nth-child(4) {
+    animation-delay: 0.06s;
+  }
+
+  .transition.is-entering .transition__line:nth-child(3) {
+    animation-delay: 0.12s;
+  }
+
+  .transition.is-entering .transition__line:nth-child(2) {
+    animation-delay: 0.18s;
+  }
+
+  .transition.is-entering .transition__line:nth-child(1) {
+    animation-delay: 0.24s;
+  }
+</style>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const transitionEl = document.querySelector('.transition');
+    if (!transitionEl) return;
+
+    const animationDuration = 850;
+
+    // Check if the user is on the root path
+    const isHomePage = window.location.pathname === '/' || window.location.pathname === '';
+
+    // -----------------------------------------
+    // 1. ENTER PAGE ANIMATION
+    // -----------------------------------------
+    // On home, the intro is skipped for returning visitors (see window.homeIntroSkip),
+    // so the same reveal replaces it.
+    if (!isHomePage || window.homeIntroSkip) {
+      transitionEl.style.display = 'flex';
+      transitionEl.classList.add('is-entering');
+
+      setTimeout(() => {
+        // Remove class AND hide the wrapper so it doesn't snap back into view
+        transitionEl.classList.remove('is-entering');
+        transitionEl.style.display = 'none';
+      }, animationDuration);
+    } else {
+      // Ensure it is hidden immediately on the home page
+      transitionEl.style.display = 'none';
+    }
+
+    // -----------------------------------------
+    // 2. LEAVE PAGE ANIMATION
+    // -----------------------------------------
+    const links = document.querySelectorAll('a');
+
+    links.forEach((link) => {
+      link.addEventListener('click', (e) => {
+        const targetUrl = link.href;
+        const currentUrl = window.location.href;
+
+        if (link.target === '_blank' || targetUrl.includes('#') || targetUrl === currentUrl || targetUrl.startsWith('mailto:') || targetUrl.startsWith('tel:') || e.ctrlKey || e.metaKey) {
+          return;
+        }
+
+        e.preventDefault();
+
+        // Make the transition wrapper visible again
+        transitionEl.style.display = 'flex';
+
+        // Force DOM reflow so the display change registers before animation starts
+        void transitionEl.offsetWidth;
+
+        transitionEl.classList.add('is-leaving');
+
+        setTimeout(() => {
+          window.location.href = targetUrl;
+        }, animationDuration);
+      });
+    });
+  });
+
+  // -----------------------------------------
+  // 3. BROWSER BACK BUTTON FIX (BFCache)
+  // -----------------------------------------
+  window.addEventListener('pageshow', (event) => {
+    if (event.persisted) {
+      const transitionEl = document.querySelector('.transition');
+      const isHomePage = window.location.pathname === '/' || window.location.pathname === '';
+
+      if (transitionEl && !isHomePage) {
+        transitionEl.style.display = 'flex';
+        transitionEl.classList.remove('is-leaving');
+        transitionEl.classList.add('is-entering');
+
+        setTimeout(() => {
+          transitionEl.classList.remove('is-entering');
+          transitionEl.style.display = 'none';
+        }, 850);
+      } else if (transitionEl && isHomePage) {
+        // Ensure the transition screen doesn't get stuck if navigating back to home
+        transitionEl.style.display = 'none';
+        transitionEl.classList.remove('is-leaving', 'is-entering');
+      }
+    }
+  });
+</script></div></div><div class="w-embed w-script"><style>
+  #custom-cursor {
+    position: fixed;
+    width: 28px;
+    height: 28px;
+    pointer-events: none;
+    z-index: 99;
+    transform: translate(-50%, -50%);
+    mix-blend-mode: difference;
+  }
+
+  body #custom-cursor {
+    transition: opacity 240ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  body #custom-cursor.is-hold-morphing {
+    transition: none;
+  }
+
+  .cursor-frame {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 100%;
+    height: 100%;
+    transform-origin: center;
+    transform: translate(-50%, -50%);
+    will-change: width, height, transform, opacity;
+    transition:
+      width 720ms cubic-bezier(0.16, 1, 0.3, 1),
+      height 720ms cubic-bezier(0.16, 1, 0.3, 1),
+      transform 720ms cubic-bezier(0.16, 1, 0.3, 1),
+      opacity 280ms ease;
+  }
+
+  #custom-cursor.is-interactive .cursor-frame {
+    width: 52px;
+    height: 32px;
+    transform: translate(-50%, -50%);
+  }
+
+  #custom-cursor.is-hold-morphing .cursor-frame {
+    width: 100%;
+    height: 100%;
+  }
+
+  #custom-cursor.is-hold-morphing .cursor-frame,
+  #custom-cursor.is-hold-morphing .corner,
+  #custom-cursor.is-hold-morphing .line,
+  #hold-frame-cursor .cursor-frame,
+  #hold-frame-cursor .corner,
+  #hold-frame-cursor .line {
+    transition: none;
+  }
+
+  #custom-cursor.is-pressed .cursor-frame {
+    width: 44px;
+    height: 28px;
+    transition-duration: 180ms;
+  }
+
+  #custom-cursor.is-suppressed .cursor-frame {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.35);
+  }
+
+  .cursor-hover-text {
+    position: absolute;
+    right: 22px;
+    top: -12px;
+    white-space: pre;
+    pointer-events: none;
+    color: #fff;
+    font-size: 12px;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    will-change: transform;
+  }
+
+  .cursor-char {
+    display: inline-block;
+    overflow: hidden;
+    vertical-align: top;
+  }
+
+  .cursor-char > span {
+    display: block;
+    transform: translateY(110%);
+    transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .cursor-char:nth-child(odd) > span {
+    transform: translateY(-110%);
+  }
+
+  .cursor-hover-text.is-revealed .cursor-char > span {
+    transform: translateY(0);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    #custom-cursor,
+    .cursor-frame,
+    .cursor-frame > .corner,
+    .cursor-frame > .line,
+    .cursor-char > span {
+      transition: none !important;
+    }
+  }
+
+  .cursor-hover-timing {
+    position: absolute;
+    right: 22px;
+    top: -12px;
+    /* Base position matches the text */
+    white-space: nowrap;
+    pointer-events: none;
+    color: #fff;
+    font-size: 12px;
+    line-height: 1;
+    letter-spacing: 0.02em;
+    text-transform: uppercase;
+    opacity: 0;
+    visibility: hidden;
+    transition:
+      top 0.2s ease-out,
+      opacity 0.2s ease-out,
+      visibility 0.2s ease-out;
+  }
+
+  .cursor-hover-timing::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    background-color: var(--_colours---brand);
+    display: inline-block;
+    margin: 0 4px 1.5px 0;
+  }
+
+  /* --- State Management --- */
+  #custom-cursor.is-video-timing-visible .cursor-hover-timing {
+    opacity: 1;
+    visibility: visible;
+    top: -28px;
+  }
+
+  /* Keep the text exactly where it is */
+  #custom-cursor.is-video-timing-visible .cursor-hover-text {
+    top: -12px;
+  }
+
+  /* --- Cursor Aesthetics --- */
+  .corner {
+    position: absolute;
+    width: 6px;
+    height: 6px;
+    border: 1px solid #ff004d;
+    transition:
+      width 520ms cubic-bezier(0.16, 1, 0.3, 1),
+      height 520ms cubic-bezier(0.16, 1, 0.3, 1),
+      border-color 360ms ease,
+      background-color 360ms ease,
+      transform 620ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .corner.top-left {
+    top: 0;
+    left: 0;
+  }
+
+  .corner.top-right {
+    top: 0;
+    right: 0;
+  }
+
+  .corner.bottom-left {
+    bottom: 0;
+    left: 0;
+  }
+
+  .corner.bottom-right {
+    bottom: 0;
+    right: 0;
+  }
+
+  .line {
+    position: absolute;
+    background-color: white;
+    transition:
+      opacity 220ms ease,
+      transform 520ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  #custom-cursor.is-interactive .corner {
+    width: 8px;
+    height: 8px;
+    border-color: #ff004d;
+    background-color: transparent;
+  }
+
+  #custom-cursor.is-interactive .line {
+    opacity: 0;
+  }
+
+  #custom-cursor.is-interactive .corner.top-left {
+    border-right-color: transparent;
+    border-bottom-color: transparent;
+  }
+
+  #custom-cursor.is-interactive .corner.top-right {
+    border-left-color: transparent;
+    border-bottom-color: transparent;
+  }
+
+  #custom-cursor.is-interactive .corner.bottom-left {
+    border-top-color: transparent;
+    border-right-color: transparent;
+  }
+
+  #custom-cursor.is-interactive .corner.bottom-right {
+    border-top-color: transparent;
+    border-left-color: transparent;
+  }
+
+  .line.vertical {
+    width: 1px;
+    height: 6px;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+
+  .line.horizontal {
+    height: 1px;
+    width: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .line.top {
+    top: 5px;
+  }
+
+  .line.bottom {
+    bottom: 5px;
+  }
+
+  .line.left {
+    left: 5px;
+  }
+
+  .line.right {
+    right: 5px;
+  }
+
+  @media (hover: none), (pointer: coarse) {
+    #custom-cursor {
+      display: none !important;
+    }
+  }
+</style>
+<div aria-hidden="true" id="custom-cursor">
+<div class="cursor-frame">
+<div class="corner top-left"></div>
+<div class="corner top-right"></div>
+<div class="corner bottom-left"></div>
+<div class="corner bottom-right"></div>
+<div class="line vertical top"></div>
+<div class="line vertical bottom"></div>
+<div class="line horizontal left"></div>
+<div class="line horizontal right"></div>
+</div>
+<span aria-hidden="true" class="cursor-hover-text" id="cursor-hover-text"></span>
+<span aria-hidden="true" class="cursor-hover-timing" id="cursor-hover-timing"></span>
+</div>
+<script>
+  const cursor = document.getElementById('custom-cursor');
+  const cursorHoverText = document.getElementById('cursor-hover-text');
+  let activeHoverTarget = null;
+  let isCursorHoldActive = false;
+
+  const cursorMotionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const cursorFinePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
+
+  // Performance: touch/coarse-pointer devices never use the custom cursor, so
+  // avoid installing its document/window listeners or creating its rAF state.
+  if (!cursorFinePointer.matches) {
+    cursor?.remove();
+  } else {
+    const cursorPosition = { x: 0, y: 0, textX: 0, textY: 0, initialized: false };
+    let cursorFrame = 0;
+    let cursorLastTime = 0;
+    let textRevealFrame = 0;
+    const interactiveSelector = 'a, button, [role="button"], [hide-custom-cursor-on-hover], .directors__list__item, .w-nav-button, .menu-toggle, .menu__close, [custom-cursor-hover-state]';
+
+    const hideHoverText = () => {
+      cancelAnimationFrame(textRevealFrame);
+      textRevealFrame = 0;
+      cursorHoverText.classList.remove('is-revealed');
+    };
+
+    const showHoverText = (text) => {
+      const value = String(text || '').trim();
+      if (!value || isCursorHoldActive || cursor.classList.contains('is-suppressed')) {
+        hideHoverText();
+        return;
+      }
+      if (cursorHoverText.textContent === value && (cursorHoverText.classList.contains('is-revealed') || textRevealFrame)) return;
+      hideHoverText();
+      cursorHoverText.replaceChildren(
+        ...Array.from(value, (character) => {
+          const wrapper = document.createElement('span');
+          const inner = document.createElement('span');
+          wrapper.className = 'cursor-char';
+          inner.textContent = character;
+          wrapper.appendChild(inner);
+          return wrapper;
+        }),
+      );
+      textRevealFrame = requestAnimationFrame(() => {
+        textRevealFrame = requestAnimationFrame(() => {
+          textRevealFrame = 0;
+          cursorHoverText.classList.add('is-revealed');
+        });
+      });
+    };
+
+    const updateCursorTarget = (target) => {
+      const element = target instanceof Element ? target : null;
+      cursor.classList.toggle('is-interactive', !!element?.closest(interactiveSelector));
+      cursor.classList.toggle('is-suppressed', !!element?.closest('[hide-cursor], input, textarea, select, [contenteditable="true"]'));
+      const mobileBrands = element?.closest('.home__brands') && window.matchMedia('(max-width: 991px), (hover: none), (pointer: coarse)').matches;
+      const nextTarget = mobileBrands || element?.closest('.home__hero__projects-lists, .home__hero__projects-current, .home__brands__list') ? null : element?.closest('[data-hover-text]') || null;
+      activeHoverTarget = nextTarget;
+      if (nextTarget) showHoverText(nextTarget.getAttribute('data-hover-text'));
+      else hideHoverText();
+    };
+
+    const positionCursor = (x, y) => {
+      cursor.style.left = '0px';
+      cursor.style.top = '0px';
+      cursor.style.transform = `translate3d(${x}px, ${y}px, 0) translate(-50%, -50%)`;
+    };
+
+    const renderCursor = (time) => {
+      cursorFrame = 0;
+      const elapsed = cursorLastTime ? Math.min(time - cursorLastTime, 64) : 1000 / 60;
+      cursorLastTime = time;
+      const follow = cursorMotionPreference.matches ? 1 : 1 - Math.pow(0.9, elapsed / (1000 / 60));
+      cursorPosition.textX += (cursorPosition.x - cursorPosition.textX) * follow;
+      cursorPosition.textY += (cursorPosition.y - cursorPosition.textY) * follow;
+      if (!cursor.classList.contains('is-hold-morphing')) {
+        positionCursor(cursorPosition.x, cursorPosition.y);
+      }
+      cursorHoverText.style.transform = `translate3d(${cursorPosition.textX - cursorPosition.x}px, ${cursorPosition.textY - cursorPosition.y}px, 0)`;
+      if (Math.abs(cursorPosition.x - cursorPosition.textX) + Math.abs(cursorPosition.y - cursorPosition.textY) > 0.05) {
+        cursorFrame = requestAnimationFrame(renderCursor);
+      } else cursorLastTime = 0;
+    };
+
+    const setCursorHoldActive = (isActive) => {
+      isCursorHoldActive = isActive;
+
+      if (isActive) {
+        hideHoverText();
+        return;
+      }
+
+      positionCursor(cursorPosition.x, cursorPosition.y);
+      cursorPosition.textX = cursorPosition.x;
+      cursorPosition.textY = cursorPosition.y;
+      cursorHoverText.style.transform = 'translate3d(0, 0, 0)';
+      updateCursorTarget(document.elementFromPoint(cursorPosition.x, cursorPosition.y));
+    };
+
+    window.pspCursor = {
+      position: positionCursor,
+      setHoldActive: setCursorHoldActive,
+      isInteractive: (target) => !!target.closest(interactiveSelector),
+    };
+
+    window.addEventListener(
+      'pointermove',
+      (event) => {
+        if (!cursorFinePointer.matches || event.pointerType === 'touch') return;
+        cursorPosition.x = event.clientX;
+        cursorPosition.y = event.clientY;
+        if (!cursorPosition.initialized) {
+          cursorPosition.textX = event.clientX;
+          cursorPosition.textY = event.clientY;
+          cursorPosition.initialized = true;
+        }
+        cursor.classList.add('is-visible');
+        updateCursorTarget(event.target);
+        if (!cursorFrame) cursorFrame = requestAnimationFrame(renderCursor);
+      },
+      { passive: true },
+    );
+
+    document.addEventListener('pointerover', (event) => updateCursorTarget(event.target));
+    window.addEventListener('pointerdown', (event) => {
+      if (event.pointerType !== 'touch' && cursor.classList.contains('is-interactive')) {
+        cursor.classList.add('is-pressed');
+      }
+    });
+    window.addEventListener('pointerup', () => cursor.classList.remove('is-pressed'));
+    window.addEventListener('pointercancel', () => cursor.classList.remove('is-pressed'));
+    window.addEventListener(
+      'scroll',
+      () => {
+        if (cursorPosition.initialized) updateCursorTarget(document.elementFromPoint(cursorPosition.x, cursorPosition.y));
+      },
+      { passive: true },
+    );
+
+    const hideCursor = () => {
+      cursor.classList.remove('is-visible', 'is-interactive', 'is-pressed');
+      activeHoverTarget = null;
+      cursorPosition.initialized = false;
+      cancelAnimationFrame(cursorFrame);
+      cursorFrame = 0;
+      cursorLastTime = 0;
+      hideHoverText();
+    };
+    document.documentElement.addEventListener('pointerleave', hideCursor);
+    window.addEventListener('blur', hideCursor);
+    cursorFinePointer.addEventListener('change', hideCursor);
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) hideCursor();
+    });
+  }
+</script></div><div data-wf--header-menu--variant="no-blend"><header class="header w-variant-a59a0107-c463-aa4d-4cdf-480351400e6d"><a aria-label="Atlantic Films — Home" class="w-inline-block" href="/"><span class="af-logo">ATLANTIC
+FILMS®</span></a><div class="header__navigation"><div class="header__dropdown work"><a class="header__dropdown_work-trigger" data-brackets="" href="#">[ WORK ]</a><div class="header__dropdown-menu"><a class="header__dropdown-item w-variant-a59a0107-c463-aa4d-4cdf-480351400e6d" data-brackets="" href="/work">[ Commercials ]</a><a aria-current="page" class="header__dropdown-item w-variant-a59a0107-c463-aa4d-4cdf-480351400e6d w--current" data-brackets="" href="/long-format">[ Long Format ]</a></div></div><div class="header__navigaton__flex-wrap"><a data-brackets="" href="/directors">[ DIRECTORS ]</a><a data-brackets="" href="/clients">[ CLIENTS ]</a><a data-brackets="" href="/locations">[ LOCATIONS ]</a><a data-brackets="" href="/about-us">[ ABOUT ]</a></div><div class="header__navigaton__flex-wrap"><div class="header__lang-switcher"><a class="lang-change" data-brackets="" href="#">[ ENG ]</a></div><a data-brackets="" href="/contact-us">[ CONTACT US ]</a></div></div><div class="menu-toggle">[ MENU ]</div><div class="d-none w-embed w-script"><style>
+  header {
+    pointer-events: none;
+
+    * {
+      pointer-events: auto;
+    }
+  }
+
+  [data-brackets] {
+    /* position: relative; */
+    display: inline-flex;
+    align-items: center;
+    gap: 0.22em;
+    color: inherit;
+    white-space: nowrap;
+    transition:
+      color 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+      opacity 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.32s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  [data-brackets] .bracket-mark {
+    display: inline-block;
+    color: rgba(255, 255, 255, 0.68);
+    transform: translateX(0);
+    transition:
+      color 0.36s cubic-bezier(0.22, 1, 0.36, 1),
+      opacity 0.36s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.48s cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: transform;
+  }
+
+  [data-brackets] .bracket-label {
+    display: inline-block;
+  }
+
+  /* [data-brackets]:hover,
+  [data-brackets]:focus-visible,
+  .header__navigation [aria-current='page'] {
+    color: #fff;
+  } */
+
+  .header__navigation [aria-current='page'] {
+    opacity: 1 !important;
+  }
+
+  [data-brackets]:hover .bracket-mark:first-child,
+  [data-brackets]:focus-visible .bracket-mark:first-child,
+  .header__navigation [aria-current='page'] .bracket-mark:first-child {
+    color: #ff2c7d;
+    transform: translateX(-0.34em);
+  }
+
+  [data-brackets]:hover .bracket-mark:last-child,
+  [data-brackets]:focus-visible .bracket-mark:last-child,
+  .header__navigation [aria-current='page'] .bracket-mark:last-child {
+    color: #ff2c7d;
+    transform: translateX(0.34em);
+  }
+
+  .header__navigation a:not(.w--current):not(:hover):not(:focus-visible) {
+    opacity: 0.82;
+  }
+
+  .header__dropdown.work {
+    position: relative;
+  }
+
+  .header__dropdown.work .header__dropdown-menu {
+    min-width: max-content;
+    transform: translate3d(0, 10px, 0) scale(0.98);
+    transform-origin: top left;
+    transition:
+      opacity 0.34s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.42s cubic-bezier(0.16, 1, 0.3, 1),
+      visibility 0s linear 0.34s;
+    will-change: opacity, transform;
+  }
+
+  .header__dropdown.work .header__dropdown-item {
+    color: rgba(255, 255, 255, 0.82);
+    line-height: 1.35;
+  }
+
+  .header__dropdown.work:hover .header__dropdown-menu,
+  .header__dropdown.work:focus-within .header__dropdown-menu {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translate3d(0, 0, 0) scale(1);
+    transition-delay: 0s;
+  }
+</style>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    document.querySelectorAll('[data-brackets]').forEach((element) => {
+      if (element.querySelector('.bracket-mark')) return;
+
+      const label = element.textContent
+        .trim()
+        .replace(/^\[\s*/, '')
+        .replace(/\s*\]$/, '');
+      element.replaceChildren();
+
+      const open = document.createElement('span');
+      open.className = 'bracket-mark';
+      open.textContent = '[';
+
+      const text = document.createElement('span');
+      text.className = 'bracket-label';
+      text.textContent = label;
+
+      const close = document.createElement('span');
+      close.className = 'bracket-mark';
+      close.textContent = ']';
+
+      element.append(open, text, close);
+    });
+  });
+</script></div></header><div class="menu"><div class="header__lang-switcher"><a href="#">[ ENG ]</a></div><div class="menu__close">Close</div><div class="menu__links"><a class="menu__link" href="/">Home</a><a class="menu__link" href="/work">Work</a><a aria-current="page" class="menu__link w--current" href="/long-format">Long Format</a><a class="menu__link" href="/clients">Clients</a><a class="menu__link" href="/about-us">About</a><a class="menu__link" href="/locations">Locations</a><a class="menu__link" href="/directors">Directors</a></div><a class="label label_menu w-inline-block" href="/contact-us"><div class="square white"></div><div>Contact Us</div></a><div class="d-none w-embed w-script"><style>
+  .menu {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100vw !important;
+    height: 100svh !important;
+    z-index: 9999 !important;
+    display: flex !important;
+    flex-direction: column !important;
+    visibility: hidden;
+    pointer-events: none;
+    overflow: hidden;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    transform: translate3d(0, 0, 0);
+  }
+
+  .menu__link {
+    display: block !important;
+    overflow: hidden;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+  }
+
+  .menu__link-inner {
+    display: block;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+  }
+
+  .menu-toggle,
+  .menu__close {
+    -webkit-tap-highlight-color: transparent;
+    touch-action: manipulation;
+  }
+
+  .menu-toggle {
+    position: relative;
+
+    &::after {
+      content: '';
+      position: absolute;
+      /* Adjust these values to make the hit zone larger or smaller */
+      top: -10px;
+      right: -10px;
+      bottom: -10px;
+      left: -10px;
+      z-index: 1;
+      /* Ensures the invisible box catches the click */
+      cursor: pointer;
+    }
+  }
+
+  .menu__close::after {
+    content: '';
+    position: absolute;
+    /* Adjust these values to make the hit zone larger or smaller */
+    top: -10px;
+    right: -10px;
+    bottom: -10px;
+    left: -10px;
+    z-index: 1;
+    /* Ensures the invisible box catches the click */
+    cursor: pointer;
+  }
+
+  @media screen and (max-width: 767px) {
+    html.menu-is-open,
+    body.menu-is-open {
+      overflow: hidden !important;
+      overscroll-behavior: none;
+    }
+
+    body.menu-is-open {
+      touch-action: none;
+    }
+  }
+</style>
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const menuToggle = document.querySelector('.menu-toggle');
+    const menuClose = document.querySelector('.menu__close');
+    const menu = document.querySelector('.menu');
+    const menuLinks = Array.from(document.querySelectorAll('.menu__link'));
+
+    if (!menuToggle || !menu || !menuClose || !window.gsap) return;
+
+    const linkContents = menuLinks.map((link) => {
+      const content = document.createElement('span');
+      content.className = 'menu__link-inner';
+      content.append(...link.childNodes);
+      link.appendChild(content);
+      return content;
+    });
+    const controls = [menuClose, menu.querySelector('.header__lang-switcher'), menu.querySelector('.label_menu')].filter(Boolean);
+    const headerControls = [menuClose, menu.querySelector('.header__lang-switcher')].filter(Boolean);
+    const footerControls = [menu.querySelector('.label_menu')].filter(Boolean);
+    const movingElements = [menu, ...linkContents, ...controls];
+    // Softer curves than the reference (Quart/Expo) so the menu reacts at once and settles gently
+    const menuEases = window.CustomEase
+      ? {
+          curtain: CustomEase.create('pspMenuCurtain', '0.45, 0, 0.15, 1'),
+          coast: CustomEase.create('pspMenuCoast', '0.165, 0.84, 0.44, 1'),
+          fade: CustomEase.create('pspMenuFade', '0.215, 0.61, 0.355, 1'),
+          fadeOut: CustomEase.create('pspMenuFadeOut', '0.55, 0.055, 0.675, 0.19'),
+        }
+      : { curtain: 'power4.inOut', coast: 'expo.out', fade: 'power3.out', fadeOut: 'power3.in' };
+
+    gsap.matchMedia().add(
+      {
+        mobile: '(max-width: 767px)',
+        desktop: '(min-width: 768px)',
+        reducedMotion: '(prefers-reduced-motion: reduce)',
+      },
+      ({ conditions }) => {
+        const { reducedMotion } = conditions;
+        let motion;
+        let isOpen = false;
+        let scrollNormalizer;
+        let resumeLenis = false;
+
+        const setLayerHints = (active) => {
+          movingElements.forEach((element) => {
+            element.style.willChange = active ? 'transform, opacity' : '';
+          });
+        };
+        const resetMenu = () => {
+          gsap.set(menu, {
+            visibility: 'hidden',
+            pointerEvents: 'none',
+            clipPath: 'inset(0% 0% 100% 0%)',
+          });
+          gsap.set(linkContents, { yPercent: 110 });
+          gsap.set(controls, { opacity: 0, y: 12 });
+          menu.inert = true;
+          setLayerHints(false);
+        };
+        const restoreScroll = () => {
+          document.documentElement.classList.remove('menu-is-open');
+          document.body.classList.remove('menu-is-open');
+          scrollNormalizer?.enable();
+          scrollNormalizer = null;
+          if (resumeLenis) window.lenis?.start();
+          resumeLenis = false;
+        };
+        const openMenu = (event) => {
+          event.preventDefault();
+          event.stopPropagation();
+          if (isOpen) return;
+          isOpen = true;
+          motion?.kill();
+          menu.inert = false;
+          setLayerHints(true);
+          gsap.set(menu, { visibility: 'visible', pointerEvents: 'auto' });
+          document.documentElement.classList.add('menu-is-open');
+          document.body.classList.add('menu-is-open');
+          if (!scrollNormalizer) {
+            const normalizer = window.ScrollTrigger?.normalizeScroll?.();
+            if (normalizer?.isEnabled) {
+              scrollNormalizer = normalizer;
+              normalizer.disable();
+            }
+          }
+          if (window.lenis && !window.lenis.isStopped) {
+            resumeLenis = true;
+            window.lenis.stop();
+          }
+          // Three overlapping waves: curtain -> links -> footer. Each wave starts while
+          // the previous one is still decelerating; the long expo tail gives the "coasting" finish.
+          const t = (seconds) => (reducedMotion ? 0 : seconds);
+          motion = gsap.timeline({ onComplete: () => setLayerHints(false) });
+          motion
+            .to(
+              menu,
+              {
+                clipPath: 'inset(0% 0% 0% 0%)',
+                duration: t(0.7),
+                ease: menuEases.curtain,
+              },
+              0,
+            )
+            .to(
+              linkContents,
+              {
+                yPercent: 0,
+                duration: t(0.85),
+                stagger: t(0.05),
+                ease: menuEases.coast,
+              },
+              t(0.25),
+            )
+            .to(
+              headerControls,
+              {
+                opacity: 1,
+                y: 0,
+                duration: t(0.6),
+                stagger: t(0.05),
+                ease: menuEases.fade,
+              },
+              t(0.25),
+            )
+            .to(
+              footerControls,
+              {
+                opacity: 1,
+                y: 0,
+                duration: t(0.6),
+                stagger: t(0.05),
+                ease: menuEases.fade,
+              },
+              t(0.55),
+            );
+        };
+        const closeMenu = (event) => {
+          if (event?.currentTarget === menuClose) {
+            event.preventDefault();
+            event.stopPropagation();
+          }
+          if (!isOpen) return;
+          isOpen = false;
+          motion?.kill();
+          menu.inert = true;
+          setLayerHints(true);
+          motion = gsap.timeline({
+            onComplete: () => {
+              resetMenu();
+              restoreScroll();
+            },
+          });
+          // Reverse order of the open: footer fades, links leave upward through their masks,
+          // then the curtain lifts while the links are still finishing.
+          const t = (seconds) => (reducedMotion ? 0 : seconds);
+          motion
+            .to(controls, { opacity: 0, duration: t(0.2), ease: menuEases.fadeOut }, 0)
+            .to(
+              linkContents,
+              {
+                yPercent: -110,
+                duration: t(0.45),
+                stagger: t(0.03),
+                ease: menuEases.curtain,
+              },
+              0,
+            )
+            .to(
+              menu,
+              {
+                clipPath: 'inset(0% 0% 100% 0%)',
+                duration: t(0.6),
+                ease: menuEases.curtain,
+              },
+              t(0.2),
+            );
+        };
+        const onKeyDown = (event) => {
+          if (event.key === 'Escape') closeMenu();
+        };
+
+        resetMenu();
+        menuToggle.addEventListener('click', openMenu);
+        menuClose.addEventListener('click', closeMenu);
+        menuLinks.forEach((link) => link.addEventListener('click', closeMenu));
+        menu.querySelector('.label_menu')?.addEventListener('click', closeMenu);
+        document.addEventListener('keydown', onKeyDown);
+
+        return () => {
+          motion?.kill();
+          restoreScroll();
+          setLayerHints(false);
+          menuToggle.removeEventListener('click', openMenu);
+          menuClose.removeEventListener('click', closeMenu);
+          menuLinks.forEach((link) => link.removeEventListener('click', closeMenu));
+          menu.querySelector('.label_menu')?.removeEventListener('click', closeMenu);
+          document.removeEventListener('keydown', onKeyDown);
+        };
+      },
+    );
+  });
+</script></div></div></div><div class="w-embed"><!-- Reset -->
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  a {
+    all: unset;
+    cursor: pointer;
+  }
+
+  body {
+    color: black;
+  }
+
+  html,
+  body,
+  div,
+  span,
+  applet,
+  object,
+  iframe,
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  p,
+  blockquote,
+  pre,
+  a,
+  abbr,
+  acronym,
+  address,
+  big,
+  cite,
+  code,
+  del,
+  dfn,
+  em,
+  img,
+  ins,
+  kbd,
+  q,
+  s,
+  samp,
+  small,
+  strike,
+  strong,
+  sub,
+  sup,
+  tt,
+  var,
+  b,
+  u,
+  i,
+  center,
+  dl,
+  dt,
+  dd,
+  ol,
+  ul,
+  li,
+  fieldset,
+  form,
+  label,
+  legend,
+  table,
+  caption,
+  tbody,
+  tfoot,
+  thead,
+  tr,
+  th,
+  td,
+  article,
+  aside,
+  canvas,
+  details,
+  embed,
+  figure,
+  figcaption,
+  footer,
+  header,
+  hgroup,
+  menu,
+  nav,
+  output,
+  ruby,
+  section,
+  summary,
+  time,
+  mark,
+  audio,
+  video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+  }
+  /* HTML5 display-role reset for older browsers */
+  article,
+  aside,
+  details,
+  figcaption,
+  figure,
+  footer,
+  header,
+  hgroup,
+  menu,
+  nav,
+  section {
+    display: block;
+  }
+  body {
+    line-height: 1;
+  }
+  ol,
+  ul {
+    list-style: none;
+  }
+  blockquote,
+  q {
+    quotes: none;
+  }
+  blockquote:before,
+  blockquote:after,
+  q:before,
+  q:after {
+    content: '';
+    content: none;
+  }
+  table {
+    border-collapse: collapse;
+    border-spacing: 0;
+  }
+</style>
+<!-- safari ios remove video controls -->
+<style>
+  video::-webkit-media-controls {
+    display: none !important;
+  }
+
+  video::-webkit-media-controls-panel {
+    display: none !important;
+  }
+</style>
+<!-- Responsive -->
+<style>
+  @media screen and (min-width: 991px) and (max-width: 1275px) {
+    .header__navigation {
+      width: 650px;
+    }
+
+    .typography-heading-bold,
+    .typography-heading-light {
+      font-size: 64px;
+    }
+  }
+
+  /* Wide screens */
+  @media screen and (min-width: 1921px) {
+    .typography-heading-bold,
+    .typography-heading-light {
+      font-size: 6vw;
+    }
+
+    .typography-sub-heading-uppercase,
+    .typography-sub-heading {
+      font-size: 2.75rem;
+    }
+
+    .typography-body-bold,
+    .typography-body-light {
+      font-size: 18px;
+      line-height: 100%;
+    }
+
+    .home__about__paragraph,
+    .text-block-16 {
+      font-size: 1.5vw;
+    }
+
+    header > a {
+      scale: 1.5;
+      padding-left: 30px;
+      padding-top: 5px;
+    }
+
+    .header__navigation {
+      width: 45vw;
+    }
+
+    .footer__come-say-hi {
+      width: 22vw;
+      height: 110px;
+    }
+
+    .about-us__info__block_2__text {
+      width: 60%;
+    }
+
+    .about-us__info__block_2__bottom {
+      width: 50%;
+    }
+  }
+</style>
+<style>
+  ::selection {
+    background: #ce0758;
+    color: #72f9c8;
+    text-shadow: none;
+  }
+
+  ::-moz-selection {
+    background: #ce0758;
+    color: #72f9c8;
+    text-shadow: none;
+  }
+</style></div><section class="long-format__gallery-wrapper"><div class="video-background w-embed"><style>
+  @media (max-width: 991px) {
+    body:has(.work__full-screen.visible) video.video-background {
+      position: absolute;
+      width: 100%;
+      height: unset;
+      aspect-ratio: 16 / 9;
+      top: 40%;
+      transform: translate(0, -50%);
+    }
+  }
+</style>
+<img alt="Atlantic Films — Portugal location study" class="video-background full-screen-vid 1 af-static-media" loading="lazy" src="/assets/18cb3184de3f2b2b.webp"/>
+<img alt="Atlantic Films — Portugal location study" class="video-background full-screen-vid 2 af-static-media" loading="lazy" src="/assets/0fd8c66e799f1822.jpg"/></div><div class="long-format__gallery visible"><div class="gallery__nav long-format-gallery"><div class="switcher__button white active" hide-custom-cursor-on-hover=""><div class="w-embed"><svg fill="none" height="1em" style="vertical-align: -0.125em" viewbox="0 0 18 11" width="1.63em" xmlns="http://www.w3.org/2000/svg">
+<g fill="currentColor">
+<path d="M0 0H5V3H0V0Z"></path>
+<path d="M6 0H12V3H6V0Z"></path>
+<path d="M13 0H18V3H13V0Z"></path>
+<path d="M0 4H5V7H0V4Z"></path>
+<path d="M6 4H12V7H6V4Z"></path>
+<path d="M13 4H18V7H13V4Z"></path>
+<path d="M0 8H5V11H0V8Z"></path>
+<path d="M6 8H12V11H6V8Z"></path>
+<path d="M13 8H18V11H13V8Z"></path>
+</g>
+</svg></div><div>Gallery View</div></div><div class="switcher__button white" hide-custom-cursor-on-hover=""><div class="w-embed"><svg fill="none" height="1em" style="vertical-align: middle;" viewbox="0 0 18 15" width="1.2em" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 4H18V15H0V4Z" fill="currentColor" fill-opacity="1"></path>
+<path d="M1 2H17V3H1V2Z" fill="currentColor" fill-opacity="1"></path>
+<path d="M2 0H16V1H2V0Z" fill="currentColor" fill-opacity="1"></path>
+</svg></div></div></div><div class="long-format__gallery-item__title mobile">Work title</div><div class="long-format__gallery-n-list w-dyn-list"><div class="long-format__gallery-n-list w-dyn-items" role="list"><div class="long-format__gallery-item w-dyn-item" custom-cursor-hover-state="" data-director="Jesús Colmenar" data-made-by="Vancouver Media for Netflix" data-photo="/assets/49cfd1b1aa6e9f98.jpg" role="listitem" style='background-image:url("/assets/49cfd1b1aa6e9f98.jpg")'><div class="long-format__gallery-item__title active">Money Heist : Season 5</div></div><div class="long-format__gallery-item w-dyn-item" custom-cursor-hover-state="" data-director="AMC +" data-made-by="AMC" data-photo="/assets/8bff4debbf72c41a.jpeg" role="listitem" style='background-image:url("/assets/8bff4debbf72c41a.jpeg")'><div class="long-format__gallery-item__title active">Ride with Norman Reedus</div></div><div class="long-format__gallery-item w-dyn-item" custom-cursor-hover-state="" data-director="Hello Sunshine" data-made-by="Hello Sunshine" data-photo="/assets/3766ece492efdf80.jpg" role="listitem" style='background-image:url("/assets/3766ece492efdf80.jpg")'><div class="long-format__gallery-item__title active">Surf Girls</div></div><div class="long-format__gallery-item w-dyn-item" custom-cursor-hover-state="" data-director="Erica Dunton" data-made-by="NBC Universal Television" data-photo="/assets/5a73709a006f1577.jpg" role="listitem" style='background-image:url("/assets/5a73709a006f1577.jpg")'><div class="long-format__gallery-item__title active">Vampire Academy</div></div><div class="long-format__gallery-item w-dyn-item" custom-cursor-hover-state="" data-director="Theu Boermans" data-made-by="KAAP HOLLAND FILM" data-photo="/assets/31501f0fef05051f.jpg" role="listitem" style='background-image:url("/assets/31501f0fef05051f.jpg")'><div class="long-format__gallery-item__title active">Sea Of Time</div></div><div class="long-format__gallery-item w-dyn-item" custom-cursor-hover-state="" data-director="Tom Vitale" data-made-by="Zero Point Zero Production Inc." data-photo="/assets/e7809dcb0d0a01cc.png" role="listitem" style='background-image:url("/assets/e7809dcb0d0a01cc.png")'><div class="long-format__gallery-item__title active">Anthony Bourdain: Parts Unknown - Porto</div></div><div class="long-format__gallery-item w-dyn-item" custom-cursor-hover-state="" data-director="Tom Vitale" data-made-by="Zero Point Zero Production Inc." data-photo="/assets/7203b49844fbcf3f.webp" role="listitem" style='background-image:url("/assets/7203b49844fbcf3f.webp")'><div class="long-format__gallery-item__title active">Anthony Bourdain: No Reservations Lisbon</div></div><div class="long-format__gallery-item w-dyn-item" custom-cursor-hover-state="" data-director="David Erete" data-made-by="Merv Griffin" data-photo="/assets/7646a74231215f23.jpg" role="listitem" style='background-image:url("/assets/7646a74231215f23.jpg")'><div class="long-format__gallery-item__title active">Wheel Of Fortune : Escape to Portugal</div></div><div class="long-format__gallery-item w-dyn-item" custom-cursor-hover-state="" data-director="Bartosz Łabęcki" data-made-by="Golden Media Polska for TVN" data-photo="/assets/7001598bf3b5f60c.jpg" role="listitem" style='background-image:url("/assets/7001598bf3b5f60c.jpg")'><div class="long-format__gallery-item__title active">You Can Dance Poland</div></div><div class="long-format__gallery-item w-dyn-item" custom-cursor-hover-state="" data-director="Avi Youabian" data-made-by="CBS" data-photo="/assets/e3f505d8e020ad12.jpg" role="listitem" style='background-image:url("/assets/e3f505d8e020ad12.jpg")'><div class="long-format__gallery-item__title active">FBI: Internacional</div></div></div></div><div class="w-embed"><style>
+  @media (hover: hover) and (pointer: fine) {
+  html:not(.w-mod-touch).long-format-scroll-gallery-ready .long-format__gallery-item {
+    position: absolute;
+    isolation: isolate;
+    overflow: visible;
+    transform-origin: center center;
+    backface-visibility: hidden;
+    box-shadow:
+      0 20px 50px rgba(0, 0, 0, 0.28),
+      0 2px 12px rgba(0, 0, 0, 0.18);
+    transition:
+      transform 0.75s cubic-bezier(0.16, 1, 0.3, 1),
+      filter 0.75s cubic-bezier(0.16, 1, 0.3, 1),
+      box-shadow 0.75s cubic-bezier(0.16, 1, 0.3, 1),
+      opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  }
+
+  html:not(.w-mod-touch).long-format-scroll-gallery-ready .long-format__gallery-item::before,
+  html:not(.w-mod-touch).long-format-scroll-gallery-ready .long-format__gallery-item::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0;
+    transition:
+      opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1),
+      background-position 0.95s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  html:not(.w-mod-touch).long-format-scroll-gallery-ready .long-format__gallery-item::before {
+    background:
+      radial-gradient(circle at 50% 0%, rgba(255, 255, 255, 0.18), rgba(255, 255, 255, 0) 38%),
+      linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(0, 0, 0, 0.46));
+  }
+
+  html:not(.w-mod-touch).long-format-scroll-gallery-ready .long-format__gallery-item::after {
+    background: linear-gradient(
+      118deg,
+      rgba(255, 255, 255, 0) 28%,
+      rgba(255, 255, 255, 0.12) 43%,
+      rgba(255, 255, 255, 0.24) 50%,
+      rgba(255, 255, 255, 0.08) 57%,
+      rgba(255, 255, 255, 0) 72%
+    );
+    background-size: 260% 100%;
+    background-position: 130% 50%;
+    mix-blend-mode: soft-light;
+  }
+
+  html:not(.w-mod-touch).long-format-scroll-gallery-ready .long-format__gallery-item:not(.is-active):hover {
+    z-index: 9 !important;
+    transform: translate3d(-50%, -50%, 0) scale(1.038) rotateZ(-0.28deg) !important;
+    filter: brightness(0.82) contrast(1.08) saturate(1.04) !important;
+    box-shadow:
+      0 34px 90px rgba(0, 0, 0, 0.58),
+      0 12px 34px rgba(0, 0, 0, 0.38),
+      inset 0 -42px 70px rgba(0, 0, 0, 0.32);
+  }
+
+  html:not(.w-mod-touch).long-format-scroll-gallery-ready .long-format__gallery-item:not(.is-active):hover::before {
+    opacity: 0.48;
+  }
+
+  html:not(.w-mod-touch).long-format-scroll-gallery-ready .long-format__gallery-item:not(.is-active):hover::after {
+    opacity: 0.34;
+    background-position: -30% 50%;
+  }
+
+  html:not(.w-mod-touch).long-format-scroll-gallery-ready .long-format__gallery-item.is-active:hover {
+    z-index: 14 !important;
+    transform: translate3d(-50%, -50%, 0) scale(1.024) !important;
+    filter: brightness(1.045) contrast(1.075) saturate(1.03) !important;
+    box-shadow:
+      0 48px 120px rgba(0, 0, 0, 0.68),
+      0 18px 48px rgba(0, 0, 0, 0.42),
+      0 0 70px rgba(255, 255, 255, 0.08),
+      inset 0 -70px 90px rgba(0, 0, 0, 0.34);
+  }
+
+  html:not(.w-mod-touch).long-format-scroll-gallery-ready .long-format__gallery-item.is-active:hover::before {
+    opacity: 0.58;
+  }
+
+  html:not(.w-mod-touch).long-format-scroll-gallery-ready .long-format__gallery-item.is-active:hover::after {
+    opacity: 0.46;
+    background-position: -38% 50%;
+  }
+}
+</style></div></div></section><section class="work__full-screen"><div class="video-background w-embed"><style>
+  @media (max-width: 991px) {
+    body:has(.work__full-screen__wrapper:last-of-type.visible) .full-screen-vid {
+      position: absolute;
+      width: 100%;
+      height: unset;
+      aspect-ratio: 16 / 9;
+      top: 40%;
+      transform: translate(0, -50%);
+    }
+  }
+</style>
+<img alt="Atlantic Films — Portugal location study" class="video-background full-screen-vid 1 af-static-media" loading="lazy" src="/assets/4d71481100ebd6af.webp"/></div><div class="video-background w-embed"><style>
+  @media (max-width: 991px) {
+    body:has(.work__full-screen__wrapper:last-of-type.visible) .full-screen-vid {
+      position: absolute;
+      width: 100%;
+      height: unset;
+      aspect-ratio: 16 / 9;
+      top: 40%;
+      transform: translate(0, -50%);
+    }
+  }
+</style>
+<img alt="Atlantic Films — Portugal location study" class="video-background full-screen-vid 2 af-static-media" loading="lazy" src="/assets/1f8d870444eac072.webp"/></div><div class="div-block"><div class="full-line-squares" data-wf--full-line-squares--variant="white"><div class="square w-variant-d0d1d814-09a1-5ce9-0af1-9e8725865259"></div><div class="square w-variant-d0d1d814-09a1-5ce9-0af1-9e8725865259"></div></div><h3 class="work__full-screen-preview-title typography-text-bold">Fujifilm instax wide evo</h3><div class="full-line-squares" data-wf--full-line-squares--variant="white"><div class="square w-variant-d0d1d814-09a1-5ce9-0af1-9e8725865259"></div><div class="square w-variant-d0d1d814-09a1-5ce9-0af1-9e8725865259"></div></div></div><div class="work__full-screen__wrapper visible"><div class="work__full-screen__info"><div class="work__full-screen__timing long-format">00.36.19</div><div class="work__full-screen__timing-before-style w-embed"><style>
+  .work__full-screen__timing::before {
+    content: '';
+    width: 6px;
+    height: 6px;
+    background-color: var(--_colours---brand);
+    display: inline-block;
+    margin: 0 4px 1.5px 0;
+  }
+</style></div><div class="gallery__nav long-format" hide-custom-cursor-on-hover=""><div class="switcher__button white"><div class="w-embed"><svg fill="none" height="1em" style="vertical-align: -0.125em" viewbox="0 0 18 11" width="1.63em" xmlns="http://www.w3.org/2000/svg">
+<g fill="currentColor">
+<path d="M0 0H5V3H0V0Z"></path>
+<path d="M6 0H12V3H6V0Z"></path>
+<path d="M13 0H18V3H13V0Z"></path>
+<path d="M0 4H5V7H0V4Z"></path>
+<path d="M6 4H12V7H6V4Z"></path>
+<path d="M13 4H18V7H13V4Z"></path>
+<path d="M0 8H5V11H0V8Z"></path>
+<path d="M6 8H12V11H6V8Z"></path>
+<path d="M13 8H18V11H13V8Z"></path>
+</g>
+</svg></div></div><div class="switcher__button white active"><div class="w-embed"><svg fill="none" height="1em" style="vertical-align: middle;" viewbox="0 0 18 15" width="1.2em" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 4H18V15H0V4Z" fill="currentColor" fill-opacity="1"></path>
+<path d="M1 2H17V3H1V2Z" fill="currentColor" fill-opacity="1"></path>
+<path d="M2 0H16V1H2V0Z" fill="currentColor" fill-opacity="1"></path>
+</svg></div><div>Full-Screen</div></div></div></div><div class="w-dyn-list"><div class="work__full-screen__slider w-dyn-items" hide-custom-cursor-on-hover="" role="list"><div class="work__full-screen__slider-item w-dyn-item" director="Bartosz Łabęcki" made-by="Golden Media Polska for TVN" role="listitem"><div class="text-block-12">You Can Dance Poland</div></div><div class="work__full-screen__slider-item w-dyn-item" director="David Erete" made-by="Merv Griffin" role="listitem"><div class="text-block-12">Wheel Of Fortune : Escape to Portugal</div></div><div class="work__full-screen__slider-item w-dyn-item" director="Erica Dunton" made-by="NBC Universal Television" role="listitem"><div class="text-block-12">Vampire Academy</div></div><div class="work__full-screen__slider-item w-dyn-item" director="Hello Sunshine" made-by="Hello Sunshine" role="listitem"><div class="text-block-12">Surf Girls</div></div><div class="work__full-screen__slider-item w-dyn-item" director="Theu Boermans" made-by="KAAP HOLLAND FILM" role="listitem"><div class="text-block-12">Sea Of Time</div></div><div class="work__full-screen__slider-item w-dyn-item" director="AMC +" made-by="AMC" role="listitem"><div class="text-block-12">Ride with Norman Reedus</div></div><div class="work__full-screen__slider-item w-dyn-item" director="Jesús Colmenar" made-by="Vancouver Media for Netflix" role="listitem"><div class="text-block-12">Money Heist : Season 5</div></div><div class="work__full-screen__slider-item w-dyn-item" director="Avi Youabian" made-by="CBS" role="listitem"><div class="text-block-12">FBI: Internacional</div></div><div class="work__full-screen__slider-item w-dyn-item" director="Tom Vitale" made-by="Zero Point Zero Production Inc." role="listitem"><div class="text-block-12">Anthony Bourdain: Parts Unknown - Porto</div></div><div class="work__full-screen__slider-item w-dyn-item" director="Tom Vitale" made-by="Zero Point Zero Production Inc." role="listitem"><div class="text-block-12">Anthony Bourdain: No Reservations Lisbon</div></div></div></div></div><div class="work__full-screen__wrapper"><div class="work__full-screen__buttons"><div class="back-button" data-hover-text="">Back</div><div class="sound-toggle" data-hover-text=""><div class="text-block-17">Sound</div><div class="text-block-18">[ OFF ]</div></div></div><div class="work__full-screen__selected__info"><div><span class="work__full-screen__selected__data-text-grey">[ Made by ]</span><br/><span>Name Surname</span></div><div><span class="work__full-screen__selected__data-text-grey">[ DIRECTOR ]</span><br/><span>Some name</span></div></div><div class="work__full-screen__selected__full-data"><h3 class="work__full-screen__selected__title typography-sub-heading-uppercase">Fujifilm instax wide evo</h3><div class="work__full-screen__selected__timeline" hide-custom-cursor-on-hover=""><div class="work__full-screen__selected__frames"><div class="work__full-screen__selected__frame"></div><div class="work__full-screen__selected__frame"></div><div class="work__full-screen__selected__frame"></div><div class="work__full-screen__selected__frame"></div><div class="work__full-screen__selected__frame"></div><div class="work__full-screen__selected__frame"></div></div><div class="work__full-screen__selected__timeline-instance"><div class="work__full-screen__selected__timeline-watched"><div class="work__full-screen__selected__timeline-watched-square"></div></div></div><div class="w-embed w-script"><style>
+  .work-fullscreen-transition-ready .work__full-screen__selected__frame:hover {
+    opacity: 1 !important;
+  }
+</style>
+</div></div></div></div></section><div class="w-embed w-script"></div><div class="w-embed w-script"></div><div class="w-embed w-script"><style>
+  .work-fullscreen-transition-ready .work__full-screen {
+    isolation: isolate;
+    background: #fff;
+    overscroll-behavior: contain;
+    overflow: hidden;
+  }
+
+  .work-fullscreen-transition-ready .work__full-screen.active {
+    display: block;
+  }
+
+  .work-fullscreen-active,
+  .work-fullscreen-active body {
+    height: 100%;
+    overflow: hidden;
+  }
+
+  .work-fullscreen-active .work__full-screen.active {
+    position: fixed;
+    inset: 0;
+    z-index: 2;
+    touch-action: none;
+  }
+
+  .work-fullscreen-active .work__full-screen__wrapper {
+    position: absolute;
+    top: var(--work-fullscreen-padding-top, 0px);
+    right: var(--work-fullscreen-padding-right, 0px);
+    bottom: var(--work-fullscreen-padding-bottom, 0px);
+    left: var(--work-fullscreen-padding-left, 0px);
+    width: auto;
+    height: auto;
+    box-sizing: border-box;
+  }
+
+  .work-fullscreen-active .work__gallery-wrapper {
+    position: relative;
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  .work-fullscreen-transition-ready .work__full-screen > .video-background.w-embed {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    background: transparent;
+    opacity: 0;
+    visibility: hidden;
+    overflow: visible;
+    pointer-events: none;
+  }
+
+  .work-fullscreen-transition-ready .work__full-screen > .video-background.w-embed.is-active-video-layer,
+  .work-fullscreen-transition-ready .work__full-screen > .video-background.w-embed.is-next-video-layer {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .work-fullscreen-transition-ready .work__full-screen > .video-background.w-embed.is-active-video-layer {
+    z-index: 1;
+  }
+
+  .work-fullscreen-transition-ready .work__full-screen > .video-background.w-embed.is-next-video-layer {
+    z-index: 0;
+  }
+
+  .work-fullscreen-active .work__full-screen .video-background.full-screen-vid.work-fullscreen-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    z-index: auto;
+    background: transparent;
+    object-fit: cover;
+    width: 100%;
+    height: 100%;
+    transform: translate(-50%, -50%);
+    opacity: 0;
+    visibility: hidden;
+    clip-path: inset(0% 0% 0% 0%);
+    will-change: width, height, transform, filter, opacity;
+  }
+
+  .work-fullscreen-active .work__full-screen .video-background.full-screen-vid.work-fullscreen-video.is-active-video,
+  .work-fullscreen-active .work__full-screen .video-background.full-screen-vid.work-fullscreen-video.is-next-video {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .work__full-screen.is-transitioning,
+  .work__full-screen.is-item-switching {
+    pointer-events: none;
+  }
+
+  .work__full-screen__wrapper {
+    will-change: opacity, transform;
+  }
+
+  .work__full-screen__wrapper.visible {
+    box-sizing: border-box;
+    z-index: 3;
+  }
+
+  .work__full-screen.is-wrapper-transitioning {
+    position: relative;
+  }
+
+  .work__full-screen.is-wrapper-transitioning .work__full-screen__wrapper.visible {
+    position: absolute;
+    top: var(--work-fullscreen-padding-top, 0px);
+    right: var(--work-fullscreen-padding-right, 0px);
+    bottom: var(--work-fullscreen-padding-bottom, 0px);
+    left: var(--work-fullscreen-padding-left, 0px);
+    width: auto;
+    height: auto;
+    box-sizing: border-box;
+  }
+
+  .work__full-screen.is-wrapper-transitioning .work__full-screen__wrapper {
+    pointer-events: none;
+  }
+
+  .work__full-screen.is-detail-active .work__full-screen__wrapper.visible {
+    pointer-events: auto;
+  }
+
+  .work-fullscreen-active .work__full-screen .video-background.full-screen-vid.work-fullscreen-video.is-paused-for-detail {
+    will-change: filter, transform, opacity;
+  }
+
+  .work__full-screen__slider {
+    /* position: relative; */
+    box-sizing: border-box;
+    scroll-behavior: auto;
+    scrollbar-width: none;
+    overscroll-behavior-x: contain;
+    touch-action: pan-x;
+    will-change: transform;
+  }
+
+  .work__full-screen__slider::-webkit-scrollbar {
+    display: none;
+  }
+
+  .work__full-screen__slider-item,
+  .switcher__button,
+  .back-button {
+    user-select: none;
+  }
+
+  .work__full-screen__slider-item {
+    position: relative;
+    cursor: pointer;
+    transform: translateZ(0) scale(0.96);
+    transform-origin: center;
+    transition:
+      color 220ms ease,
+      opacity 220ms ease,
+      transform 260ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .work__full-screen__slider-item::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    transform: translate(0, -50%);
+    display: block;
+    width: 100%;
+    height: 36px;
+    cursor: pointer;
+  }
+
+  .work__full-screen__slider-item:not(.active) {
+    opacity: 0.62;
+  }
+
+  .work__full-screen__slider-item.active {
+    opacity: 1;
+    transform: translateZ(0) scale(1);
+  }
+
+  .work__full-screen__selected__frame,
+  .work__full-screen__selected__timeline,
+  .work__full-screen__selected__timeline-instance {
+    will-change: transform, opacity;
+  }
+
+  .work-fullscreen-active .work__full-screen__selected__info {
+    overflow: hidden;
+  }
+
+  .work-fullscreen-active .work__full-screen__selected__info > div {
+    will-change: transform;
+  }
+
+  .work__full-screen__selected__timeline-instance {
+    cursor: pointer;
+    touch-action: none;
+  }
+
+  .work__full-screen__selected__timeline-watched {
+    transition: none;
+  }
+
+  .full-line-squares .square {
+    transform-origin: center;
+    will-change: transform, opacity, width;
+  }
+
+  .work-switch-title {
+    position: relative;
+    display: inline-block;
+    max-width: 100%;
+    vertical-align: top;
+    overflow: hidden;
+    line-height: inherit;
+  }
+
+  .work-switch-title__text {
+    position: relative;
+    z-index: 1;
+    display: inline-block;
+    white-space: normal;
+    line-height: inherit;
+    text-align: inherit;
+  }
+
+  .work-switch-title__text--next {
+    position: absolute;
+    inset: 0 auto auto 0;
+    z-index: 1;
+  }
+
+  .work-switch-title__mask {
+    position: absolute;
+    top: -0.04em;
+    bottom: -0.04em;
+    left: 0;
+    z-index: 2;
+    display: block;
+    width: 100%;
+    min-width: 100%;
+    pointer-events: none;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: left center;
+    will-change: transform, width;
+  }
+
+  .work-fullscreen-title-line {
+    position: relative;
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin-right: auto;
+    margin-left: auto;
+    overflow: hidden;
+  }
+
+  .work-fullscreen-title-line__content {
+    position: relative;
+    z-index: 1;
+    display: block;
+  }
+
+  .work-fullscreen-title-line__mask {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+    display: block;
+    pointer-events: none;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: left center;
+    will-change: transform;
+  }
+
+  /*.work__full-screen.is-selected-title-hidden .work__full-screen__selected__title {
+    display: none;
+  }*/
+
+  /*.work__full-screen.is-detail-active .div-block,
+      .work__full-screen:has(.work__full-screen__selected__info.visible) .div-block {
+        opacity: 0 !important;
+        visibility: hidden !important;
+        pointer-events: none !important;
+      }*/
+
+  @media (prefers-reduced-motion: reduce) {
+    .work__full-screen__selected__timeline-watched {
+      transition: none;
+    }
+  }
+
+  @media screen and (max-width: 991px) {
+    .work-fullscreen-active .work__full-screen.active {
+      padding-bottom: 10px;
+    }
+  }
+</style>
+<script>
+  (() => {
+    const filters = new Map();
+    const getTemplate = () => {
+      const existing = document.getElementById('work-chromatic-template');
+      if (existing) return existing;
+
+      const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+      svg.setAttribute('aria-hidden', 'true');
+      svg.setAttribute('width', '0');
+      svg.setAttribute('height', '0');
+      svg.style.cssText = 'position: absolute; pointer-events: none';
+      svg.innerHTML = `<filter id="work-chromatic-template" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+        <feColorMatrix in="SourceGraphic" type="saturate" values="1" result="color" class="work-chromatic-saturation" />
+        <feColorMatrix in="color" type="hueRotate" values="0" result="tinted" class="work-chromatic-hue" />
+        <feColorMatrix in="tinted" type="matrix" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" result="red" />
+        <feColorMatrix in="tinted" type="matrix" values="0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0" result="green" />
+        <feColorMatrix in="tinted" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0" result="blue" />
+        <feOffset in="red" dx="0" dy="0" result="shiftedRed" class="work-chromatic-red" />
+        <feOffset in="blue" dx="0" dy="0" result="shiftedBlue" class="work-chromatic-blue" />
+        <feBlend in="shiftedRed" in2="green" mode="screen" result="redGreen" />
+        <feBlend in="redGreen" in2="shiftedBlue" mode="screen" />
+      </filter>`;
+      (document.body || document.documentElement).appendChild(svg);
+      return svg.querySelector('#work-chromatic-template');
+    };
+
+    class WorkColorMotion {
+      constructor(id, gsapInstance) {
+        this.id = id;
+        this.gsap = gsapInstance;
+        const template = getTemplate();
+        this.filter = template.cloneNode(true);
+        this.filter.id = id;
+        template.parentNode.appendChild(this.filter);
+        this.red = this.filter.querySelector('.work-chromatic-red');
+        this.blue = this.filter.querySelector('.work-chromatic-blue');
+        this.hue = this.filter.querySelector('.work-chromatic-hue');
+        this.saturation = this.filter.querySelector('.work-chromatic-saturation');
+        this.originalFilters = new Map();
+      }
+
+      use(targets) {
+        this.reset();
+        [targets]
+          .flat()
+          .filter(Boolean)
+          .forEach((target) => {
+            this.originalFilters.set(target, target.style.filter);
+            target.style.filter = `url(#${this.id})`;
+          });
+      }
+
+      animate(timeline, { direction = 1, start = 0, peak, end, offset, hue, saturation }) {
+        if (!this.originalFilters.size) return;
+
+        const values = [
+          [this.red, 'dx', -offset * direction, 0],
+          [this.blue, 'dx', offset * direction, 0],
+          [this.hue, 'values', hue * direction, 0],
+          [this.saturation, 'values', saturation, 1],
+        ];
+
+        values.forEach(([node, attribute, maximum, resting]) => {
+          node.setAttribute(attribute, String(resting));
+          timeline.to(node, { attr: { [attribute]: maximum }, duration: peak - start, ease: 'power2.inOut' }, start);
+          timeline.to(node, { attr: { [attribute]: resting }, duration: end - peak, ease: 'power2.inOut' }, peak);
+        });
+      }
+
+      reset() {
+        this.originalFilters.forEach((filter, target) => {
+          target.style.filter = filter;
+        });
+        this.originalFilters.clear();
+        this.red.setAttribute('dx', '0');
+        this.blue.setAttribute('dx', '0');
+        this.hue.setAttribute('values', '0');
+        this.saturation.setAttribute('values', '1');
+      }
+    }
+
+    window.WorkColorMotion = {
+      get(id) {
+        if (!filters.has(id)) filters.set(id, new WorkColorMotion(id, window.gsap));
+        return filters.get(id);
+      },
+    };
+  })();
+</script></div><div class="w-embed w-script"></div><div class="w-embed w-script"></div><div class="w-embed w-script">
+<script>
+      (() => {
+        const SELECTORS = {
+          cursor: '#custom-cursor',
+          cursorText: '#cursor-hover-text',
+          cursorTiming: '#cursor-hover-timing',
+          fullScreen: '.work__full-screen',
+          detailWrapper: '.work__full-screen__selected__info',
+          activeVideo: '.work__full-screen .full-screen-vid.is-active-video',
+          fallbackVideo: '.work__full-screen .full-screen-vid',
+          detailVideoState: 'is-detail-active',
+          pausedVideoState: 'is-video-paused',
+          blockedHover: ['.gallery__nav', '.work__full-screen__slider', '.work__full-screen__slider-item', '.switcher__button', '.back-button', '.work__full-screen__selected__timeline', '.work__full-screen__selected__timeline-instance', '.work__full-screen__selected__frame', 'a', 'button', '[role="button"]'].join(', '),
+        };
+
+        const CONFIG = {
+          intervalMs: 32,
+          videoHoverClass: 'is-video-timing-visible',
+        };
+
+        const state = {
+          pointerX: window.innerWidth / 2,
+          pointerY: window.innerHeight / 2,
+          intervalId: null,
+        };
+
+        const formatTime = (seconds) => {
+          const safeSeconds = Math.max(0, seconds || 0);
+          const minutes = Math.floor(safeSeconds / 60);
+          const remainingSeconds = Math.floor(safeSeconds % 60);
+          const frames = Math.floor((safeSeconds % 1) * 25);
+          return [minutes, remainingSeconds, frames].map((value) => String(value).padStart(2, '0')).join('.');
+        };
+
+        const getActiveVideo = () => document.querySelector(SELECTORS.activeVideo) || document.querySelector(SELECTORS.fallbackVideo);
+
+        const getElementAtPointer = () => document.elementFromPoint(state.pointerX, state.pointerY) || null;
+
+        const ensureTimingElement = (cursor) => {
+          const existingTiming = document.querySelector(SELECTORS.cursorTiming);
+          if (existingTiming) return existingTiming;
+
+          const timing = document.createElement('span');
+          timing.id = SELECTORS.cursorTiming.slice(1);
+          timing.className = 'cursor-hover-timing';
+          timing.setAttribute('aria-hidden', 'true');
+          cursor.appendChild(timing);
+          return timing;
+        };
+
+        const getPointerHoverTarget = () => getElementAtPointer()?.closest('[data-hover-text]') || null;
+
+        const resetCursorVideoTiming = (cursor, cursorText, cursorTiming, fallbackText = '') => {
+          cursor.classList.remove(CONFIG.videoHoverClass);
+          cursorTiming.textContent = '';
+
+          if (fallbackText) {
+            cursorText.textContent = fallbackText;
+            cursorText.style.opacity = '1';
+            cursorText.style.visibility = 'inherit';
+            return;
+          }
+
+          cursorText.textContent = '';
+          cursorText.style.opacity = '0';
+          cursorText.style.visibility = 'hidden';
+        };
+
+        const shouldShowDetailVideoCursor = (fullScreen) => {
+          const detailVisible = fullScreen.classList.contains(SELECTORS.detailVideoState) || fullScreen.querySelector(SELECTORS.detailWrapper)?.classList.contains('visible');
+          const pointerElement = getElementAtPointer();
+          if (!detailVisible) return false;
+          if (!pointerElement) return true;
+          if (!fullScreen.contains(pointerElement)) return false;
+          if (fullScreen.classList.contains('is-transitioning') || fullScreen.classList.contains('is-wrapper-transitioning')) return false;
+          return !pointerElement.closest(SELECTORS.blockedHover);
+        };
+
+        const updateCursorVideoTiming = (cursor, cursorText, cursorTiming) => {
+          const fullScreen = document.querySelector(SELECTORS.fullScreen);
+          if (!fullScreen || !fullScreen.classList.contains('active')) {
+            resetCursorVideoTiming(cursor, cursorText, cursorTiming);
+            return;
+          }
+
+          if (fullScreen.classList.contains('is-transitioning') || fullScreen.classList.contains('is-wrapper-transitioning')) {
+            resetCursorVideoTiming(cursor, cursorText, cursorTiming);
+            return;
+          }
+
+          const pointerElement = getElementAtPointer();
+          const hoverTarget = getPointerHoverTarget();
+          const hoverLabel = hoverTarget?.getAttribute('data-hover-text')?.trim() || '';
+
+          if (!shouldShowDetailVideoCursor(fullScreen)) {
+            const shouldRestoreHoverLabel = pointerElement && fullScreen.contains(pointerElement) && hoverLabel;
+            resetCursorVideoTiming(cursor, cursorText, cursorTiming, shouldRestoreHoverLabel ? hoverLabel : '');
+            return;
+          }
+
+          const activeVideo = getActiveVideo();
+          const duration = activeVideo?.duration;
+          const currentTime = activeVideo?.currentTime || 0;
+          const isValidDuration = Number.isFinite(duration) && duration > 0;
+          const detailHoverLabel = activeVideo && !fullScreen.classList.contains(SELECTORS.pausedVideoState) ? 'stop' : 'play';
+
+          if (cursorText.textContent.trim().toLowerCase() !== detailHoverLabel) {
+            cursorText.textContent = detailHoverLabel;
+          }
+
+          if (isValidDuration) {
+            cursorTiming.textContent = formatTime(Math.min(duration, Math.max(0, currentTime)));
+          } else {
+            cursorTiming.textContent = '00.00.00';
+          }
+
+          cursor.classList.add(CONFIG.videoHoverClass);
+          cursorText.style.opacity = '1';
+          cursorText.style.visibility = 'inherit';
+        };
+
+        const init = () => {
+          const cursor = document.querySelector(SELECTORS.cursor);
+          const cursorText = document.querySelector(SELECTORS.cursorText);
+          if (!cursor || !cursorText) return;
+          const cursorTiming = ensureTimingElement(cursor);
+
+          document.addEventListener(
+            'mousemove',
+            (event) => {
+              state.pointerX = event.clientX;
+              state.pointerY = event.clientY;
+            },
+            { passive: true },
+          );
+
+          window.addEventListener('blur', () => {
+            resetCursorVideoTiming(cursor, cursorText, cursorTiming);
+          });
+
+          if (state.intervalId) {
+            window.clearInterval(state.intervalId);
+          }
+
+          state.intervalId = window.setInterval(() => {
+            updateCursorVideoTiming(cursor, cursorText, cursorTiming);
+          }, CONFIG.intervalMs);
+
+          updateCursorVideoTiming(cursor, cursorText, cursorTiming);
+        };
+
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', init, { once: true });
+          return;
+        }
+
+        init();
+      })();
+    </script></div><div class="w-embed w-script"><style>
+  *::-webkit-scrollbar {
+    display: none;
+  }
+
+  * {
+    -ms-overflow-style: none;
+    /* IE and Edge */
+    scrollbar-width: none;
+    /* Firefox */
+  }
+
+  html,
+  body {
+    scrollbar-gutter: stable;
+  }
+
+  html.long-format-gallery-intro-playing,
+  html.long-format-gallery-intro-playing body {
+    overflow: hidden;
+  }
+
+  html:not(.long-format-scroll-gallery-ready) .long-format__gallery-item,
+  html:not(.long-format-scroll-gallery-ready) .long-format__gallery .gallery__nav.long-format-gallery,
+  html:not(.long-format-scroll-gallery-ready) .long-format__gallery > .long-format__gallery-item__title.mobile {
+    opacity: 0 !important;
+    visibility: hidden !important;
+  }
+
+  @media (min-width: 992px) {
+    .long-format-scroll-gallery-ready .long-format__gallery > .long-format__gallery-item__title.mobile {
+      display: none !important;
+      opacity: 0 !important;
+      visibility: hidden !important;
+      pointer-events: none !important;
+    }
+  }
+
+  .long-format-scroll-gallery-ready .long-format__gallery-item {
+    transition: none !important;
+    backface-visibility: hidden;
+    will-change: top, left, width, filter;
+    aspect-ratio: 1 / 1.5;
+    transform: translate(-50%, -50%);
+  }
+
+  .long-format-scroll-gallery-ready .long-format__gallery-wrapper {
+    overscroll-behavior: auto;
+  }
+
+  .long-format-scroll-gallery-ready,
+  .long-format-scroll-gallery-ready body {
+    background: #050505;
+    overflow-x: hidden;
+    overflow-x: clip;
+  }
+
+  .long-format-scroll-gallery-ready .long-format__gallery-wrapper {
+    width: 100vw;
+    max-width: 100vw;
+    min-height: 100svh;
+    margin: 0;
+  }
+
+  .long-format-fullscreen-transition-ready .long-format__gallery-wrapper.is-fullscreen-active,
+  .long-format-fullscreen-transition-ready .long-format__gallery-wrapper.is-fullscreen-transitioning {
+    width: 100vw;
+    max-width: 100vw;
+    min-height: 100svh;
+  }
+
+  .long-format__gallery-wrapper > .video-background.w-embed {
+    position: absolute;
+    inset: 0;
+    width: auto;
+    min-width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: -1;
+  }
+
+  .long-format__gallery-wrapper.is-fullscreen-active > .video-background.w-embed,
+  .long-format__gallery-wrapper.is-fullscreen-transitioning > .video-background.w-embed {
+    z-index: -1;
+  }
+
+  .long-format__gallery.visible {
+    position: absolute;
+    inset: 0;
+    width: auto;
+    min-width: 100%;
+    z-index: 1;
+  }
+
+  .long-format__gallery_full-screen.visible,
+  .work__full-screen.long-format.visible {
+    position: absolute;
+    inset: 0;
+    width: auto;
+    min-width: 100%;
+    z-index: 30;
+  }
+
+  .long-format-fullscreen-transition-ready .long-format__gallery_full-screen .work__full-screen__wrapper.visible {
+    right: 0;
+    width: auto;
+    min-width: 100%;
+  }
+
+  .long-format-title-wipe {
+    position: relative;
+    display: inline-block;
+    max-width: 100%;
+    overflow: hidden;
+    line-height: inherit;
+    vertical-align: top;
+  }
+
+  .long-format-title-wipe__text {
+    position: relative;
+    z-index: 1;
+    display: inline-block;
+    line-height: inherit;
+  }
+
+  .long-format-title-wipe__mask {
+    position: absolute;
+    top: -0.04em;
+    bottom: -0.04em;
+    left: 0;
+    z-index: 2;
+    display: block;
+    width: 100%;
+    min-width: 100%;
+    pointer-events: none;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: left center;
+    will-change: transform;
+  }
+
+  .long-format-fullscreen-transition-ready .long-format__gallery-wrapper {
+    isolation: isolate;
+    overflow: hidden;
+  }
+
+  .long-format-fullscreen-transition-ready .work__full-screen.long-format {
+    display: block;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+
+  .long-format-fullscreen-active,
+  .long-format-fullscreen-active body {
+    background: #050505;
+    height: 100%;
+    overflow: hidden;
+  }
+
+  .long-format-fullscreen-transition-ready .long-format__gallery-wrapper.is-fullscreen-active,
+  .long-format-fullscreen-transition-ready .long-format__gallery-wrapper.is-fullscreen-transitioning {
+    background: #050505;
+  }
+
+  .long-format-fullscreen-transition-ready .long-format__gallery_full-screen,
+  .long-format-fullscreen-transition-ready .work__full-screen.long-format {
+    will-change: opacity, transform;
+  }
+
+  .long-format-fullscreen-transition-ready .long-format__gallery_full-screen.visible,
+  .long-format-fullscreen-transition-ready .work__full-screen.long-format.visible {
+    position: fixed;
+    inset: 0;
+    width: auto;
+    min-width: 100%;
+    height: 100svh;
+    z-index: 30;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+
+  .long-format-fullscreen-transition-ready .work__full-screen.long-format .work__full-screen__wrapper.visible {
+    z-index: 3;
+  }
+
+  .long-format-fullscreen-transition-ready .long-format__gallery-wrapper.is-fullscreen-transitioning,
+  .long-format-fullscreen-transition-ready .long-format__gallery-wrapper.is-item-switching,
+  .long-format-fullscreen-transition-ready .long-format__gallery-wrapper.is-wrapper-transitioning {
+    pointer-events: none;
+  }
+
+  .long-format-fullscreen-transition-ready .long-format__gallery-wrapper.is-fullscreen-active .long-format__gallery.visible,
+  .long-format-fullscreen-transition-ready .long-format__gallery-wrapper.is-fullscreen-transitioning .long-format__gallery.visible {
+    pointer-events: none;
+  }
+
+  .long-format-fullscreen-transition-ready .work__full-screen.long-format > .video-background.w-embed {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+    background: transparent;
+    opacity: 0;
+    visibility: hidden;
+    overflow: visible;
+    pointer-events: none;
+  }
+
+  .long-format-fullscreen-transition-ready .work__full-screen.long-format > .video-background.w-embed.is-active-video-layer,
+  .long-format-fullscreen-transition-ready .work__full-screen.long-format > .video-background.w-embed.is-next-video-layer {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .long-format-fullscreen-transition-ready .work__full-screen.long-format > .video-background.w-embed.is-active-video-layer {
+    z-index: 1;
+  }
+
+  .long-format-fullscreen-transition-ready .work__full-screen.long-format > .video-background.w-embed.is-next-video-layer {
+    z-index: 0;
+  }
+
+  .long-format-fullscreen-transition-ready .work__full-screen.long-format .video-background.full-screen-vid.long-format-fullscreen-video {
+    position: absolute !important;
+    z-index: 0 !important;
+    top: 50% !important;
+    left: 50% !important;
+    width: 100% !important;
+    height: 100% !important;
+    aspect-ratio: auto !important;
+    object-fit: cover;
+    background: transparent;
+    opacity: 0;
+    visibility: hidden;
+    transform: translate(-50%, -50%);
+    transform-origin: center;
+    clip-path: inset(0% 0% 0% 0%);
+    will-change: transform, filter, opacity;
+  }
+
+  .long-format-fullscreen-transition-ready .work__full-screen.long-format .video-background.full-screen-vid.long-format-fullscreen-video.is-active-video,
+  .long-format-fullscreen-transition-ready .work__full-screen.long-format .video-background.full-screen-vid.long-format-fullscreen-video.is-next-video {
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .long-format-fullscreen-transition-ready .work__full-screen__slider {
+    position: relative;
+    box-sizing: border-box;
+    scroll-behavior: auto;
+    scrollbar-width: none;
+    overscroll-behavior-x: contain;
+    touch-action: pan-x;
+    will-change: transform;
+  }
+
+  .long-format-fullscreen-transition-ready .work__full-screen__slider::-webkit-scrollbar {
+    display: none;
+  }
+
+  .long-format-fullscreen-transition-ready .work__full-screen__slider-item,
+  .long-format-fullscreen-transition-ready .switcher__button,
+  .long-format-fullscreen-transition-ready .back-button {
+    user-select: none;
+  }
+
+  .long-format-fullscreen-transition-ready .work__full-screen__slider-item {
+    cursor: pointer;
+    transform: translateZ(0) scale(0.96);
+    transform-origin: center;
+    transition:
+      color 220ms ease,
+      opacity 220ms ease,
+      transform 260ms cubic-bezier(0.16, 1, 0.3, 1);
+  }
+
+  .long-format-fullscreen-transition-ready .work__full-screen__slider-item:not(.active) {
+    opacity: 0.62;
+  }
+
+  .long-format-fullscreen-transition-ready .work__full-screen__slider-item.active {
+    opacity: 1;
+    transform: translateZ(0) scale(1);
+  }
+
+  .long-format-fullscreen-transition-ready .work__full-screen__selected__info {
+    overflow: hidden;
+  }
+
+  .long-format-fullscreen-transition-ready .work__full-screen__selected__info > div,
+  .long-format-fullscreen-transition-ready .work__full-screen__selected__frame,
+  .long-format-fullscreen-transition-ready .work__full-screen__selected__timeline,
+  .work-fullscreen-transition-ready .work__full-screen__selected__timeline-instance {
+    will-change: transform, opacity;
+  }
+
+  .work__full-screen.long-format.is-selected-title-hidden .work__full-screen__selected__title {
+    display: none;
+  }
+
+  .work__full-screen.long-format.is-detail-active .div-block,
+  .work__full-screen.long-format:has(.work__full-screen__selected__info.visible) .div-block {
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+  }
+
+  .long-format-fullscreen-transition-ready .work__full-screen__selected__timeline-instance {
+    position: relative;
+    cursor: pointer;
+    touch-action: none;
+  }
+
+  .work-fullscreen-transition-ready .work__full-screen__selected__timeline-watched {
+    position: relative;
+    z-index: 2;
+    transition: none !important;
+  }
+
+  .work-fullscreen-transition-ready .work__full-screen__selected__timeline-hover {
+    position: absolute;
+    inset: 0 auto 0 0;
+    z-index: 1;
+    width: 0;
+    pointer-events: none;
+    background: rgba(255, 255, 255, 0.72);
+    opacity: 0;
+  }
+
+  .work-fullscreen-transition-ready .work__full-screen__selected__frame {
+    cursor: pointer;
+    opacity: 0.5 !important;
+    transition: opacity 240ms ease;
+  }
+
+  .work-fullscreen-transition-ready .work__full-screen__selected__frame.current {
+    opacity: 1 !important;
+  }
+
+  .work-fullscreen-transition-ready .work__full-screen__selected__frames:not(:has(.work__full-screen__selected__frame.current)) .work__full-screen__selected__frame:first-child {
+    opacity: 1 !important;
+  }
+
+  .long-format-fullscreen-transition-ready .full-line-squares .square {
+    transform-origin: center;
+    will-change: transform, opacity, width;
+  }
+
+  .work-switch-title {
+    position: relative;
+    display: inline-block;
+    max-width: 100%;
+    vertical-align: top;
+    overflow: hidden;
+    line-height: inherit;
+  }
+
+  .work-switch-title__text {
+    position: relative;
+    z-index: 1;
+    display: inline-block;
+    white-space: normal;
+    line-height: inherit;
+    text-align: inherit;
+  }
+
+  .work-switch-title__text--next {
+    position: absolute;
+    inset: 0 auto auto 0;
+    z-index: 1;
+  }
+
+  .work-switch-title__mask {
+    position: absolute;
+    top: -0.04em;
+    bottom: -0.04em;
+    left: 0;
+    z-index: 2;
+    display: block;
+    width: 100%;
+    min-width: 100%;
+    pointer-events: none;
+    background: currentColor;
+    transform: scaleX(0);
+    transform-origin: left center;
+    will-change: transform, width;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .work-fullscreen-transition-ready .work__full-screen__selected__timeline-watched {
+      transition: none;
+    }
+  }
+
+  @media screen and (max-width: 991px) {
+    .long-format-scroll-gallery-ready .long-format__gallery-wrapper {
+      width: 100%;
+      max-width: 100%;
+      height: 100svh;
+      min-height: 100svh;
+      margin: 0;
+      overflow: hidden;
+      touch-action: pinch-zoom;
+    }
+
+    .long-format-scroll-gallery-ready .long-format__gallery.visible {
+      position: absolute;
+      inset: 0;
+      box-sizing: border-box;
+      display: flex;
+      flex-flow: column;
+      justify-content: space-between;
+      width: 100%;
+      min-width: 0;
+      height: 100%;
+      overflow: hidden;
+    }
+
+    .long-format-scroll-gallery-ready .long-format__gallery-n-list {
+      position: absolute !important;
+      inset: 0 !important;
+      width: 100%;
+      height: 100%;
+      margin: 0;
+      padding: 0;
+      display: block;
+      overflow: hidden;
+      transform: none !important;
+    }
+
+    .long-format-scroll-gallery-ready .long-format__gallery-item__title.active {
+      display: none;
+    }
+
+    .long-format-scroll-gallery-ready .long-format__gallery > .long-format__gallery-item__title.mobile {
+      position: absolute;
+      right: 10px;
+      bottom: max(10px, env(safe-area-inset-bottom));
+      left: 10px;
+      z-index: 10;
+      display: block;
+      max-width: calc(100vw - 20px);
+      margin: 0;
+      overflow: hidden;
+      color: #fff;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      transform: none;
+    }
+
+    .long-format-scroll-gallery-ready .long-format__gallery .gallery__nav.long-format-gallery {
+      position: relative;
+      z-index: 10;
+    }
+
+    .long-format-scroll-gallery-ready .long-format__gallery-wrapper > .video-background.w-embed {
+      width: 100%;
+      min-width: 0;
+    }
+
+    .long-format-fullscreen-transition-ready .long-format__gallery_full-screen.visible,
+    .long-format-fullscreen-transition-ready .work__full-screen.long-format.visible {
+      padding: 0;
+    }
+
+    .long-format-fullscreen-transition-ready .long-format__gallery_full-screen .work__full-screen__wrapper.visible,
+    .long-format-fullscreen-transition-ready .work__full-screen.long-format .work__full-screen__wrapper.visible {
+      position: absolute;
+      inset: 0;
+      box-sizing: border-box;
+      padding: 65px 10px 56px;
+    }
+
+    .work__full-screen.long-format .work__full-screen__selected__full-data {
+      width: 100%;
+      min-width: 0;
+    }
+
+    .work__full-screen.long-format .work__full-screen__selected__title {
+      width: 100%;
+      margin: 0;
+      overflow-wrap: anywhere;
+    }
+
+    .long-format-fullscreen-transition-ready .long-format__gallery_full-screen .work__full-screen__info,
+    .long-format-fullscreen-transition-ready .work__full-screen.long-format .work__full-screen__info {
+      position: relative;
+      flex-flow: column;
+      justify-content: center;
+      align-items: center;
+      height: 100%;
+      margin-bottom: 0;
+    }
+
+    .long-format-fullscreen-transition-ready .long-format__gallery_full-screen .div-block,
+    .long-format-fullscreen-transition-ready .work__full-screen.long-format .div-block {
+      grid-row-gap: 64px;
+      align-items: center;
+      width: 100%;
+      margin: auto;
+    }
+
+    .long-format-fullscreen-transition-ready .long-format__gallery_full-screen .work__full-screen-preview-title,
+    .long-format-fullscreen-transition-ready .work__full-screen.long-format .work__full-screen-preview-title {
+      width: 82vw;
+      max-width: 82vw;
+      margin-right: auto;
+      margin-left: auto;
+    }
+
+    .long-format-fullscreen-transition-ready .long-format__gallery_full-screen .gallery__nav,
+    .long-format-fullscreen-transition-ready .work__full-screen.long-format .gallery__nav {
+      position: absolute;
+      top: 0;
+      right: 0;
+      left: auto;
+    }
+
+    .long-format-fullscreen-transition-ready .long-format__gallery_full-screen .work__full-screen__timing,
+    .long-format-fullscreen-transition-ready .work__full-screen.long-format .work__full-screen__timing {
+      position: absolute;
+      bottom: 34px;
+      left: 0;
+    }
+
+    .long-format-fullscreen-transition-ready .long-format__gallery_full-screen .work__full-screen__slider,
+    .long-format-fullscreen-transition-ready .work__full-screen.long-format .work__full-screen__slider {
+      position: absolute;
+      right: 10px;
+      bottom: 10px;
+      left: 10px;
+      width: calc(100% - 20px);
+      overflow: hidden;
+    }
+  }
+</style>
+</div><div class="w-embed w-script"></div><div class="w-embed w-script"><script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const STORAGE_KEY = 'portfolio-video-muted';
+    const soundToggle = document.querySelector('.sound-toggle');
+    const onOffText = soundToggle?.querySelector('div:last-of-type');
+    const detailWrapper = soundToggle?.closest('.work__full-screen__wrapper');
+
+    if (!soundToggle || !onOffText) return;
+
+    // First visit: videos open with sound on. After the user toggles sound,
+    // keep that choice across videos, closes/reopens, page changes and reloads.
+    let isMuted = false;
+
+    try {
+      const savedPreference = localStorage.getItem(STORAGE_KEY);
+      if (savedPreference !== null) isMuted = savedPreference === 'true';
+    } catch (_) {
+      // localStorage can be unavailable in some privacy modes; keep the in-page preference.
+    }
+
+    soundToggle.setAttribute('role', 'button');
+    soundToggle.setAttribute('tabindex', '0');
+
+    const rememberPreference = () => {
+      try {
+        localStorage.setItem(STORAGE_KEY, String(isMuted));
+      } catch (_) {}
+    };
+
+    const applySoundPreference = () => {
+      const detailIsOpen = Boolean(detailWrapper?.classList.contains('visible'));
+
+      // Keep the fullscreen preview muted so autoplay stays reliable.
+      // The opened/detail video uses the user's remembered preference.
+      document.querySelectorAll('.full-screen-vid').forEach((video) => {
+        video.muted = detailIsOpen ? isMuted : true;
+      });
+
+      onOffText.innerText = isMuted ? '[ OFF ]' : '[ ON ]';
+    };
+
+    const toggleSound = (event) => {
+      event?.stopPropagation();
+      isMuted = !isMuted;
+      rememberPreference();
+      applySoundPreference();
+    };
+
+    soundToggle.addEventListener('click', toggleSound);
+    soundToggle.addEventListener('keydown', (event) => {
+      if (event.key !== 'Enter' && event.key !== ' ') return;
+      event.preventDefault();
+      toggleSound(event);
+    });
+
+    // Opening/closing the detail view changes this wrapper's `visible` class.
+    // Re-apply the remembered preference whenever that happens.
+    if (detailWrapper) {
+      new MutationObserver(applySoundPreference).observe(detailWrapper, {
+        attributes: true,
+        attributeFilter: ['class'],
+      });
+    }
+
+    applySoundPreference();
+  });
+</script></div><div class="w-embed w-script"></div><div class="w-embed w-script"><style>
+  html.work-fullscreen-active,
+  html.work-fullscreen-active body {
+    scrollbar-gutter: auto !important;
+  }
+
+  .work-fullscreen-slider-viewport {
+    position: absolute;
+    inset: auto 0 0;
+    height: 44px;
+    overflow: hidden;
+    cursor: grab;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
+  .work-fullscreen-slider-viewport .work__full-screen__slider-item {
+    cursor: pointer;
+  }
+
+  .work-fullscreen-active .work__full-screen.is-item-switching {
+    cursor: auto;
+  }
+
+  .work-fullscreen-active:has(.work__full-screen.is-slider-dragging),
+  .work-fullscreen-active:has(.work__full-screen.is-slider-dragging) * {
+    cursor: grabbing !important;
+  }
+
+  .work-fullscreen-active:has(.work-fullscreen-slider-viewport:hover) #custom-cursor,
+  .work-fullscreen-active:has(.work__full-screen.is-slider-dragging) #custom-cursor {
+    display: none;
+  }
+
+  .work__full-screen.is-slider-navigating .work__full-screen__slider-item:not(.is-selection-candidate):not(.active) {
+    opacity: 0.45;
+  }
+
+  .work__full-screen .work__full-screen__slider-item.is-selection-candidate {
+    color: #b3b3b3;
+    opacity: 1;
+    transform: translateZ(0) scale(1);
+    transition: none;
+  }
+
+  .work__full-screen .work__full-screen__slider-item.active {
+    color: #fff;
+    opacity: 1;
+  }
+</style>
+</div><script crossorigin="anonymous" src="/assets/b94b45ec801d3b85.js" type="text/javascript"></script><script crossorigin="anonymous" src="/assets/79da0eba18f9f072.js" type="text/javascript"></script><script src="/assets/636c504402489167.js" type="text/javascript"></script><script src="/assets/2e36e6df544525f0.js" type="text/javascript"></script><script src="/assets/b3fa4a4328ab3a80.js" type="text/javascript"></script><script src="/assets/3b39aad942dc1327.js" type="text/javascript"></script><script type="text/javascript">gsap.registerPlugin(SplitText,ScrollTrigger,CustomEase);</script><script>
+  (() => {
+    const coarsePointer = window.matchMedia('(hover: none), (pointer: coarse)').matches;
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const useLenis = !coarsePointer && !reduceMotion;
+    const isWorkPage = Boolean(document.querySelector('.work__gallery-wrapper'));
+    const isHomePage = Boolean(document.querySelector('.home__hero'));
+
+    // Keep ScrollTrigger stable while mobile browser chrome changes the visual
+    // viewport height. Width changes (rotation / breakpoint changes) are still
+    // refreshed by the page's existing viewport handler.
+    ScrollTrigger.config({ ignoreMobileResize: true });
+    if (isHomePage) ScrollTrigger.config({ autoRefreshEvents: 'visibilitychange,DOMContentLoaded,load' });
+
+    // Use GSAP's normal lag smoothing. The previous lagSmoothing(0) made a missed
+    // frame turn into a visibly larger jump instead of letting GSAP absorb stalls.
+    gsap.ticker.lagSmoothing(500, 33);
+
+    window.longFormatScrollGallery?.resetToIntro?.();
+
+    if (!useLenis) {
+      window.lenis = null;
+      if (isHomePage || isWorkPage) {
+        ScrollTrigger.normalizeScroll?.(false);
+      } else if (ScrollTrigger.normalizeScroll && !ScrollTrigger.normalizeScroll()) {
+        ScrollTrigger.normalizeScroll({
+          allowNestedScroll: true,
+          lockAxis: false,
+          type: 'touch,wheel',
+        });
+      }
+      return;
+    }
+
+    // Fine-pointer devices: retain the intended smooth-scroll presentation.
+    // Ensure a mobile normalizer from a previous responsive state cannot remain.
+    ScrollTrigger.normalizeScroll?.(false);
+    // A slightly softer lerp keeps the movement polished without making scroll
+    // response feel detached from the wheel/trackpad.
+    const lenis = new Lenis({
+      lerp: 0.085,
+      smoothWheel: true,
+      syncTouch: false,
+    });
+
+    window.lenis = lenis;
+    lenis.on('scroll', ScrollTrigger.update);
+
+    gsap.ticker.add((time) => {
+      lenis.raf(time * 1000);
+    });
+  })();
+</script></body></html>
