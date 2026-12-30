@@ -5,8 +5,8 @@
 </p>
 
 <p align="center">
-  <a href="https://annoris.github.io/atlantic-films/">
-    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Live%20Demo-%E2%86%92%20annoris.github.io%2Fatlantic-films-111111?style=for-the-badge&labelColor=EAEAEA" alt="Launch Atlantic Films" />
+  <a href="https://annorisfdez.github.io/atlantic-films/">
+    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Live%20Demo-%E2%86%92%20annorisfdez.github.io%2Fatlantic-films-111111?style=for-the-badge&labelColor=EAEAEA" alt="Launch Atlantic Films" />
   </a>
 </p>
 
@@ -23,7 +23,7 @@
 ## Live Motion Preview
 
 <p align="center">
-  <a href="https://annoris.github.io/atlantic-films/">
+  <a href="https://annorisfdez.github.io/atlantic-films/">
     <img src="atlantic-films-demo.gif" alt="Atlantic Films animated walkthrough preview" width="100%" />
   </a>
 </p>
@@ -70,7 +70,7 @@
 ## Run Locally
 
 ```bash
-git clone https://github.com/annoris/atlantic-films.git
+git clone https://github.com/annorisfdez/atlantic-films.git
 cd atlantic-films
 node server.mjs
 ```
@@ -78,5 +78,5 @@ node server.mjs
 ---
 
 <p align="center">
-  <strong>Atlantic Films</strong> · <a href="https://github.com/annoris/atlantic-films">GitHub Repository</a> · <a href="https://annoris.github.io/atlantic-films/">Live Demo</a>
+  <strong>Atlantic Films</strong> · <a href="https://github.com/annorisfdez/atlantic-films">GitHub Repository</a> · <a href="https://annorisfdez.github.io/atlantic-films/">Live Demo</a>
 </p>
